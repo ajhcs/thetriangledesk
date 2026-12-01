@@ -1,0 +1,2091 @@
+[
+  {
+    "id": "amplify-health-nc",
+    "name": "Amplify Health",
+    "kind": "nonprofit",
+    "parent": null,
+    "homepage": "https://amplifyhealth.org/",
+    "ror": null,
+    "sites": [
+      {
+        "name": "Raleigh administrative office",
+        "place": "Raleigh",
+        "county": "Wake",
+        "state": "NC",
+        "source": "https://amplifyhealth.org/contact-us/"
+      }
+    ]
+  },
+  {
+    "id": "dorothea-dix-hospital",
+    "name": "Dorothea Dix Hospital",
+    "kind": "hospital or health system",
+    "parent": null,
+    "homepage": "https://www.dncr.nc.gov/blog/2023/12/21/dorothea-dix-hospital-h-7",
+    "ror": "https://ror.org/03jg32m15",
+    "sites": [
+      {
+        "name": "Former Dorothea Dix Hospital campus",
+        "place": "Raleigh",
+        "county": "Wake",
+        "state": "NC",
+        "source": "https://www.dncr.nc.gov/blog/2023/12/21/dorothea-dix-hospital-h-7"
+      }
+    ]
+  },
+  {
+    "id": "duke",
+    "name": "Duke University",
+    "kind": "university",
+    "parent": null,
+    "homepage": "https://www.duke.edu/",
+    "ror": "https://ror.org/00py81415",
+    "sites": [
+      {
+        "name": "Duke University West Campus",
+        "place": "Durham",
+        "county": "Durham",
+        "state": "NC",
+        "source": "https://www.duke.edu/visit/"
+      },
+      {
+        "name": "Duke University East Campus",
+        "place": "Durham",
+        "county": "Durham",
+        "state": "NC",
+        "source": "https://www.duke.edu/visit/"
+      }
+    ]
+  },
+  {
+    "id": "duke-cancer-center",
+    "name": "Duke Cancer Center",
+    "kind": "hospital or health system",
+    "parent": "duke-cancer-institute",
+    "homepage": "https://www.dukehealth.org/locations/duke-cancer-center",
+    "ror": null,
+    "sites": [
+      {
+        "name": "Duke Cancer Center",
+        "place": "Durham",
+        "county": "Durham",
+        "state": "NC",
+        "source": "https://www.dukehealth.org/locations/duke-cancer-center"
+      }
+    ]
+  },
+  {
+    "id": "duke-cancer-center-cary",
+    "name": "Duke Cancer Center Cary",
+    "kind": "hospital or health system",
+    "parent": "duke-cancer-institute",
+    "homepage": "https://www.dukehealth.org/locations/duke-cancer-center-cary",
+    "ror": null,
+    "sites": [
+      {
+        "name": "Duke Cancer Center Cary",
+        "place": "Cary",
+        "county": "Wake",
+        "state": "NC",
+        "source": "https://www.dukehealth.org/locations/duke-cancer-center-cary"
+      }
+    ]
+  },
+  {
+    "id": "duke-cancer-center-raleigh",
+    "name": "Duke Cancer Center Raleigh",
+    "kind": "hospital or health system",
+    "parent": "duke-cancer-institute",
+    "homepage": "https://www.dukehealth.org/locations/duke-cancer-center-raleigh",
+    "ror": null,
+    "sites": [
+      {
+        "name": "Duke Cancer Center Raleigh",
+        "place": "Raleigh",
+        "county": "Wake",
+        "state": "NC",
+        "source": "https://www.dukehealth.org/locations/duke-cancer-center-raleigh"
+      }
+    ]
+  },
+  {
+    "id": "duke-cancer-institute",
+    "name": "Duke Cancer Institute",
+    "kind": "research institute",
+    "parent": "duke-school-of-medicine",
+    "homepage": "https://www.dukecancerinstitute.org/",
+    "ror": "https://ror.org/04vt65461",
+    "sites": [
+      {
+        "name": "Duke Cancer Center",
+        "place": "Durham",
+        "county": "Durham",
+        "state": "NC",
+        "source": "https://www.dukehealth.org/locations/duke-cancer-center"
+      },
+      {
+        "name": "Duke Cancer Center Cary",
+        "place": "Cary",
+        "county": "Wake",
+        "state": "NC",
+        "source": "https://www.dukehealth.org/locations/duke-cancer-center-cary"
+      },
+      {
+        "name": "Duke Cancer Center Raleigh",
+        "place": "Raleigh",
+        "county": "Wake",
+        "state": "NC",
+        "source": "https://www.dukehealth.org/locations/duke-cancer-center-raleigh"
+      }
+    ]
+  },
+  {
+    "id": "duke-childrens-hospital",
+    "name": "Duke Children's Hospital & Health Center",
+    "kind": "hospital or health system",
+    "parent": "duke-university-hospital",
+    "homepage": "https://www.dukehealth.org/hospitals/duke-childrens-hospital",
+    "ror": "https://ror.org/03vnj0h28",
+    "sites": [
+      {
+        "name": "Duke Children's Hospital & Health Center",
+        "place": "Durham",
+        "county": "Durham",
+        "state": "NC",
+        "source": "https://www.dukehealth.org/hospitals/duke-childrens-hospital"
+      }
+    ]
+  },
+  {
+    "id": "duke-clinical-research-institute",
+    "name": "Duke Clinical Research Institute",
+    "kind": "research institute",
+    "parent": "duke-school-of-medicine",
+    "homepage": "https://dcri.org/",
+    "ror": "https://ror.org/019mv4g96",
+    "sites": [
+      {
+        "name": "Duke Clinical Research Institute headquarters",
+        "place": "Durham",
+        "county": "Durham",
+        "state": "NC",
+        "source": "https://dcri.org/about/contact-us"
+      }
+    ]
+  },
+  {
+    "id": "duke-eye-center",
+    "name": "Duke Eye Center",
+    "kind": "hospital or health system",
+    "parent": "duke-health",
+    "homepage": "https://dukeeyecenter.duke.edu/patient-care/appointments-and-locations",
+    "ror": null,
+    "sites": [
+      {
+        "name": "Duke Eye Center Main Campus",
+        "place": "Durham",
+        "county": "Durham",
+        "state": "NC",
+        "source": "https://www.dukehealth.org/locations/duke-eye-center"
+      },
+      {
+        "name": "Duke Eye Center of Raleigh",
+        "place": "Raleigh",
+        "county": "Wake",
+        "state": "NC",
+        "source": "https://dukeeyecenter.duke.edu/patient-care/appointments-and-locations"
+      },
+      {
+        "name": "Duke Eye Center at Arringdon",
+        "place": "Morrisville",
+        "county": "Durham",
+        "state": "NC",
+        "source": "https://www.dukehealth.org/locations/duke-eye-center-arringdon"
+      }
+    ]
+  },
+  {
+    "id": "duke-eye-center-arringdon",
+    "name": "Duke Eye Center at Arringdon",
+    "kind": "hospital or health system",
+    "parent": "duke-eye-center",
+    "homepage": "https://www.dukehealth.org/locations/duke-eye-center-arringdon",
+    "ror": null,
+    "sites": [
+      {
+        "name": "Duke Eye Center at Arringdon",
+        "place": "Morrisville",
+        "county": "Durham",
+        "state": "NC",
+        "source": "https://www.dukehealth.org/locations/duke-eye-center-arringdon"
+      }
+    ]
+  },
+  {
+    "id": "duke-eye-center-raleigh",
+    "name": "Duke Eye Center of Raleigh",
+    "kind": "hospital or health system",
+    "parent": "duke-eye-center",
+    "homepage": "https://dukeeyecenter.duke.edu/patient-care/appointments-and-locations",
+    "ror": null,
+    "sites": [
+      {
+        "name": "Duke Eye Center of Raleigh",
+        "place": "Raleigh",
+        "county": "Wake",
+        "state": "NC",
+        "source": "https://dukeeyecenter.duke.edu/patient-care/appointments-and-locations"
+      }
+    ]
+  },
+  {
+    "id": "duke-global-health-institute",
+    "name": "Duke Global Health Institute",
+    "kind": "research institute",
+    "parent": "duke",
+    "homepage": "https://globalhealth.duke.edu/",
+    "ror": null,
+    "sites": [
+      {
+        "name": "Trent Hall",
+        "place": "Durham",
+        "county": "Durham",
+        "state": "NC",
+        "source": "https://globalhealth.duke.edu/contact-us"
+      }
+    ]
+  },
+  {
+    "id": "duke-health",
+    "name": "Duke Health",
+    "kind": "hospital or health system",
+    "parent": "duke",
+    "homepage": "https://www.dukehealth.org/about-duke-health",
+    "ror": null,
+    "sites": [
+      {
+        "name": "Duke University Hospital Main Campus",
+        "place": "Durham",
+        "county": "Durham",
+        "state": "NC",
+        "source": "https://www.dukehealth.org/hospitals/duke-university-hospital"
+      },
+      {
+        "name": "Duke Regional Hospital",
+        "place": "Durham",
+        "county": "Durham",
+        "state": "NC",
+        "source": "https://www.dukehealth.org/hospitals/duke-regional-hospital"
+      },
+      {
+        "name": "Duke Raleigh Hospital",
+        "place": "Raleigh",
+        "county": "Wake",
+        "state": "NC",
+        "source": "https://www.dukehealth.org/hospitals/duke-raleigh-hospital"
+      },
+      {
+        "name": "Duke Health Cary",
+        "place": "Cary",
+        "county": "Wake",
+        "state": "NC",
+        "source": "https://www.dukehealth.org/cary"
+      },
+      {
+        "name": "Duke Health Center Arringdon",
+        "place": "Morrisville",
+        "county": "Durham",
+        "state": "NC",
+        "source": "https://www.dukehealth.org/locations/duke-health-center-arringdon"
+      },
+      {
+        "name": "Duke Primary Care Morrisville",
+        "place": "Morrisville",
+        "county": "Wake",
+        "state": "NC",
+        "source": "https://www.dukehealth.org/locations/duke-primary-care-morrisville"
+      }
+    ]
+  },
+  {
+    "id": "duke-health-center-arringdon",
+    "name": "Duke Health Center Arringdon",
+    "kind": "hospital or health system",
+    "parent": "duke-university-health-system",
+    "homepage": "https://www.dukehealth.org/locations/duke-health-center-arringdon",
+    "ror": null,
+    "sites": [
+      {
+        "name": "Duke Health Center Arringdon",
+        "place": "Morrisville",
+        "county": "Durham",
+        "state": "NC",
+        "source": "https://www.dukehealth.org/locations/duke-health-center-arringdon"
+      }
+    ]
+  },
+  {
+    "id": "duke-margolis-institute-for-health-policy",
+    "name": "Duke-Margolis Institute for Health Policy",
+    "kind": "research institute",
+    "parent": "duke",
+    "homepage": "https://healthpolicy.duke.edu/",
+    "ror": null,
+    "sites": [
+      {
+        "name": "Duke-Margolis Durham office",
+        "place": "Durham",
+        "county": "Durham",
+        "state": "NC",
+        "source": "https://healthpolicy.duke.edu/contact-us-0"
+      }
+    ]
+  },
+  {
+    "id": "duke-primary-care-morrisville",
+    "name": "Duke Primary Care Morrisville",
+    "kind": "hospital or health system",
+    "parent": "duke-university-health-system",
+    "homepage": "https://www.dukehealth.org/locations/duke-primary-care-morrisville",
+    "ror": null,
+    "sites": [
+      {
+        "name": "Duke Primary Care Morrisville",
+        "place": "Morrisville",
+        "county": "Wake",
+        "state": "NC",
+        "source": "https://www.dukehealth.org/locations/duke-primary-care-morrisville"
+      }
+    ]
+  },
+  {
+    "id": "duke-raleigh-hospital",
+    "name": "Duke Raleigh Hospital",
+    "kind": "hospital or health system",
+    "parent": "duke-university-hospital",
+    "homepage": "https://www.dukehealth.org/hospitals/duke-raleigh-hospital",
+    "ror": "https://ror.org/01qb1r340",
+    "sites": [
+      {
+        "name": "Duke Raleigh Hospital",
+        "place": "Raleigh",
+        "county": "Wake",
+        "state": "NC",
+        "source": "https://www.dukehealth.org/hospitals/duke-raleigh-hospital"
+      }
+    ]
+  },
+  {
+    "id": "duke-regional-hospital",
+    "name": "Duke Regional Hospital",
+    "kind": "hospital or health system",
+    "parent": "duke-university-health-system",
+    "homepage": "https://www.dukehealth.org/hospitals/duke-regional-hospital",
+    "ror": "https://ror.org/05j131828",
+    "sites": [
+      {
+        "name": "Duke Regional Hospital",
+        "place": "Durham",
+        "county": "Durham",
+        "state": "NC",
+        "source": "https://www.dukehealth.org/hospitals/duke-regional-hospital"
+      }
+    ]
+  },
+  {
+    "id": "duke-school-of-medicine",
+    "name": "Duke University School of Medicine",
+    "kind": "university",
+    "parent": "duke",
+    "homepage": "https://medschool.duke.edu/",
+    "ror": null,
+    "sites": [
+      {
+        "name": "Davison Building",
+        "place": "Durham",
+        "county": "Durham",
+        "state": "NC",
+        "source": "https://medschool.duke.edu/about-us/contact-duke-university-school-medicine"
+      }
+    ]
+  },
+  {
+    "id": "duke-school-of-nursing",
+    "name": "Duke University School of Nursing",
+    "kind": "university",
+    "parent": "duke",
+    "homepage": "https://nursing.duke.edu/",
+    "ror": null,
+    "sites": [
+      {
+        "name": "Christine Siegler Pearson Building",
+        "place": "Durham",
+        "county": "Durham",
+        "state": "NC",
+        "source": "https://nursing.duke.edu/visit-us"
+      }
+    ]
+  },
+  {
+    "id": "duke-university-health-system",
+    "name": "Duke University Health System",
+    "kind": "hospital or health system",
+    "parent": "duke-health",
+    "homepage": "https://corporate.dukehealth.org/clinical-care/health-system-overview",
+    "ror": "https://ror.org/03wfqwh68",
+    "sites": [
+      {
+        "name": "Duke University Hospital Main Campus",
+        "place": "Durham",
+        "county": "Durham",
+        "state": "NC",
+        "source": "https://www.dukehealth.org/hospitals/duke-university-hospital"
+      },
+      {
+        "name": "Duke Regional Hospital",
+        "place": "Durham",
+        "county": "Durham",
+        "state": "NC",
+        "source": "https://www.dukehealth.org/hospitals/duke-regional-hospital"
+      },
+      {
+        "name": "Duke Raleigh Hospital",
+        "place": "Raleigh",
+        "county": "Wake",
+        "state": "NC",
+        "source": "https://www.dukehealth.org/hospitals/duke-raleigh-hospital"
+      },
+      {
+        "name": "Duke Health Cary",
+        "place": "Cary",
+        "county": "Wake",
+        "state": "NC",
+        "source": "https://www.dukehealth.org/cary"
+      },
+      {
+        "name": "Duke Health Center Arringdon",
+        "place": "Morrisville",
+        "county": "Durham",
+        "state": "NC",
+        "source": "https://www.dukehealth.org/locations/duke-health-center-arringdon"
+      },
+      {
+        "name": "Duke Primary Care Morrisville",
+        "place": "Morrisville",
+        "county": "Wake",
+        "state": "NC",
+        "source": "https://www.dukehealth.org/locations/duke-primary-care-morrisville"
+      }
+    ]
+  },
+  {
+    "id": "duke-university-hospital",
+    "name": "Duke University Hospital",
+    "kind": "hospital or health system",
+    "parent": "duke-university-health-system",
+    "homepage": "https://www.dukehealth.org/hospitals/duke-university-hospital",
+    "ror": "https://ror.org/04bct7p84",
+    "sites": [
+      {
+        "name": "Duke University Hospital Main Campus",
+        "place": "Durham",
+        "county": "Durham",
+        "state": "NC",
+        "source": "https://www.dukehealth.org/hospitals/duke-university-hospital"
+      },
+      {
+        "name": "Duke Raleigh Hospital",
+        "place": "Raleigh",
+        "county": "Wake",
+        "state": "NC",
+        "source": "https://www.dukehealth.org/hospitals/duke-raleigh-hospital"
+      }
+    ]
+  },
+  {
+    "id": "duke-university-medical-center",
+    "name": "Duke University Medical Center",
+    "kind": "hospital or health system",
+    "parent": "duke",
+    "homepage": "https://mcarchives.duke.edu/",
+    "ror": "https://ror.org/03njmea73",
+    "sites": [
+      {
+        "name": "Duke University Medical Center",
+        "place": "Durham",
+        "county": "Durham",
+        "state": "NC",
+        "source": "https://corporate.dukehealth.org/clinical-care/health-system-overview"
+      }
+    ]
+  },
+  {
+    "id": "durham-county-public-health",
+    "name": "Durham County Department of Public Health",
+    "kind": "government",
+    "parent": null,
+    "homepage": "https://dconc.gov/Public-Health/Health-Data-and-Records",
+    "ror": "https://ror.org/04keapj48",
+    "sites": [
+      {
+        "name": "Durham County Department of Public Health",
+        "place": "Durham",
+        "county": "Durham",
+        "state": "NC",
+        "source": "https://dconc.gov/Public-Health/About-Us/Contact-Public-Health"
+      }
+    ]
+  },
+  {
+    "id": "durham-technical-community-college",
+    "name": "Durham Technical Community College",
+    "kind": "university",
+    "parent": null,
+    "homepage": "https://www.durhamtech.edu/",
+    "ror": "https://ror.org/03fm7wh60",
+    "sites": [
+      {
+        "name": "Durham Technical Community College Main Campus",
+        "place": "Durham",
+        "county": "Durham",
+        "state": "NC",
+        "source": "https://www.durhamtech.edu/about-durham-tech/campus-locations"
+      },
+      {
+        "name": "Durham Technical Community College Orange County Campus",
+        "place": "Hillsborough",
+        "county": "Orange",
+        "state": "NC",
+        "source": "https://www.durhamtech.edu/about-durham-tech/campus-locations"
+      }
+    ]
+  },
+  {
+    "id": "durham-va-adapt",
+    "name": "Durham Center of Innovation to Accelerate Discovery and Practice Transformation",
+    "kind": "research institute",
+    "parent": "durham-va-health-care-system",
+    "homepage": "https://www.durham.hsrd.research.va.gov/",
+    "ror": null,
+    "sites": [
+      {
+        "name": "Durham Center of Innovation to ADAPT",
+        "place": "Durham",
+        "county": "Durham",
+        "state": "NC",
+        "source": "https://www.durham.hsrd.research.va.gov/Contact_Us.asp"
+      }
+    ]
+  },
+  {
+    "id": "durham-va-cspec",
+    "name": "Durham Cooperative Studies Program Epidemiology Center",
+    "kind": "research institute",
+    "parent": "durham-va-health-care-system",
+    "homepage": "https://www.vacsp.research.va.gov/CSPEC/Durham-Repository.asp",
+    "ror": null,
+    "sites": [
+      {
+        "name": "CSPEC-Durham",
+        "place": "Durham",
+        "county": "Durham",
+        "state": "NC",
+        "source": "https://www.vacsp.research.va.gov/CSPEC/Durham-Repository.asp"
+      }
+    ]
+  },
+  {
+    "id": "durham-va-health-care-system",
+    "name": "Durham VA Health Care System",
+    "kind": "hospital or health system",
+    "parent": null,
+    "homepage": "https://www.va.gov/durham-health-care/",
+    "ror": "https://ror.org/02d29d188",
+    "sites": [
+      {
+        "name": "Durham VA Medical Center",
+        "place": "Durham",
+        "county": "Durham",
+        "state": "NC",
+        "source": "https://www.va.gov/durham-health-care/locations/durham-va-medical-center/"
+      }
+    ]
+  },
+  {
+    "id": "durham-va-medical-center",
+    "name": "Durham VA Medical Center",
+    "kind": "hospital or health system",
+    "parent": "durham-va-health-care-system",
+    "homepage": "https://www.va.gov/durham-health-care/locations/durham-va-medical-center/",
+    "ror": "https://ror.org/034adnw64",
+    "sites": [
+      {
+        "name": "Durham VA Medical Center",
+        "place": "Durham",
+        "county": "Durham",
+        "state": "NC",
+        "source": "https://www.va.gov/durham-health-care/locations/durham-va-medical-center/"
+      }
+    ]
+  },
+  {
+    "id": "epa",
+    "name": "United States Environmental Protection Agency",
+    "kind": "government",
+    "parent": null,
+    "homepage": "https://www.epa.gov/",
+    "ror": "https://ror.org/03tns0030",
+    "sites": [
+      {
+        "name": "EPA Research Triangle Park campus",
+        "place": "Research Triangle Park",
+        "county": "Durham",
+        "state": "NC",
+        "source": "https://www.epa.gov/aboutepa/about-epas-campus-research-triangle-park-rtp-north-carolina"
+      },
+      {
+        "name": "EPA Chapel Hill Laboratory",
+        "place": "Chapel Hill",
+        "county": "Orange",
+        "state": "NC",
+        "source": "https://www.epa.gov/greeningepa/chapel-hill-laboratory"
+      }
+    ]
+  },
+  {
+    "id": "epa-areal",
+    "name": "Atmospheric Research and Exposure Assessment Laboratory",
+    "kind": "research institute",
+    "parent": "epa",
+    "homepage": "https://nepis.epa.gov/Exe/ZyPURL.cgi?Dockey=20017YD1.TXT",
+    "ror": null,
+    "sites": [
+      {
+        "name": "Historical Atmospheric Research and Exposure Assessment Laboratory at RTP",
+        "place": "Research Triangle Park",
+        "county": "Durham",
+        "state": "NC",
+        "source": "https://nepis.epa.gov/Exe/ZyPURL.cgi?Dockey=20017YD1.TXT"
+      }
+    ]
+  },
+  {
+    "id": "epa-cemm",
+    "name": "Center for Environmental Measurement and Modeling",
+    "kind": "government",
+    "parent": "epa",
+    "homepage": "https://19january2021snapshot.epa.gov/aboutepa/about-center-environmental-measurement-and-modeling-cemm_.html",
+    "ror": null,
+    "sites": [
+      {
+        "name": "RTP Center for Environmental Measurement and Modeling",
+        "place": "Research Triangle Park",
+        "county": "Durham",
+        "state": "NC",
+        "source": "https://19january2021snapshot.epa.gov/aboutepa/about-center-environmental-measurement-and-modeling-cemm_.html"
+      }
+    ]
+  },
+  {
+    "id": "epa-cphea",
+    "name": "Center for Public Health and Environmental Assessment",
+    "kind": "government",
+    "parent": "epa",
+    "homepage": "https://www.epa.gov/greeningepa/chapel-hill-laboratory",
+    "ror": null,
+    "sites": [
+      {
+        "name": "RTP Center for Public Health and Environmental Assessment",
+        "place": "Research Triangle Park",
+        "county": "Durham",
+        "state": "NC",
+        "source": "https://www.epa.gov/system/files/documents/2024-09/wmost_hcamr_camwrap_userinstructions_v6_07-28-24clean.pdf"
+      },
+      {
+        "name": "Chapel Hill Laboratory",
+        "place": "Chapel Hill",
+        "county": "Orange",
+        "state": "NC",
+        "source": "https://www.epa.gov/greeningepa/chapel-hill-laboratory"
+      }
+    ]
+  },
+  {
+    "id": "epa-ecao",
+    "name": "Environmental Criteria and Assessment Office",
+    "kind": "government",
+    "parent": "epa",
+    "homepage": "https://nepis.epa.gov/Exe/ZyPURL.cgi?Dockey=94000328.TXT",
+    "ror": null,
+    "sites": [
+      {
+        "name": "Historical Environmental Criteria and Assessment Office at RTP",
+        "place": "Research Triangle Park",
+        "county": "Durham",
+        "state": "NC",
+        "source": "https://nepis.epa.gov/Exe/ZyPURL.cgi?Dockey=94000328.TXT"
+      }
+    ]
+  },
+  {
+    "id": "epa-health-effects-research-laboratory",
+    "name": "Health Effects Research Laboratory",
+    "kind": "research institute",
+    "parent": "epa",
+    "homepage": "https://nepis.epa.gov/Exe/ZyPURL.cgi?Dockey=20017YD1.TXT",
+    "ror": null,
+    "sites": [
+      {
+        "name": "Historical Health Effects Research Laboratory at RTP",
+        "place": "Research Triangle Park",
+        "county": "Durham",
+        "state": "NC",
+        "source": "https://nepis.epa.gov/Exe/ZyPURL.cgi?Dockey=9101ZK7M.TXT"
+      },
+      {
+        "name": "Historical Chapel Hill clinical research location",
+        "place": "Chapel Hill",
+        "county": "Orange",
+        "state": "NC",
+        "source": "https://nepis.epa.gov/Exe/ZyPURL.cgi?Dockey=93000A3Q.TXT"
+      }
+    ]
+  },
+  {
+    "id": "epa-human-studies-facility",
+    "name": "EPA Human Studies Facility",
+    "kind": "research institute",
+    "parent": "epa",
+    "homepage": "https://www.epa.gov/greeningepa/chapel-hill-laboratory",
+    "ror": null,
+    "sites": [
+      {
+        "name": "EPA Human Studies Facility",
+        "place": "Chapel Hill",
+        "county": "Orange",
+        "state": "NC",
+        "source": "https://nepis.epa.gov/Exe/ZyPURL.cgi?Dockey=30002EUC.TXT"
+      }
+    ]
+  },
+  {
+    "id": "epa-ncea",
+    "name": "National Center for Environmental Assessment",
+    "kind": "research institute",
+    "parent": "epa",
+    "homepage": "https://www.epa.gov/archive/epa/aboutepa/organization-chart-national-center-environmental-assessment-ncea.html",
+    "ror": "https://ror.org/01x64pv72",
+    "sites": [
+      {
+        "name": "Historical Research Triangle Park NCEA Division",
+        "place": "Research Triangle Park",
+        "county": "Durham",
+        "state": "NC",
+        "source": "https://www.epa.gov/archive/epa/aboutepa/organization-chart-national-center-environmental-assessment-ncea.html"
+      }
+    ]
+  },
+  {
+    "id": "epa-nerl",
+    "name": "National Exposure Research Laboratory",
+    "kind": "research institute",
+    "parent": "epa",
+    "homepage": "https://19january2017snapshot.epa.gov/aboutepa/about-national-exposure-research-laboratory-nerl_.html",
+    "ror": null,
+    "sites": [
+      {
+        "name": "Historical National Exposure Research Laboratory at RTP",
+        "place": "Research Triangle Park",
+        "county": "Durham",
+        "state": "NC",
+        "source": "https://19january2021snapshot.epa.gov/sites/static/files/2017-12/documents/designated_reference.pdf"
+      }
+    ]
+  },
+  {
+    "id": "epa-nheerl",
+    "name": "National Health and Environmental Effects Research Laboratory",
+    "kind": "research institute",
+    "parent": "epa",
+    "homepage": "https://nepis.epa.gov/Exe/ZyPURL.cgi?Dockey=30002J86.TXT",
+    "ror": null,
+    "sites": [
+      {
+        "name": "Historical National Health and Environmental Effects Research Laboratory at RTP",
+        "place": "Research Triangle Park",
+        "county": "Durham",
+        "state": "NC",
+        "source": "https://nepis.epa.gov/Exe/ZyPURL.cgi?Dockey=30002J86.TXT"
+      },
+      {
+        "name": "Historical Chapel Hill Human Studies Division",
+        "place": "Chapel Hill",
+        "county": "Orange",
+        "state": "NC",
+        "source": "https://nepis.epa.gov/Exe/ZyPURL.cgi?Dockey=30002J86.TXT"
+      }
+    ]
+  },
+  {
+    "id": "epa-nrmrl",
+    "name": "National Risk Management Research Laboratory",
+    "kind": "research institute",
+    "parent": "epa",
+    "homepage": "https://19january2017snapshot.epa.gov/aboutepa/about-national-risk-management-research-laboratory-nrmrl_.html",
+    "ror": null,
+    "sites": [
+      {
+        "name": "Historical RTP Air Pollution Prevention and Control Division",
+        "place": "Research Triangle Park",
+        "county": "Durham",
+        "state": "NC",
+        "source": "https://19january2017snapshot.epa.gov/aboutepa/about-national-risk-management-research-laboratory-nrmrl_.html"
+      }
+    ]
+  },
+  {
+    "id": "epa-oaqps",
+    "name": "Office of Air Quality Planning and Standards",
+    "kind": "government",
+    "parent": "epa",
+    "homepage": "https://www.epa.gov/aboutepa/about-office-air-and-radiation-oar",
+    "ror": null,
+    "sites": [
+      {
+        "name": "RTP Office of Air Quality Planning and Standards",
+        "place": "Research Triangle Park",
+        "county": "Durham",
+        "state": "NC",
+        "source": "https://www.epa.gov/aboutepa/about-epas-campus-research-triangle-park-rtp-north-carolina"
+      }
+    ]
+  },
+  {
+    "id": "fhi-360",
+    "name": "FHI 360",
+    "kind": "nonprofit",
+    "parent": null,
+    "homepage": "https://www.fhi360.org/",
+    "ror": "https://ror.org/007kp6q87",
+    "sites": [
+      {
+        "name": "Durham office",
+        "place": "Durham",
+        "county": "Durham",
+        "state": "NC",
+        "source": "https://www.fhi360.org/about-us-contact-us/"
+      },
+      {
+        "name": "Historical Family Health International RTP office",
+        "place": "Research Triangle Park",
+        "county": "Durham",
+        "state": "NC",
+        "source": "https://www.govinfo.gov/content/pkg/CHRG-109hhrg20647/pdf/CHRG-109hhrg20647.pdf"
+      }
+    ]
+  },
+  {
+    "id": "hamner-institutes",
+    "name": "The Hamner Institutes for Health Sciences",
+    "kind": "research institute",
+    "parent": null,
+    "homepage": "https://ror.org/00jjvav84",
+    "ror": "https://ror.org/00jjvav84",
+    "sites": [
+      {
+        "name": "Former Hamner Institutes and CIIT campus",
+        "place": "Research Triangle Park",
+        "county": "Durham",
+        "state": "NC",
+        "source": "https://19january2017snapshot.epa.gov/sites/production/files/2014-08/documents/hamner_mou_amended_083110.pdf"
+      }
+    ]
+  },
+  {
+    "id": "iqvia",
+    "name": "IQVIA",
+    "kind": "company",
+    "parent": null,
+    "homepage": "https://www.iqvia.com/",
+    "ror": null,
+    "sites": [
+      {
+        "name": "RTP headquarters in merger and renaming records",
+        "place": "Research Triangle Park",
+        "county": "Durham",
+        "state": "NC",
+        "source": "https://www.iqvia.com/newsroom/2017/11/quintilesims-is-now-iqvia"
+      },
+      {
+        "name": "Durham IQVIA office",
+        "place": "Durham",
+        "county": "Durham",
+        "state": "NC",
+        "source": "https://www.sec.gov/Archives/edgar/data/1992750/000119312524003405/d550629dex370.htm"
+      }
+    ]
+  },
+  {
+    "id": "lampe-joint-bme",
+    "name": "Lampe Joint Department of Biomedical Engineering",
+    "kind": "university",
+    "parent": "nc-state",
+    "homepage": "https://bme.unc.edu/",
+    "ror": "https://ror.org/03hakdk41",
+    "sites": [
+      {
+        "name": "NC State College of Engineering campus",
+        "place": "Raleigh",
+        "county": "Wake",
+        "state": "NC",
+        "source": "https://news.ncsu.edu/2025/02/lampe-joint-department-of-biomedical-engineering/"
+      },
+      {
+        "name": "UNC School of Medicine campus",
+        "place": "Chapel Hill",
+        "county": "Orange",
+        "state": "NC",
+        "source": "https://news.ncsu.edu/2025/02/lampe-joint-department-of-biomedical-engineering/"
+      }
+    ]
+  },
+  {
+    "id": "meredith-college",
+    "name": "Meredith College",
+    "kind": "university",
+    "parent": null,
+    "homepage": "https://www.meredith.edu/",
+    "ror": "https://ror.org/02g0yj703",
+    "sites": [
+      {
+        "name": "Main campus",
+        "place": "Raleigh",
+        "county": "Wake",
+        "state": "NC",
+        "source": "https://recruit.meredith.edu/portal/campusvisit"
+      }
+    ]
+  },
+  {
+    "id": "nc-biotechnology-center",
+    "name": "North Carolina Biotechnology Center",
+    "kind": "nonprofit",
+    "parent": null,
+    "homepage": "https://www.ncbiotech.org/",
+    "ror": "https://ror.org/03hj4jr80",
+    "sites": [
+      {
+        "name": "North Carolina Biotechnology Center headquarters",
+        "place": "Research Triangle Park",
+        "county": "Durham",
+        "state": "NC",
+        "source": "https://www.ncbiotech.org/contact/directions"
+      }
+    ]
+  },
+  {
+    "id": "nc-dhhs",
+    "name": "North Carolina Department of Health and Human Services",
+    "kind": "government",
+    "parent": null,
+    "homepage": "https://www.ncdhhs.gov/",
+    "ror": "https://ror.org/0293qmt12",
+    "sites": [
+      {
+        "name": "Department headquarters",
+        "place": "Raleigh",
+        "county": "Wake",
+        "state": "NC",
+        "source": "https://www.ncdhhs.gov/contact"
+      }
+    ]
+  },
+  {
+    "id": "nc-division-of-public-health",
+    "name": "North Carolina Division of Public Health",
+    "kind": "government",
+    "parent": "nc-dhhs",
+    "homepage": "https://www.dph.ncdhhs.gov/",
+    "ror": "https://ror.org/034t5cp02",
+    "sites": [
+      {
+        "name": "Division of Public Health offices",
+        "place": "Raleigh",
+        "county": "Wake",
+        "state": "NC",
+        "source": "https://www.dph.ncdhhs.gov/contact"
+      }
+    ]
+  },
+  {
+    "id": "nc-state",
+    "name": "North Carolina State University",
+    "kind": "university",
+    "parent": null,
+    "homepage": "https://www.ncsu.edu/",
+    "ror": "https://ror.org/04tj63d06",
+    "sites": [
+      {
+        "name": "Main Campus",
+        "place": "Raleigh",
+        "county": "Wake",
+        "state": "NC",
+        "source": "https://maps.ncsu.edu/"
+      },
+      {
+        "name": "Centennial Campus",
+        "place": "Raleigh",
+        "county": "Wake",
+        "state": "NC",
+        "source": "https://maps.ncsu.edu/"
+      },
+      {
+        "name": "Centennial Biomedical Campus",
+        "place": "Raleigh",
+        "county": "Wake",
+        "state": "NC",
+        "source": "https://maps.ncsu.edu/"
+      },
+      {
+        "name": "Lake Wheeler Road Field Lab",
+        "place": "Raleigh",
+        "county": "Wake",
+        "state": "NC",
+        "source": "https://news.ncsu.edu/2022/09/wheres-the-wolf-lake-wheeler-road-field-lab/"
+      }
+    ]
+  },
+  {
+    "id": "nc-state-center-for-health-statistics",
+    "name": "North Carolina State Center for Health Statistics",
+    "kind": "government",
+    "parent": "nc-division-of-public-health",
+    "homepage": "https://schs.dph.ncdhhs.gov/",
+    "ror": null,
+    "sites": [
+      {
+        "name": "State Center for Health Statistics",
+        "place": "Raleigh",
+        "county": "Wake",
+        "state": "NC",
+        "source": "https://schs.dph.ncdhhs.gov/contacts.htm"
+      }
+    ]
+  },
+  {
+    "id": "nc-state-chhe",
+    "name": "Center for Human Health and the Environment",
+    "kind": "research institute",
+    "parent": "nc-state",
+    "homepage": "https://chhe.research.ncsu.edu/",
+    "ror": null,
+    "sites": [
+      {
+        "name": "Toxicology Building",
+        "place": "Raleigh",
+        "county": "Wake",
+        "state": "NC",
+        "source": "https://chhe.research.ncsu.edu/about/contact/"
+      }
+    ]
+  },
+  {
+    "id": "nc-state-cvm",
+    "name": "NC State College of Veterinary Medicine",
+    "kind": "university",
+    "parent": "nc-state",
+    "homepage": "https://cvm.ncsu.edu/",
+    "ror": null,
+    "sites": [
+      {
+        "name": "College of Veterinary Medicine Campus",
+        "place": "Raleigh",
+        "county": "Wake",
+        "state": "NC",
+        "source": "https://cvm.ncsu.edu/about/contact/"
+      }
+    ]
+  },
+  {
+    "id": "nc-state-veterinary-hospital",
+    "name": "NC State Veterinary Hospital",
+    "kind": "hospital or health system",
+    "parent": "nc-state-cvm",
+    "homepage": "https://hospital.cvm.ncsu.edu/",
+    "ror": null,
+    "sites": [
+      {
+        "name": "Veterinary Hospital",
+        "place": "Raleigh",
+        "county": "Wake",
+        "state": "NC",
+        "source": "https://hospital.cvm.ncsu.edu/contact/"
+      }
+    ]
+  },
+  {
+    "id": "nccu",
+    "name": "North Carolina Central University",
+    "kind": "university",
+    "parent": null,
+    "homepage": "https://www.nccu.edu/",
+    "ror": "https://ror.org/051r3tx83",
+    "sites": [
+      {
+        "name": "NCCU Main Campus",
+        "place": "Durham",
+        "county": "Durham",
+        "state": "NC",
+        "source": "https://myeol.nccu.edu/map"
+      }
+    ]
+  },
+  {
+    "id": "nccu-bbri",
+    "name": "Julius L. Chambers Biomedical and Biotechnology Research Institute",
+    "kind": "research institute",
+    "parent": "nccu",
+    "homepage": "https://www.nccu.edu/research/bbri",
+    "ror": null,
+    "sites": [
+      {
+        "name": "Julius L. Chambers BBRI",
+        "place": "Durham",
+        "county": "Durham",
+        "state": "NC",
+        "source": "https://www.nccu.edu/research/bbri/bbri-program"
+      }
+    ]
+  },
+  {
+    "id": "nccu-brite",
+    "name": "Biomanufacturing Research Institute and Technology Enterprise",
+    "kind": "research institute",
+    "parent": "nccu",
+    "homepage": "https://www.nccu.edu/research/brite",
+    "ror": null,
+    "sites": [
+      {
+        "name": "BRITE Facility",
+        "place": "Durham",
+        "county": "Durham",
+        "state": "NC",
+        "source": "https://myeol.nccu.edu/sites/default/files/2021-04/NCCU-Campus-Map.pdf"
+      }
+    ]
+  },
+  {
+    "id": "nccu-nursing",
+    "name": "North Carolina Central University Department of Nursing",
+    "kind": "university",
+    "parent": "nccu",
+    "homepage": "https://www.nccu.edu/chas/nursing",
+    "ror": null,
+    "sites": [
+      {
+        "name": "NCCU Nursing Building",
+        "place": "Durham",
+        "county": "Durham",
+        "state": "NC",
+        "source": "https://www.nccu.edu/chas/nursing"
+      }
+    ]
+  },
+  {
+    "id": "nccu-public-health-education",
+    "name": "North Carolina Central University Department of Public Health Education",
+    "kind": "university",
+    "parent": "nccu",
+    "homepage": "https://www.nccu.edu/chas/public-health-education",
+    "ror": null,
+    "sites": [
+      {
+        "name": "NCCU Public Health Education",
+        "place": "Durham",
+        "county": "Durham",
+        "state": "NC",
+        "source": "https://www.nccu.edu/chas/public-health-education"
+      }
+    ]
+  },
+  {
+    "id": "nccu-rcmi",
+    "name": "NCCU RCMI Research Center for Health Disparities Research",
+    "kind": "research institute",
+    "parent": "nccu",
+    "homepage": "https://www.nccu.edu/rcmi",
+    "ror": null,
+    "sites": [
+      {
+        "name": "NCCU RCMI Research Center",
+        "place": "Durham",
+        "county": "Durham",
+        "state": "NC",
+        "source": "https://www.nccu.edu/rcmi"
+      }
+    ]
+  },
+  {
+    "id": "niehs",
+    "name": "National Institute of Environmental Health Sciences",
+    "kind": "government",
+    "parent": null,
+    "homepage": "https://www.niehs.nih.gov/",
+    "ror": "https://ror.org/00j4k1h63",
+    "sites": [
+      {
+        "name": "NIEHS Main Campus",
+        "place": "Research Triangle Park",
+        "county": "Durham",
+        "state": "NC",
+        "source": "https://www.niehs.nih.gov/about/visiting/delivery"
+      },
+      {
+        "name": "NIEHS Keystone Building",
+        "place": "Morrisville",
+        "county": "Durham",
+        "state": "NC",
+        "source": "https://www.niehs.nih.gov/about/visiting/delivery"
+      }
+    ]
+  },
+  {
+    "id": "north-carolina-specialty-hospital",
+    "name": "North Carolina Specialty Hospital",
+    "kind": "hospital or health system",
+    "parent": null,
+    "homepage": "https://www.ncspecialty.com/",
+    "ror": null,
+    "sites": [
+      {
+        "name": "North Carolina Specialty Hospital Durham campus",
+        "place": "Durham",
+        "county": "Durham",
+        "state": "NC",
+        "source": "https://www.ncspecialty.com/contact/contact-info/"
+      }
+    ]
+  },
+  {
+    "id": "ntp",
+    "name": "National Toxicology Program",
+    "kind": "government",
+    "parent": "niehs",
+    "homepage": "https://ntp.niehs.nih.gov/",
+    "ror": null,
+    "sites": [
+      {
+        "name": "National Toxicology Program at NIEHS",
+        "place": "Research Triangle Park",
+        "county": "Durham",
+        "state": "NC",
+        "source": "https://ntp.niehs.nih.gov/support/visit"
+      }
+    ]
+  },
+  {
+    "id": "orange-county-health-department",
+    "name": "Orange County Health Department",
+    "kind": "government",
+    "parent": null,
+    "homepage": "https://www.orangecountync.gov/204/Health-Department",
+    "ror": null,
+    "sites": [
+      {
+        "name": "Hillsborough clinic",
+        "place": "Hillsborough",
+        "county": "Orange",
+        "state": "NC",
+        "source": "https://orangecountync.gov/1729/Locations-and-Hours"
+      },
+      {
+        "name": "Southern Human Services Center",
+        "place": "Chapel Hill",
+        "county": "Orange",
+        "state": "NC",
+        "source": "https://orangecountync.gov/1729/Locations-and-Hours"
+      }
+    ]
+  },
+  {
+    "id": "raleigh-neurology-associates",
+    "name": "Raleigh Neurology Associates",
+    "kind": "hospital or health system",
+    "parent": null,
+    "homepage": "https://www.raleighneurology.com/",
+    "ror": "https://ror.org/008x3rf43",
+    "sites": [
+      {
+        "name": "Raleigh Neurology Associates Raleigh office",
+        "place": "Raleigh",
+        "county": "Wake",
+        "state": "NC",
+        "source": "https://www.raleighneurology.com/about-us/locations-directions/"
+      },
+      {
+        "name": "Raleigh Neurology Associates Durham office",
+        "place": "Durham",
+        "county": "Durham",
+        "state": "NC",
+        "source": "https://www.raleighneurology.com/about-us/locations-directions/"
+      }
+    ]
+  },
+  {
+    "id": "rti",
+    "name": "RTI International",
+    "kind": "research institute",
+    "parent": null,
+    "homepage": "https://www.rti.org/",
+    "ror": "https://ror.org/052tfza37",
+    "sites": [
+      {
+        "name": "RTI International headquarters",
+        "place": "Research Triangle Park",
+        "county": "Durham",
+        "state": "NC",
+        "source": "https://www.rti.org/office-locations"
+      }
+    ]
+  },
+  {
+    "id": "rti-health-solutions",
+    "name": "RTI Health Solutions",
+    "kind": "company",
+    "parent": "rti",
+    "homepage": "https://www.rtihs.org/",
+    "ror": "https://ror.org/032nh7f71",
+    "sites": [
+      {
+        "name": "RTI Health Solutions headquarters",
+        "place": "Research Triangle Park",
+        "county": "Durham",
+        "state": "NC",
+        "source": "https://www.rtihs.org/office-locations"
+      }
+    ]
+  },
+  {
+    "id": "saint-augustines-university",
+    "name": "Saint Augustine’s University",
+    "kind": "university",
+    "parent": null,
+    "homepage": "https://www.st-aug.edu/",
+    "ror": "https://ror.org/054vvj456",
+    "sites": [
+      {
+        "name": "Raleigh campus",
+        "place": "Raleigh",
+        "county": "Wake",
+        "state": "NC",
+        "source": "https://www.st-aug.edu/visitors/"
+      }
+    ]
+  },
+  {
+    "id": "shaw-university",
+    "name": "Shaw University",
+    "kind": "university",
+    "parent": null,
+    "homepage": "https://www.shawu.edu/",
+    "ror": "https://ror.org/049x01c36",
+    "sites": [
+      {
+        "name": "Main campus",
+        "place": "Raleigh",
+        "county": "Wake",
+        "state": "NC",
+        "source": "https://bearsnet.shawu.edu/ICS/Admissions/Raleigh_-_Main_Campus.jnz"
+      }
+    ]
+  },
+  {
+    "id": "unc",
+    "name": "University of North Carolina at Chapel Hill",
+    "kind": "university",
+    "parent": null,
+    "homepage": "https://www.unc.edu/",
+    "ror": "https://ror.org/0130frc33",
+    "sites": [
+      {
+        "name": "Main campus",
+        "place": "Chapel Hill",
+        "county": "Orange",
+        "state": "NC",
+        "source": "https://www.visitchapelhill.org/maps-info/about-orange-county/unc-chapel-hill/"
+      }
+    ]
+  },
+  {
+    "id": "unc-adams-dentistry",
+    "name": "UNC Adams School of Dentistry",
+    "kind": "university",
+    "parent": "unc",
+    "homepage": "https://dentistry.unc.edu/",
+    "ror": null,
+    "sites": [
+      {
+        "name": "UNC Adams School of Dentistry",
+        "place": "Chapel Hill",
+        "county": "Orange",
+        "state": "NC",
+        "source": "https://dentistry.unc.edu/"
+      }
+    ]
+  },
+  {
+    "id": "unc-basnight-cancer-hospital",
+    "name": "N.C. Basnight Cancer Hospital",
+    "kind": "hospital or health system",
+    "parent": "unc-hospitals",
+    "homepage": "https://www.unchealth.org/care-services/locations/nc-basnight-cancer-hospital-unc-hospitals",
+    "ror": null,
+    "sites": [
+      {
+        "name": "N.C. Basnight Cancer Hospital",
+        "place": "Chapel Hill",
+        "county": "Orange",
+        "state": "NC",
+        "source": "https://www.unchealth.org/care-services/locations/nc-basnight-cancer-hospital-unc-hospitals"
+      }
+    ]
+  },
+  {
+    "id": "unc-bric",
+    "name": "UNC Biomedical Research Imaging Center",
+    "kind": "research institute",
+    "parent": "unc-medicine",
+    "homepage": "https://www.med.unc.edu/bric/",
+    "ror": null,
+    "sites": [
+      {
+        "name": "UNC Biomedical Research Imaging Center",
+        "place": "Chapel Hill",
+        "county": "Orange",
+        "state": "NC",
+        "source": "https://www.med.unc.edu/bric/"
+      }
+    ]
+  },
+  {
+    "id": "unc-carolina-population-center",
+    "name": "Carolina Population Center",
+    "kind": "research institute",
+    "parent": "unc",
+    "homepage": "https://www.cpc.unc.edu/",
+    "ror": null,
+    "sites": [
+      {
+        "name": "Carolina Population Center",
+        "place": "Chapel Hill",
+        "county": "Orange",
+        "state": "NC",
+        "source": "https://www.cpc.unc.edu/"
+      }
+    ]
+  },
+  {
+    "id": "unc-cchi",
+    "name": "Carolina Center for Health Informatics",
+    "kind": "research institute",
+    "parent": "unc-medicine",
+    "homepage": "https://cchi.web.unc.edu/",
+    "ror": null,
+    "sites": [
+      {
+        "name": "Carolina Center for Health Informatics",
+        "place": "Chapel Hill",
+        "county": "Orange",
+        "state": "NC",
+        "source": "https://cchi.web.unc.edu/"
+      }
+    ]
+  },
+  {
+    "id": "unc-childrens-hospital",
+    "name": "N.C. Children's Hospital",
+    "kind": "hospital or health system",
+    "parent": "unc-hospitals",
+    "homepage": "https://www.unchealth.org/care-services/locations/nc-childrens-hospital-unc-hospitals",
+    "ror": null,
+    "sites": [
+      {
+        "name": "N.C. Children's Hospital",
+        "place": "Chapel Hill",
+        "county": "Orange",
+        "state": "NC",
+        "source": "https://www.unchealth.org/care-services/locations/nc-childrens-hospital-unc-hospitals"
+      }
+    ]
+  },
+  {
+    "id": "unc-eshelman-pharmacy",
+    "name": "UNC Eshelman School of Pharmacy",
+    "kind": "university",
+    "parent": "unc",
+    "homepage": "https://pharmacy.unc.edu/",
+    "ror": null,
+    "sites": [
+      {
+        "name": "UNC Eshelman School of Pharmacy",
+        "place": "Chapel Hill",
+        "county": "Orange",
+        "state": "NC",
+        "source": "https://pharmacy.unc.edu/"
+      }
+    ]
+  },
+  {
+    "id": "unc-fpg",
+    "name": "Frank Porter Graham Child Development Institute",
+    "kind": "research institute",
+    "parent": "unc",
+    "homepage": "https://fpg.unc.edu/",
+    "ror": null,
+    "sites": [
+      {
+        "name": "Frank Porter Graham Child Development Institute",
+        "place": "Chapel Hill",
+        "county": "Orange",
+        "state": "NC",
+        "source": "https://fpg.unc.edu/"
+      }
+    ]
+  },
+  {
+    "id": "unc-gillings",
+    "name": "UNC Gillings School of Global Public Health",
+    "kind": "university",
+    "parent": "unc",
+    "homepage": "https://sph.unc.edu/",
+    "ror": null,
+    "sites": [
+      {
+        "name": "UNC Gillings School of Global Public Health",
+        "place": "Chapel Hill",
+        "county": "Orange",
+        "state": "NC",
+        "source": "https://sph.unc.edu/"
+      }
+    ]
+  },
+  {
+    "id": "unc-health",
+    "name": "UNC Health",
+    "kind": "hospital or health system",
+    "parent": null,
+    "homepage": "https://www.unchealth.org/",
+    "ror": "https://ror.org/00qz24g20",
+    "sites": [
+      {
+        "name": "UNC Medical Center, Chapel Hill",
+        "place": "Chapel Hill",
+        "county": "Orange",
+        "state": "NC",
+        "source": "https://www.unchealth.org/care-services/locations/nc-memorial-hospital-unc-hospitals"
+      },
+      {
+        "name": "UNC Hospitals Hillsborough Campus",
+        "place": "Hillsborough",
+        "county": "Orange",
+        "state": "NC",
+        "source": "https://www.unchealth.org/care-services/locations/unc-hospitals-hillsborough-campus"
+      },
+      {
+        "name": "Rex Hospital",
+        "place": "Raleigh",
+        "county": "Wake",
+        "state": "NC",
+        "source": "https://info.ncdhhs.gov/dhsr/data/Hllist.pdf#page=34"
+      },
+      {
+        "name": "UNC Health Rex at Holly Springs",
+        "place": "Holly Springs",
+        "county": "Wake",
+        "state": "NC",
+        "source": "https://www.unchealth.org/care-services/locations/unc-health-rex-at-holly-springs"
+      }
+    ]
+  },
+  {
+    "id": "unc-hospitals",
+    "name": "University of North Carolina Hospitals",
+    "kind": "hospital or health system",
+    "parent": "unc-health",
+    "homepage": "https://www.unchealth.org/",
+    "ror": "https://ror.org/0355zfr67",
+    "sites": [
+      {
+        "name": "UNC Medical Center",
+        "place": "Chapel Hill",
+        "county": "Orange",
+        "state": "NC",
+        "source": "https://www.unchealth.org/care-services/locations/nc-memorial-hospital-unc-hospitals"
+      },
+      {
+        "name": "UNC Hospitals Hillsborough Campus",
+        "place": "Hillsborough",
+        "county": "Orange",
+        "state": "NC",
+        "source": "https://www.unchealth.org/care-services/locations/unc-hospitals-hillsborough-campus"
+      }
+    ]
+  },
+  {
+    "id": "unc-hospitals-hillsborough",
+    "name": "UNC Hospitals Hillsborough Campus",
+    "kind": "hospital or health system",
+    "parent": "unc-hospitals",
+    "homepage": "https://www.unchealth.org/",
+    "ror": null,
+    "sites": [
+      {
+        "name": "UNC Hospitals Hillsborough Campus",
+        "place": "Hillsborough",
+        "county": "Orange",
+        "state": "NC",
+        "source": "https://news.unchealthcare.org/2022/05/new-tower-at-unc-hospitals-hillsborough-campus-now-open/"
+      }
+    ]
+  },
+  {
+    "id": "unc-lineberger",
+    "name": "UNC Lineberger Comprehensive Cancer Center",
+    "kind": "research institute",
+    "parent": "unc",
+    "homepage": "https://unclineberger.org/",
+    "ror": "https://ror.org/043ehm030",
+    "sites": [
+      {
+        "name": "UNC Lineberger Comprehensive Cancer Center",
+        "place": "Chapel Hill",
+        "county": "Orange",
+        "state": "NC",
+        "source": "https://ror.org/043ehm030"
+      }
+    ]
+  },
+  {
+    "id": "unc-medicine",
+    "name": "UNC School of Medicine",
+    "kind": "university",
+    "parent": "unc",
+    "homepage": "https://www.med.unc.edu/",
+    "ror": null,
+    "sites": [
+      {
+        "name": "UNC School of Medicine",
+        "place": "Chapel Hill",
+        "county": "Orange",
+        "state": "NC",
+        "source": "https://www.med.unc.edu/"
+      }
+    ]
+  },
+  {
+    "id": "unc-memorial-hospital",
+    "name": "N.C. Memorial Hospital",
+    "kind": "hospital or health system",
+    "parent": "unc-hospitals",
+    "homepage": "https://www.unchealth.org/care-services/locations/nc-memorial-hospital-unc-hospitals",
+    "ror": null,
+    "sites": [
+      {
+        "name": "N.C. Memorial Hospital",
+        "place": "Chapel Hill",
+        "county": "Orange",
+        "state": "NC",
+        "source": "https://www.unchealth.org/care-services/locations/nc-memorial-hospital-unc-hospitals"
+      }
+    ]
+  },
+  {
+    "id": "unc-neurosciences-hospital",
+    "name": "N.C. Neurosciences Hospital",
+    "kind": "hospital or health system",
+    "parent": "unc-hospitals",
+    "homepage": "https://www.unchealth.org/care-services/locations/nc-neurosciences-hospital-unc-hospitals",
+    "ror": null,
+    "sites": [
+      {
+        "name": "N.C. Neurosciences Hospital",
+        "place": "Chapel Hill",
+        "county": "Orange",
+        "state": "NC",
+        "source": "https://www.unchealth.org/care-services/locations/nc-neurosciences-hospital-unc-hospitals"
+      }
+    ]
+  },
+  {
+    "id": "unc-nursing",
+    "name": "UNC School of Nursing",
+    "kind": "university",
+    "parent": "unc",
+    "homepage": "https://nursing.unc.edu/",
+    "ror": null,
+    "sites": [
+      {
+        "name": "UNC School of Nursing",
+        "place": "Chapel Hill",
+        "county": "Orange",
+        "state": "NC",
+        "source": "https://nursing.unc.edu/"
+      }
+    ]
+  },
+  {
+    "id": "unc-renci",
+    "name": "Renaissance Computing Institute",
+    "kind": "research institute",
+    "parent": "unc",
+    "homepage": "https://renci.org/",
+    "ror": "https://ror.org/01s91ey96",
+    "sites": [
+      {
+        "name": "Renaissance Computing Institute",
+        "place": "Chapel Hill",
+        "county": "Orange",
+        "state": "NC",
+        "source": "https://ror.org/01s91ey96"
+      }
+    ]
+  },
+  {
+    "id": "unc-rex",
+    "name": "UNC Health Rex",
+    "kind": "hospital or health system",
+    "parent": "unc-health",
+    "homepage": "https://www.unchealth.org/",
+    "ror": null,
+    "sites": [
+      {
+        "name": "Rex Hospital",
+        "place": "Raleigh",
+        "county": "Wake",
+        "state": "NC",
+        "source": "https://info.ncdhhs.gov/dhsr/data/Hllist.pdf#page=34"
+      },
+      {
+        "name": "UNC Health Rex at Holly Springs",
+        "place": "Holly Springs",
+        "county": "Wake",
+        "state": "NC",
+        "source": "https://www.unchealth.org/care-services/locations/unc-health-rex-at-holly-springs"
+      }
+    ]
+  },
+  {
+    "id": "unc-rex-holly-springs",
+    "name": "UNC Health Rex at Holly Springs",
+    "kind": "hospital or health system",
+    "parent": "unc-rex",
+    "homepage": "https://www.unchealth.org/care-services/locations/unc-health-rex-at-holly-springs",
+    "ror": null,
+    "sites": [
+      {
+        "name": "Rex Holly Springs Hospital",
+        "place": "Holly Springs",
+        "county": "Wake",
+        "state": "NC",
+        "source": "https://www.unchealth.org/care-services/locations/unc-health-rex-at-holly-springs"
+      }
+    ]
+  },
+  {
+    "id": "unc-rex-hospital",
+    "name": "Rex Hospital",
+    "kind": "hospital or health system",
+    "parent": "unc-rex",
+    "homepage": "https://www.unchealth.org/",
+    "ror": "https://ror.org/03teaad16",
+    "sites": [
+      {
+        "name": "Rex Hospital",
+        "place": "Raleigh",
+        "county": "Wake",
+        "state": "NC",
+        "source": "https://info.ncdhhs.gov/dhsr/data/Hllist.pdf#page=34"
+      }
+    ]
+  },
+  {
+    "id": "unc-sheps",
+    "name": "Cecil G. Sheps Center for Health Services Research",
+    "kind": "research institute",
+    "parent": "unc",
+    "homepage": "https://www.shepscenter.unc.edu/",
+    "ror": null,
+    "sites": [
+      {
+        "name": "Cecil G. Sheps Center for Health Services Research",
+        "place": "Chapel Hill",
+        "county": "Orange",
+        "state": "NC",
+        "source": "https://www.shepscenter.unc.edu/"
+      }
+    ]
+  },
+  {
+    "id": "unc-thurston",
+    "name": "Thurston Arthritis Research Center",
+    "kind": "research institute",
+    "parent": "unc-medicine",
+    "homepage": "https://www.med.unc.edu/tarc/",
+    "ror": null,
+    "sites": [
+      {
+        "name": "Thurston Arthritis Research Center",
+        "place": "Chapel Hill",
+        "county": "Orange",
+        "state": "NC",
+        "source": "https://www.med.unc.edu/tarc/"
+      }
+    ]
+  },
+  {
+    "id": "unc-tracs",
+    "name": "North Carolina Translational and Clinical Sciences Institute",
+    "kind": "research institute",
+    "parent": "unc",
+    "homepage": "https://tracs.unc.edu/",
+    "ror": null,
+    "sites": [
+      {
+        "name": "North Carolina Translational and Clinical Sciences Institute",
+        "place": "Chapel Hill",
+        "county": "Orange",
+        "state": "NC",
+        "source": "https://tracs.unc.edu/"
+      }
+    ]
+  },
+  {
+    "id": "unc-wakebrook",
+    "name": "UNC WakeBrook",
+    "kind": "hospital or health system",
+    "parent": "unc-health",
+    "homepage": "https://www.unchealth.org/",
+    "ror": null,
+    "sites": [
+      {
+        "name": "UNC-operated WakeBrook campus",
+        "place": "Raleigh",
+        "county": "Wake",
+        "state": "NC",
+        "source": "https://info.ncdhhs.gov/dhsr/coneed/reviews/2024/jan/4337%20Wake%20WakeBrook%20Behavioral%20Health%20Facility%20080817%20No%20Review%20.pdf#page=2"
+      }
+    ]
+  },
+  {
+    "id": "unc-womens-hospital",
+    "name": "N.C. Women's Hospital",
+    "kind": "hospital or health system",
+    "parent": "unc-hospitals",
+    "homepage": "https://www.unchealth.org/care-services/locations/nc-womens-hospital-unc-hospitals",
+    "ror": null,
+    "sites": [
+      {
+        "name": "N.C. Women's Hospital",
+        "place": "Chapel Hill",
+        "county": "Orange",
+        "state": "NC",
+        "source": "https://www.unchealth.org/care-services/locations/nc-womens-hospital-unc-hospitals"
+      }
+    ]
+  },
+  {
+    "id": "wake-county-human-services",
+    "name": "Wake County Human Services",
+    "kind": "government",
+    "parent": null,
+    "homepage": "https://www.wake.gov/departments-government/wake-county-human-services-agency",
+    "ror": "https://ror.org/050bz3f23",
+    "sites": [
+      {
+        "name": "Wake County Human Services headquarters",
+        "place": "Raleigh",
+        "county": "Wake",
+        "state": "NC",
+        "source": "https://www.wake.gov/departments-government/wake-county-human-services-agency/contact-health-human-services"
+      }
+    ]
+  },
+  {
+    "id": "wake-county-public-health",
+    "name": "Wake County Public Health",
+    "kind": "government",
+    "parent": "wake-county-human-services",
+    "homepage": "https://www.wake.gov/departments-government/public-health",
+    "ror": null,
+    "sites": [
+      {
+        "name": "Wake County Public Health Center",
+        "place": "Raleigh",
+        "county": "Wake",
+        "state": "NC",
+        "source": "https://www.wake.gov/departments-government/public-health"
+      }
+    ]
+  },
+  {
+    "id": "wake-technical-community-college",
+    "name": "Wake Technical Community College",
+    "kind": "university",
+    "parent": null,
+    "homepage": "https://www.waketech.edu/",
+    "ror": "https://ror.org/03c69q147",
+    "sites": [
+      {
+        "name": "Southern Wake Campus",
+        "place": "Raleigh",
+        "county": "Wake",
+        "state": "NC",
+        "source": "https://www.waketech.edu/catalog/campus-locations-contact-information-and-maps"
+      },
+      {
+        "name": "Scott Northern Wake Campus",
+        "place": "Raleigh",
+        "county": "Wake",
+        "state": "NC",
+        "source": "https://www.waketech.edu/catalog/campus-locations-contact-information-and-maps"
+      },
+      {
+        "name": "Research Triangle Park Campus",
+        "place": "Morrisville",
+        "county": "Wake",
+        "state": "NC",
+        "source": "https://www.waketech.edu/catalog/campus-locations-contact-information-and-maps"
+      },
+      {
+        "name": "Perry Health Sciences Campus",
+        "place": "Raleigh",
+        "county": "Wake",
+        "state": "NC",
+        "source": "https://www.waketech.edu/catalog/campus-locations-contact-information-and-maps"
+      },
+      {
+        "name": "Eastern Wake Site",
+        "place": "Wendell",
+        "county": "Wake",
+        "state": "NC",
+        "source": "https://www.waketech.edu/catalog/campus-locations-contact-information-and-maps"
+      }
+    ]
+  },
+  {
+    "id": "wakemed",
+    "name": "WakeMed Health and Hospitals",
+    "kind": "hospital or health system",
+    "parent": null,
+    "homepage": "https://www.wakemed.org/",
+    "ror": "https://ror.org/01p510883",
+    "sites": [
+      {
+        "name": "Raleigh Campus",
+        "place": "Raleigh",
+        "county": "Wake",
+        "state": "NC",
+        "source": "https://www.wakemed.org/location/raleigh-campus"
+      },
+      {
+        "name": "Cary Hospital",
+        "place": "Cary",
+        "county": "Wake",
+        "state": "NC",
+        "source": "https://www.wakemed.org/location/cary-hospital"
+      },
+      {
+        "name": "North Hospital",
+        "place": "Raleigh",
+        "county": "Wake",
+        "state": "NC",
+        "source": "https://www.wakemed.org/location/north-hospital"
+      }
+    ]
+  },
+  {
+    "id": "wakemed-cary-hospital",
+    "name": "WakeMed Cary Hospital",
+    "kind": "hospital or health system",
+    "parent": "wakemed",
+    "homepage": "https://www.wakemed.org/location/cary-hospital",
+    "ror": null,
+    "sites": [
+      {
+        "name": "Cary Hospital",
+        "place": "Cary",
+        "county": "Wake",
+        "state": "NC",
+        "source": "https://www.wakemed.org/location/cary-hospital"
+      }
+    ]
+  },
+  {
+    "id": "wakemed-clinical-research-institute",
+    "name": "WakeMed Clinical Research Institute",
+    "kind": "research institute",
+    "parent": "wakemed",
+    "homepage": "https://www.wakemed.org/about-us/education-research-and-innovation/clinical-research-institute-cri",
+    "ror": null,
+    "sites": [
+      {
+        "name": "Clinical Research Institute",
+        "place": "Raleigh",
+        "county": "Wake",
+        "state": "NC",
+        "source": "https://www.wakemed.org/about-us/education-research-and-innovation/clinical-research-institute-cri"
+      }
+    ]
+  },
+  {
+    "id": "wakemed-north-hospital",
+    "name": "WakeMed North Hospital",
+    "kind": "hospital or health system",
+    "parent": "wakemed",
+    "homepage": "https://www.wakemed.org/location/north-hospital",
+    "ror": null,
+    "sites": [
+      {
+        "name": "North Hospital",
+        "place": "Raleigh",
+        "county": "Wake",
+        "state": "NC",
+        "source": "https://www.wakemed.org/location/north-hospital"
+      }
+    ]
+  },
+  {
+    "id": "wakemed-raleigh-campus",
+    "name": "WakeMed Raleigh Campus",
+    "kind": "hospital or health system",
+    "parent": "wakemed",
+    "homepage": "https://www.wakemed.org/location/raleigh-campus",
+    "ror": null,
+    "sites": [
+      {
+        "name": "Raleigh Campus",
+        "place": "Raleigh",
+        "county": "Wake",
+        "state": "NC",
+        "source": "https://www.wakemed.org/location/raleigh-campus"
+      }
+    ]
+  },
+  {
+    "id": "william-peace-university",
+    "name": "William Peace University",
+    "kind": "university",
+    "parent": null,
+    "homepage": "https://peace.edu/",
+    "ror": "https://ror.org/04j59hx92",
+    "sites": [
+      {
+        "name": "Main campus",
+        "place": "Raleigh",
+        "county": "Wake",
+        "state": "NC",
+        "source": "https://peace.edu/visitors/"
+      }
+    ]
+  }
+]

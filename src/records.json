@@ -1,0 +1,506 @@
+[
+  {
+    "id": "aspirin-dosing-cardiovascular-disease",
+    "kind": "publication",
+    "title": "Comparative Effectiveness of Aspirin Dosing in Cardiovascular Disease",
+    "institutions": [
+      "duke",
+      "unc"
+    ],
+    "topics": [
+      "clinical-care",
+      "cardiovascular"
+    ],
+    "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9908069/",
+    "publisher": "PubMed Central",
+    "date": "2021",
+    "identifier": "10.1056/NEJMoa2102137",
+    "related": [
+      "adaptable-aspirin-dosing"
+    ]
+  },
+  {
+    "id": "diffractive-acoustic-tomography",
+    "kind": "publication",
+    "title": "Three-dimensional diffractive acoustic tomography",
+    "institutions": [
+      "duke",
+      "nc-state"
+    ],
+    "topics": [
+      "medical-imaging",
+      "research-methods"
+    ],
+    "source": "https://pubmed.ncbi.nlm.nih.gov/39880853/",
+    "publisher": "PubMed",
+    "date": "2025",
+    "identifier": "10.1038/s41467-025-56435-3"
+  },
+  {
+    "id": "physical-activity-heart-failure",
+    "kind": "publication",
+    "title": "Accelerometer-Measured Physical Activity, Sedentary Time, and Heart Failure Risk in Women Aged 63 to 99 Years",
+    "institutions": [
+      "unc"
+    ],
+    "topics": [
+      "cardiovascular",
+      "public-health"
+    ],
+    "source": "https://pubmed.ncbi.nlm.nih.gov/38381446/",
+    "publisher": "PubMed",
+    "date": "2024",
+    "identifier": "10.1001/jamacardio.2023.5692"
+  },
+  {
+    "id": "hip-exoskeleton-weight",
+    "kind": "publication",
+    "title": "The effect of hip exoskeleton weight on kinematics, kinetics, and electromyography during human walking",
+    "institutions": [
+      "nc-state",
+      "unc"
+    ],
+    "topics": [
+      "rehabilitation"
+    ],
+    "source": "https://pubmed.ncbi.nlm.nih.gov/37004392/",
+    "publisher": "PubMed",
+    "date": "2023",
+    "identifier": "10.1016/j.jbiomech.2023.111552"
+  },
+  {
+    "id": "exercise-treatment-knee-osteoarthritis",
+    "kind": "publication",
+    "title": "Determining optimal diet/exercise treatment assignment for patients with symptomatic knee osteoarthritis using baseline gait forces",
+    "institutions": [
+      "unc"
+    ],
+    "topics": [
+      "osteoarthritis",
+      "rehabilitation"
+    ],
+    "source": "https://pubmed.ncbi.nlm.nih.gov/41141647/",
+    "publisher": "PubMed",
+    "date": "2025",
+    "identifier": "10.1016/j.ocarto.2025.100691"
+  },
+  {
+    "id": "social-determinants-outcome-measures",
+    "kind": "publication",
+    "title": "The Development of Social Determinants of Health Outcome Measures: The Role of Multisector Partnerships and Community Validation",
+    "institutions": [
+      "rti"
+    ],
+    "topics": [
+      "public-health",
+      "community-health"
+    ],
+    "source": "https://pubmed.ncbi.nlm.nih.gov/38936358/",
+    "publisher": "PubMed",
+    "date": "2025",
+    "identifier": "10.1097/PHH.0000000000001999"
+  },
+  {
+    "id": "clinical-value-consumer-wearables",
+    "kind": "publication",
+    "title": "Promise, proof and practice: how to realize the clinical value of consumer wearables",
+    "institutions": [
+      "duke"
+    ],
+    "topics": [
+      "digital-health",
+      "clinical-care"
+    ],
+    "source": "https://www.nature.com/articles/s44460-026-00121-4",
+    "publisher": "Nature Sensors",
+    "date": "2026",
+    "identifier": "10.1038/s44460-026-00121-4"
+  },
+  {
+    "id": "hip-exoskeleton-balance",
+    "kind": "study",
+    "title": "Improving Balance and Energetics of Walking Using a Hip Exoskeleton",
+    "institutions": [
+      "nc-state",
+      "unc"
+    ],
+    "topics": [
+      "rehabilitation"
+    ],
+    "source": "https://clinicaltrials.gov/study/NCT05447884",
+    "publisher": "ClinicalTrials.gov",
+    "date": "2022-07-07",
+    "identifier": "NCT05447884"
+  },
+  {
+    "id": "adaptable-aspirin-dosing",
+    "kind": "study",
+    "title": "Aspirin Dosing: A Patient-Centric Trial Assessing Benefits and Long-term Effectiveness",
+    "institutions": [
+      "duke",
+      "unc"
+    ],
+    "topics": [
+      "clinical-care",
+      "cardiovascular"
+    ],
+    "source": "https://clinicaltrials.gov/study/NCT02697916",
+    "publisher": "ClinicalTrials.gov",
+    "date": "2016-03-03",
+    "identifier": "NCT02697916",
+    "related": [
+      "aspirin-dosing-cardiovascular-disease"
+    ]
+  },
+  {
+    "id": "activity-pathway-osteoarthritis",
+    "kind": "study",
+    "title": "Physical Activity Pathway for Patients With Osteoarthritis in Primary Care",
+    "institutions": [
+      "unc"
+    ],
+    "topics": [
+      "clinical-care",
+      "osteoarthritis"
+    ],
+    "source": "https://clinicaltrials.gov/study/NCT04533711",
+    "publisher": "ClinicalTrials.gov",
+    "date": "2020-08-31",
+    "identifier": "NCT04533711"
+  },
+  {
+    "id": "posttraumatic-osteoarthritis-activity",
+    "kind": "study",
+    "title": "Preventing Posttraumatic Osteoarthritis With Physical Activity Promotion",
+    "institutions": [
+      "unc"
+    ],
+    "topics": [
+      "rehabilitation",
+      "osteoarthritis"
+    ],
+    "source": "https://clinicaltrials.gov/study/NCT04906499",
+    "publisher": "ClinicalTrials.gov",
+    "date": "2021-05-28",
+    "identifier": "NCT04906499"
+  },
+  {
+    "id": "hypertension-control",
+    "kind": "study",
+    "title": "Interventions to Improve Hypertension Control and Reduce Cardiovascular Disease Risk",
+    "institutions": [
+      "duke"
+    ],
+    "topics": [
+      "clinical-care",
+      "cardiovascular"
+    ],
+    "source": "https://clinicaltrials.gov/study/NCT00201136",
+    "publisher": "ClinicalTrials.gov",
+    "date": "2005-09-20",
+    "identifier": "NCT00201136"
+  },
+  {
+    "id": "vibratory-stimuli-knee-osteoarthritis",
+    "kind": "study",
+    "title": "Vibratory Stimuli: A Novel Rehabilitation Method for Preventing Post-traumatic Knee Osteoarthritis",
+    "institutions": [
+      "unc"
+    ],
+    "topics": [
+      "rehabilitation",
+      "osteoarthritis"
+    ],
+    "source": "https://clinicaltrials.gov/study/NCT02605876",
+    "publisher": "ClinicalTrials.gov",
+    "date": "2015-11-16",
+    "identifier": "NCT02605876"
+  },
+  {
+    "id": "osteoarthritis-primary-care-tools",
+    "kind": "study",
+    "title": "Osteoarthritis Care Tools for Primary Care Providers in Family Medicine and Geriatrics Clinics",
+    "institutions": [
+      "unc"
+    ],
+    "topics": [
+      "clinical-care",
+      "osteoarthritis"
+    ],
+    "source": "https://clinicaltrials.gov/study/NCT07925710",
+    "publisher": "ClinicalTrials.gov",
+    "date": "2026-11-09",
+    "identifier": "NCT07925710"
+  },
+  {
+    "id": "chronic-kidney-disease-lifestyle",
+    "kind": "study",
+    "title": "Multi-component Lifestyle Intervention to Improve Outcomes in Chronic Kidney Disease",
+    "institutions": [
+      "duke"
+    ],
+    "topics": [
+      "clinical-care",
+      "cardiovascular"
+    ],
+    "source": "https://clinicaltrials.gov/study/NCT07633145",
+    "publisher": "ClinicalTrials.gov",
+    "date": "2026-06-08",
+    "identifier": "NCT07633145"
+  },
+  {
+    "id": "icu-survivor-mobile-mindfulness",
+    "kind": "study",
+    "title": "Self-directed Mobile Mindfulness to Address ICU Survivors' Psychological Distress",
+    "institutions": [
+      "duke"
+    ],
+    "topics": [
+      "clinical-care",
+      "digital-health"
+    ],
+    "source": "https://clinicaltrials.gov/study/NCT07634419",
+    "publisher": "ClinicalTrials.gov",
+    "date": "2026-06-08",
+    "identifier": "NCT07634419"
+  },
+  {
+    "id": "weight-management-cancer-survivors",
+    "kind": "study",
+    "title": "Weight Management After Cancer for Survivors in Rural Communities",
+    "institutions": [
+      "duke"
+    ],
+    "topics": [
+      "cancer",
+      "public-health"
+    ],
+    "source": "https://clinicaltrials.gov/study/NCT07426952",
+    "publisher": "ClinicalTrials.gov",
+    "date": "2026-02-23",
+    "identifier": "NCT07426952"
+  },
+  {
+    "id": "spharm-pdm",
+    "kind": "project",
+    "title": "SPHARM-PDM",
+    "institutions": [
+      "unc"
+    ],
+    "topics": [
+      "medical-imaging",
+      "research-methods"
+    ],
+    "source": "https://github.com/NIRALUser/SPHARM-PDM",
+    "publisher": "GitHub",
+    "evidence": "https://www.nitrc.org/projects/spharm-pdm"
+  },
+  {
+    "id": "batch-opensim",
+    "kind": "project",
+    "title": "BatchOpenSim",
+    "institutions": [
+      "unc"
+    ],
+    "topics": [
+      "rehabilitation",
+      "research-methods"
+    ],
+    "source": "https://github.com/UNC-Applied-Biomechanics-Laboratory/BatchOpenSim",
+    "publisher": "GitHub"
+  },
+  {
+    "id": "dame-flame",
+    "kind": "project",
+    "title": "dame-flame",
+    "institutions": [
+      "duke"
+    ],
+    "topics": [
+      "research-methods"
+    ],
+    "source": "https://github.com/almost-matching-exactly/DAME-FLAME-Python-Package",
+    "publisher": "GitHub",
+    "evidence": "https://scholars.duke.edu/publication/1470685"
+  },
+  {
+    "id": "breast-dense-tissue-segmentation",
+    "kind": "project",
+    "title": "3D Breast, Fibroglandular Tissue, and Blood Vessel Segmentation",
+    "institutions": [
+      "duke"
+    ],
+    "topics": [
+      "medical-imaging",
+      "cancer"
+    ],
+    "source": "https://github.com/mazurowski-lab/3D-Breast-FGT-and-Blood-Vessel-Segmentation",
+    "publisher": "GitHub",
+    "evidence": "https://www.nature.com/articles/s41598-024-54048-2"
+  },
+  {
+    "id": "slicer-segment-with-sam",
+    "kind": "project",
+    "title": "SegmentWithSAM",
+    "institutions": [
+      "duke"
+    ],
+    "topics": [
+      "medical-imaging"
+    ],
+    "source": "https://github.com/mazurowski-lab/SlicerSegmentWithSAM",
+    "publisher": "GitHub",
+    "evidence": "https://spark.duke.edu/resources/"
+  },
+  {
+    "id": "unigradicon",
+    "kind": "project",
+    "title": "uniGradICON",
+    "institutions": [
+      "unc"
+    ],
+    "topics": [
+      "medical-imaging",
+      "research-methods"
+    ],
+    "source": "https://github.com/uncbiag/uniGradICON",
+    "publisher": "GitHub",
+    "evidence": "https://arxiv.org/abs/2403.05780"
+  },
+  {
+    "id": "duke-breast-cancer-mri",
+    "kind": "dataset",
+    "title": "Dynamic contrast-enhanced magnetic resonance images of breast cancer patients with tumor locations",
+    "institutions": [
+      "duke"
+    ],
+    "topics": [
+      "medical-imaging",
+      "cancer"
+    ],
+    "source": "https://www.cancerimagingarchive.net/collection/duke-breast-cancer-mri/",
+    "publisher": "The Cancer Imaging Archive",
+    "date": "2021",
+    "identifier": "10.7937/TCIA.e3sv-re93"
+  },
+  {
+    "id": "wearable-robot-body-image",
+    "kind": "dataset",
+    "title": "Projecting the new body: How body image evolves during learning to walk with a wearable robot",
+    "institutions": [
+      "nc-state"
+    ],
+    "topics": [
+      "rehabilitation"
+    ],
+    "source": "https://datadryad.org/dataset/doi:10.5061/dryad.6hdr7srf6",
+    "publisher": "Dryad",
+    "date": "2026-01-08",
+    "identifier": "10.5061/dryad.6hdr7srf6"
+  },
+  {
+    "id": "gait-dynamic-stability",
+    "kind": "dataset",
+    "title": "Does dynamic stability govern propulsive force generation in human walking?",
+    "institutions": [
+      "nc-state",
+      "unc"
+    ],
+    "topics": [
+      "rehabilitation",
+      "research-methods"
+    ],
+    "source": "https://datadryad.org/dataset/doi:10.5061/dryad.33hc6",
+    "publisher": "Dryad",
+    "date": "2017-10-27",
+    "identifier": "10.5061/dryad.33hc6"
+  },
+  {
+    "id": "post-acl-reconstruction-rehabilitation",
+    "kind": "dataset",
+    "title": "Post-ACL reconstruction surgery rehabilitation dataset using isokinetic dynamometer and wearable IMUs",
+    "institutions": [
+      "unc"
+    ],
+    "topics": [
+      "rehabilitation",
+      "digital-health"
+    ],
+    "source": "https://datadryad.org/dataset/doi:10.5061/dryad.66t1g1k4j",
+    "publisher": "Dryad",
+    "date": "2022-06-10",
+    "identifier": "10.5061/dryad.66t1g1k4j"
+  },
+  {
+    "id": "north-carolina-county-health-data-book",
+    "kind": "regional-data",
+    "title": "2025 County Health Data Book",
+    "institutions": [
+      "nc-dhhs"
+    ],
+    "topics": [
+      "public-health",
+      "community-health"
+    ],
+    "source": "https://schs.dph.ncdhhs.gov/data/databook/index.htm",
+    "publisher": "NC State Center for Health Statistics",
+    "coverage": [
+      "orange",
+      "durham",
+      "wake"
+    ],
+    "date": "2025"
+  },
+  {
+    "id": "durham-community-health-dashboard",
+    "kind": "regional-data",
+    "title": "Durham County Community Health Assessment County-Wide Data Dashboard",
+    "institutions": [
+      "durham-public-health"
+    ],
+    "topics": [
+      "public-health",
+      "community-health"
+    ],
+    "source": "https://dconc.gov/Public-Health/Health-Data-and-Records",
+    "publisher": "Durham County",
+    "coverage": [
+      "durham"
+    ]
+  },
+  {
+    "id": "orange-community-health-assessment",
+    "kind": "regional-data",
+    "title": "Orange County Community Health Assessment",
+    "institutions": [
+      "orange-health"
+    ],
+    "topics": [
+      "public-health",
+      "community-health"
+    ],
+    "source": "https://orangecountync.gov/218/Community-Health-Assessment",
+    "publisher": "Orange County",
+    "coverage": [
+      "orange"
+    ]
+  },
+  {
+    "id": "wake-community-health-survey-tables",
+    "kind": "regional-data",
+    "title": "Wake CHNA 2025 Community Health Opinion Survey Tables",
+    "institutions": [
+      "live-well-wake"
+    ],
+    "topics": [
+      "public-health",
+      "community-health"
+    ],
+    "source": "https://livewellwake.org/wake-chna-2025-community-health-opinion-survey-tables/",
+    "publisher": "Live Well Wake",
+    "date": "2025",
+    "coverage": [
+      "wake"
+    ]
+  }
+]
