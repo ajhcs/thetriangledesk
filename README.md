@@ -2,26 +2,53 @@
 
 A source-linked health research directory for Raleigh, Durham, Chapel Hill, and Research Triangle Park. It covers Orange, Durham, and Wake counties.
 
+## How it runs
+
+The site runs on Cloudflare the same way as The Valley Desk: a Worker renders every page per request from a D1 database, and static files (CSS, scripts, fonts, the archive download) are served from `dist/` through the Worker's assets binding.
+
+- `npm run build` reads `data/` and `src/records.json`, computes profiles and similar research, and writes `dist/` (static assets) and `build/d1/` (ordered SQL load files). It takes about 15 seconds.
+- `migrations/` holds the D1 schema: one `works` table, join tables for institutions, topics, and subject headings, an FTS5 full-text index, and precomputed summaries.
+- `worker/` holds the Worker: page routing (`index.mjs`), search (`search.mjs`), D1 access (`store.mjs`), and the JSON API, feeds, sitemaps, `robots.txt`, and `llms.txt` (`api.mjs`).
+- `src/render.mjs` and `src/charts.mjs` are the page templates, shared by the build and the Worker.
+
+Wrangler needs Node.js 20 or later.
+
 ## Run locally
 
 ```sh
+npm install
 npm run build
-npm run preview
+npm run db:migrate:local
+npm run db:load:local
+npm run dev
 ```
 
-Open http://127.0.0.1:4173/. The build uses Node.js 18 or later and takes about 15 seconds. The preview uses Python 3. No application dependencies are required.
+Open http://127.0.0.1:8787/. Loading the local database takes about 15 seconds. Rebuild and reload after changing the data.
 
-The build writes about 67,300 pages to `dist/`, roughly 800 MB before compression. Any static host that serves directory index pages can serve it. Hosts with per-site file limits below 70,000 files will not fit the full build.
+## Deploy to Cloudflare
 
-## What the build produces
+One-time setup: run `npx wrangler d1 create the-triangle-desk` and put the returned ID in `wrangler.jsonc` as `database_id`. Add a custom domain under `routes` when one is chosen.
 
-- **Home** with the county triangle (works per county and works shared between counties), a monthly publication chart, topics, formats, institutions, recent work, and this year's most-studied subjects.
-- **Search** at `/discover/works/`. The browser loads a compact index split by publication year, newest first. Filters cover format, topic, county, year, open access, evidence label, institution, journal, and subject heading. All filters are kept in the URL.
-- **A page for every publication** at `/discover/publication/<slug>/`, with Triangle authors highlighted, the affiliation evidence, identifiers, subject headings, similar research, and more from the same institution and topic.
-- **Profiles** for every institution, topic, and county, with monthly volume, topics, collaborators, journals, and subject headings.
-- **Institutions** directory grouped by organization, and **Connections**, which shows cross-county work and co-authorship between institutions.
-- **Curated listings** for software, clinical studies, research datasets, and regional datasets from `src/records.json`.
-- An Atom feed of the 100 newest works, a catalog summary at `/api/catalog.json`, and copies of the archive files under `/api/`.
+Each edition:
+
+```sh
+npm run build
+npm run db:migrate:remote
+npm run db:load:remote
+npm run deploy
+```
+
+A load replaces the directory tables, so pages can be incomplete while it runs. HTML responses are cached at the edge for five minutes.
+
+## Pages and endpoints
+
+- **Home** with the county triangle, a monthly publication chart, topics, formats, institutions, recent work, and this year's most-studied subjects.
+- **Search** at `/discover/works/`: full-text search with filters for format, topic, county, year, open access, evidence label, institution, journal, and subject heading, plus facet counts and numbered pages. Every search links its Atom feed and its JSON.
+- **A page for every work** at `/discover/publication/<slug>/` and `/discover/listing/<id>/`, with Triangle authors highlighted, affiliation evidence, identifiers, subject headings, similar research, and more from the same institution and topic.
+- **Profiles** for every institution, topic, and county, each with a scoped feed. An **Institutions** directory and a **Connections** page.
+- **Curated listings** for software, clinical studies, research datasets, and regional datasets.
+- **API:** `/api/directory/works` (search as JSON), `/api/directory/works/{id}`, `/api/directory/institutions`, `/api/directory/summary`, described in `/api/openapi.json`.
+- **Feeds and crawlers:** `/discover/updates.xml` takes any search filter. `/sitemap.xml`, `/robots.txt`, and `/llms.txt`.
 
 ## Publication archive
 
@@ -38,9 +65,8 @@ The [archive manifest](data/publications-manifest.json) includes counts and SHA-
 - `data/` holds the publication archive and institution reference.
 - `src/records.json` holds the curated listings. Each needs a source URL and Triangle institutional evidence or county coverage.
 - `src/catalog.mjs` holds the counties, topics, formats, short institution names, and the catalog edition date.
-- `src/data.mjs` loads and profiles the data and computes similar research.
-- `src/render.mjs` and `src/charts.mjs` hold the page templates and figures.
-- `src/assets/` holds the stylesheet, search and theme scripts, brand mark, and fonts.
+- `src/data.mjs` loads and profiles the data and computes similar research at build time.
+- `src/assets/` holds the stylesheet, scripts, brand mark, and fonts.
 
 ## Credits
 
