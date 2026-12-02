@@ -9,7 +9,7 @@
     ],
     "topics": [
       "clinical-care",
-      "cardiovascular"
+      "disease-research"
     ],
     "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9908069/",
     "publisher": "PubMed Central",
@@ -20,71 +20,6 @@
     ]
   },
   {
-    "id": "diffractive-acoustic-tomography",
-    "kind": "publication",
-    "title": "Three-dimensional diffractive acoustic tomography",
-    "institutions": [
-      "duke",
-      "nc-state"
-    ],
-    "topics": [
-      "medical-imaging",
-      "research-methods"
-    ],
-    "source": "https://pubmed.ncbi.nlm.nih.gov/39880853/",
-    "publisher": "PubMed",
-    "date": "2025",
-    "identifier": "10.1038/s41467-025-56435-3"
-  },
-  {
-    "id": "physical-activity-heart-failure",
-    "kind": "publication",
-    "title": "Accelerometer-Measured Physical Activity, Sedentary Time, and Heart Failure Risk in Women Aged 63 to 99 Years",
-    "institutions": [
-      "unc"
-    ],
-    "topics": [
-      "cardiovascular",
-      "public-health"
-    ],
-    "source": "https://pubmed.ncbi.nlm.nih.gov/38381446/",
-    "publisher": "PubMed",
-    "date": "2024",
-    "identifier": "10.1001/jamacardio.2023.5692"
-  },
-  {
-    "id": "hip-exoskeleton-weight",
-    "kind": "publication",
-    "title": "The effect of hip exoskeleton weight on kinematics, kinetics, and electromyography during human walking",
-    "institutions": [
-      "nc-state",
-      "unc"
-    ],
-    "topics": [
-      "rehabilitation"
-    ],
-    "source": "https://pubmed.ncbi.nlm.nih.gov/37004392/",
-    "publisher": "PubMed",
-    "date": "2023",
-    "identifier": "10.1016/j.jbiomech.2023.111552"
-  },
-  {
-    "id": "exercise-treatment-knee-osteoarthritis",
-    "kind": "publication",
-    "title": "Determining optimal diet/exercise treatment assignment for patients with symptomatic knee osteoarthritis using baseline gait forces",
-    "institutions": [
-      "unc"
-    ],
-    "topics": [
-      "osteoarthritis",
-      "rehabilitation"
-    ],
-    "source": "https://pubmed.ncbi.nlm.nih.gov/41141647/",
-    "publisher": "PubMed",
-    "date": "2025",
-    "identifier": "10.1016/j.ocarto.2025.100691"
-  },
-  {
     "id": "social-determinants-outcome-measures",
     "kind": "publication",
     "title": "The Development of Social Determinants of Health Outcome Measures: The Role of Multisector Partnerships and Community Validation",
@@ -92,8 +27,7 @@
       "rti"
     ],
     "topics": [
-      "public-health",
-      "community-health"
+      "public-health"
     ],
     "source": "https://pubmed.ncbi.nlm.nih.gov/38936358/",
     "publisher": "PubMed",
@@ -108,7 +42,6 @@
       "duke"
     ],
     "topics": [
-      "digital-health",
       "clinical-care"
     ],
     "source": "https://www.nature.com/articles/s44460-026-00121-4",
@@ -142,7 +75,7 @@
     ],
     "topics": [
       "clinical-care",
-      "cardiovascular"
+      "disease-research"
     ],
     "source": "https://clinicaltrials.gov/study/NCT02697916",
     "publisher": "ClinicalTrials.gov",
@@ -161,7 +94,7 @@
     ],
     "topics": [
       "clinical-care",
-      "osteoarthritis"
+      "disease-research"
     ],
     "source": "https://clinicaltrials.gov/study/NCT04533711",
     "publisher": "ClinicalTrials.gov",
@@ -177,7 +110,7 @@
     ],
     "topics": [
       "rehabilitation",
-      "osteoarthritis"
+      "disease-research"
     ],
     "source": "https://clinicaltrials.gov/study/NCT04906499",
     "publisher": "ClinicalTrials.gov",
@@ -193,7 +126,7 @@
     ],
     "topics": [
       "clinical-care",
-      "cardiovascular"
+      "disease-research"
     ],
     "source": "https://clinicaltrials.gov/study/NCT00201136",
     "publisher": "ClinicalTrials.gov",
@@ -209,7 +142,7 @@
     ],
     "topics": [
       "rehabilitation",
-      "osteoarthritis"
+      "disease-research"
     ],
     "source": "https://clinicaltrials.gov/study/NCT02605876",
     "publisher": "ClinicalTrials.gov",
@@ -225,7 +158,7 @@
     ],
     "topics": [
       "clinical-care",
-      "osteoarthritis"
+      "disease-research"
     ],
     "source": "https://clinicaltrials.gov/study/NCT07925710",
     "publisher": "ClinicalTrials.gov",
@@ -241,7 +174,7 @@
     ],
     "topics": [
       "clinical-care",
-      "cardiovascular"
+      "disease-research"
     ],
     "source": "https://clinicaltrials.gov/study/NCT07633145",
     "publisher": "ClinicalTrials.gov",
@@ -256,8 +189,7 @@
       "duke"
     ],
     "topics": [
-      "clinical-care",
-      "digital-health"
+      "clinical-care"
     ],
     "source": "https://clinicaltrials.gov/study/NCT07634419",
     "publisher": "ClinicalTrials.gov",
@@ -272,7 +204,7 @@
       "duke"
     ],
     "topics": [
-      "cancer",
+      "disease-research",
       "public-health"
     ],
     "source": "https://clinicaltrials.gov/study/NCT07426952",
@@ -289,7 +221,7 @@
     ],
     "topics": [
       "medical-imaging",
-      "research-methods"
+      "research-data"
     ],
     "source": "https://github.com/NIRALUser/SPHARM-PDM",
     "publisher": "GitHub",
@@ -304,7 +236,7 @@
     ],
     "topics": [
       "rehabilitation",
-      "research-methods"
+      "research-data"
     ],
     "source": "https://github.com/UNC-Applied-Biomechanics-Laboratory/BatchOpenSim",
     "publisher": "GitHub"
@@ -317,7 +249,7 @@
       "duke"
     ],
     "topics": [
-      "research-methods"
+      "research-data"
     ],
     "source": "https://github.com/almost-matching-exactly/DAME-FLAME-Python-Package",
     "publisher": "GitHub",
@@ -332,7 +264,7 @@
     ],
     "topics": [
       "medical-imaging",
-      "cancer"
+      "disease-research"
     ],
     "source": "https://github.com/mazurowski-lab/3D-Breast-FGT-and-Blood-Vessel-Segmentation",
     "publisher": "GitHub",
@@ -361,7 +293,7 @@
     ],
     "topics": [
       "medical-imaging",
-      "research-methods"
+      "research-data"
     ],
     "source": "https://github.com/uncbiag/uniGradICON",
     "publisher": "GitHub",
@@ -376,7 +308,7 @@
     ],
     "topics": [
       "medical-imaging",
-      "cancer"
+      "disease-research"
     ],
     "source": "https://www.cancerimagingarchive.net/collection/duke-breast-cancer-mri/",
     "publisher": "The Cancer Imaging Archive",
@@ -408,7 +340,7 @@
     ],
     "topics": [
       "rehabilitation",
-      "research-methods"
+      "research-data"
     ],
     "source": "https://datadryad.org/dataset/doi:10.5061/dryad.33hc6",
     "publisher": "Dryad",
@@ -424,7 +356,7 @@
     ],
     "topics": [
       "rehabilitation",
-      "digital-health"
+      "clinical-care"
     ],
     "source": "https://datadryad.org/dataset/doi:10.5061/dryad.66t1g1k4j",
     "publisher": "Dryad",
@@ -439,8 +371,7 @@
       "nc-dhhs"
     ],
     "topics": [
-      "public-health",
-      "community-health"
+      "public-health"
     ],
     "source": "https://schs.dph.ncdhhs.gov/data/databook/index.htm",
     "publisher": "NC State Center for Health Statistics",
@@ -456,11 +387,10 @@
     "kind": "regional-data",
     "title": "Durham County Community Health Assessment County-Wide Data Dashboard",
     "institutions": [
-      "durham-public-health"
+      "durham-county-public-health"
     ],
     "topics": [
-      "public-health",
-      "community-health"
+      "public-health"
     ],
     "source": "https://dconc.gov/Public-Health/Health-Data-and-Records",
     "publisher": "Durham County",
@@ -473,11 +403,10 @@
     "kind": "regional-data",
     "title": "Orange County Community Health Assessment",
     "institutions": [
-      "orange-health"
+      "orange-county-health-department"
     ],
     "topics": [
-      "public-health",
-      "community-health"
+      "public-health"
     ],
     "source": "https://orangecountync.gov/218/Community-Health-Assessment",
     "publisher": "Orange County",
@@ -493,8 +422,7 @@
       "live-well-wake"
     ],
     "topics": [
-      "public-health",
-      "community-health"
+      "public-health"
     ],
     "source": "https://livewellwake.org/wake-chna-2025-community-health-opinion-survey-tables/",
     "publisher": "Live Well Wake",
