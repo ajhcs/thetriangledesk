@@ -522,6 +522,34 @@ a.facet-option { text-decoration: none; }
 .month-group { margin-top: 2rem; }
 .month-label { padding-bottom: .4rem; border-bottom: 1.5px solid var(--rule); font-size: 1rem; font-family: var(--sans); font-weight: 700; letter-spacing: .06em; text-transform: uppercase; color: var(--muted); }
 
+/* Reader feedback --------------------------------------------------------------- */
+
+.trap { position: absolute; left: -10000px; width: 1px; height: 1px; overflow: hidden; }
+.feedback { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: .8rem 2rem; margin-top: clamp(2.2rem, 4vw, 3rem); padding: 1rem 0; border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); }
+.useful { display: flex; flex-wrap: wrap; align-items: center; gap: .5rem; }
+.useful p { margin-right: .4rem; font-weight: 650; }
+.useful button { min-width: 4.2rem; min-height: 2.5rem; padding: .3rem .9rem; border: 1px solid var(--line); border-radius: .4rem; background: var(--panel); font-weight: 650; }
+.useful button:hover { border-color: var(--brand); color: var(--brand); }
+.feedback-links { display: flex; flex-wrap: wrap; gap: .3rem 1.2rem; font-size: .92rem; }
+.jump { display: flex; flex-wrap: wrap; gap: .4rem; margin-top: 1.3rem; }
+.jump a { padding: .35rem .8rem; border: 1px solid var(--line); border-radius: 999px; background: var(--panel); color: var(--ink); font-size: .9rem; text-decoration: none; }
+.jump a:hover { border-color: var(--brand); color: var(--link); }
+.inbox-form { margin-top: 2.4rem; padding-top: .2rem; scroll-margin-top: 1rem; }
+.inbox-form h2 { margin-top: 0; padding-bottom: .4rem; border-bottom: 1.5px solid var(--rule); }
+.inbox-form form { display: grid; gap: 1rem; margin-top: 1rem; }
+.inbox-form form > .button { justify-self: start; }
+.field { display: grid; gap: .3rem; }
+.field label { font-weight: 650; font-size: .95rem; }
+.field .hint { margin: 0; color: var(--muted); font-size: .85rem; }
+.field :is(input, select, textarea) {
+  width: 100%; min-height: 2.75rem; padding: .55rem .75rem; border: 1px solid var(--line); border-radius: .4rem;
+  background: var(--panel); color: var(--ink); font: inherit; font-size: 1rem;
+}
+.field textarea { resize: vertical; line-height: 1.5; }
+.field :is(input, select, textarea):focus { border-color: var(--brand); outline: none; box-shadow: 0 0 0 3px color-mix(in srgb, var(--brand) 16%, transparent); }
+.field select { appearance: none; padding-right: 2.2rem; background: linear-gradient(45deg, transparent 50%, var(--muted) 50%) calc(100% - 16px) 52% / 6px 6px no-repeat, linear-gradient(135deg, var(--muted) 50%, transparent 50%) calc(100% - 10px) 52% / 6px 6px no-repeat var(--panel); }
+.prose .actions { display: flex; flex-wrap: wrap; gap: .6rem; }
+
 /* Footer ----------------------------------------------------------------------- */
 
 .footer { margin-top: clamp(3rem, 7vw, 5.5rem); }
@@ -540,10 +568,10 @@ a.facet-option { text-decoration: none; }
 .stars circle:nth-of-type(2) { fill: var(--orange); }
 .stars circle:nth-of-type(3) { fill: var(--wake); }
 .footer-body { margin-top: -1px; background: var(--pine-near); color: var(--footer-ink); }
-.footer-inner { display: grid; grid-template-columns: minmax(0, 1.2fr) minmax(0, 1fr) auto; gap: 1.5rem clamp(1.5rem, 4vw, 3rem); align-items: start; padding-block: 1.2rem 2.4rem; }
+.footer-inner { display: grid; grid-template-columns: minmax(0, 1fr) auto auto; gap: 1.5rem clamp(1.5rem, 4vw, 3rem); align-items: start; padding-block: 1.2rem 2.4rem; }
 .footer .brand { color: var(--footer-ink); min-height: 2rem; }
 .footer-brand p { max-width: 26rem; margin-top: .5rem; color: color-mix(in srgb, var(--footer-ink) 78%, transparent); font-size: .88rem; }
-.footer-nav { display: flex; gap: 1rem clamp(2rem, 5vw, 4rem); }
+.footer-nav { display: flex; flex-wrap: wrap; gap: 1rem clamp(2rem, 5vw, 3.5rem); }
 .footer-nav h2 { margin-bottom: .4rem; color: color-mix(in srgb, var(--footer-ink) 70%, transparent); font: 700 .74rem var(--sans); letter-spacing: .09em; text-transform: uppercase; }
 .footer-nav div { display: flex; flex-direction: column; }
 .footer-nav a { display: inline-flex; align-items: center; min-height: 30px; color: var(--footer-link); font-size: .92rem; text-decoration: none; }

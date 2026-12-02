@@ -156,7 +156,7 @@ export async function sitemap(env, url) {
   if (name === 'pages') {
     const ctx = await context(env);
     const paths = ['/', '/discover/works/', '/discover/new/', '/discover/publications/', '/discover/institutions/', '/discover/connections/',
-      '/discover/data/', '/discover/methodology/', ...Object.values(kinds).map(kind => kind.path),
+      '/discover/data/', '/discover/methodology/', '/discover/suggest/', ...Object.values(kinds).map(kind => kind.path),
       ...Object.keys(topics).map(id => facetPath('topic', id)), ...Object.keys(counties).map(id => facetPath('county', id)),
       ...Object.keys(ctx.institutions).map(id => facetPath('institution', id))];
     return xml(`<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">${[...new Set(paths)].map(path => `<url><loc>${origin}${path}</loc><lastmod>${ctx.edition}</lastmod></url>`).join('')}</urlset>`);

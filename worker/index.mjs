@@ -6,9 +6,10 @@ import { counties, kinds, topics } from '../src/catalog.mjs';
 import { countyMap } from '../src/charts.mjs';
 import {
   connectionsPage, curatedKindPage, curatedRecord, dataPage, escape, facetPath, home, institutionPage, institutionsIndex,
-  methodologyPage, newPage, notFoundPage, profilePage, publicationRecord, publicationsPage, searchPage, worksPath,
+  methodologyPage, newPage, notFoundPage, profilePage, publicationRecord, publicationsPage, searchPage, suggestPage, worksPath,
 } from '../src/render.mjs';
 import { directoryApi, feed, llms, openApi, robots, sitemap } from './api.mjs';
+import { handleInbox, sentFromQuery, sitePath } from './inbox.mjs';
 import { readState, runSearch } from './search.mjs';
 import { cardsByGroup, cardsByKey, cardsByRowId, context, profileFor, summary, workBy } from './store.mjs';
 
@@ -74,6 +75,8 @@ async function route(request, env, url) {
   if (path === '/discover/institutions/') return html(institutionsIndex(ctx));
   if (path === '/discover/data/') return html(dataPage(ctx));
   if (path === '/discover/methodology/') return html(methodologyPage(ctx));
+  if (path === '/discover/suggest/') return html(suggestPage(ctx, { page: sitePath(url.searchParams.get('page')) }));
+  if (path === '/discover/suggest/sent/') return html(sentFromQuery(ctx, url));
   if (path === '/discover/connections/') {
     const data = await summary(env, 'connections');
     return html(connectionsPage(ctx, { ...data, matrix: new Map(data.matrix) }));
@@ -126,6 +129,14 @@ async function route(request, env, url) {
 export default {
   async fetch(request, env, executionContext) {
     const url = new URL(request.url);
+    if (request.method === 'POST' && url.pathname === '/discover/feedback') {
+      try {
+        return await handleInbox(request, env, url, await context(env));
+      } catch (error) {
+        console.error('feedback failed', error);
+        return new Response('Your message could not be saved. Please try again later.', { status: 503, headers: { 'content-type': 'text/plain; charset=utf-8' } });
+      }
+    }
     if (request.method !== 'GET' && request.method !== 'HEAD') {
       return new Response('Method not allowed', { status: 405, headers: { allow: 'GET, HEAD' } });
     }
@@ -133,7 +144,7 @@ export default {
       return Response.redirect(`${url.protocol}//${url.hostname.slice(4)}${url.pathname}${url.search}`, 301);
     }
     const cache = caches.default;
-    const cacheable = request.method === 'GET' && !url.pathname.startsWith('/api/directory') && env.EDGE_CACHE !== 'off';
+    const cacheable = request.method === 'GET' && !url.pathname.startsWith('/api/directory') && !url.pathname.startsWith('/discover/suggest/sent/') && env.EDGE_CACHE !== 'off';
     if (cacheable) {
       const hit = await cache.match(request);
       if (hit) return hit;
