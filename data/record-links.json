@@ -1,0 +1,4689 @@
+{
+  "checked": "2026-12-02",
+  "destinations": {
+    "biolincc:hlb00240315a": {
+      "title": "BioLINCC HLB00240315A",
+      "url": "https://biolincc.nhlbi.nih.gov/studies/ardsnet/"
+    },
+    "biolincc:hlb00500606a": {
+      "title": "BioLINCC HLB00500606A",
+      "url": "https://biolincc.nhlbi.nih.gov/studies/alveoli/"
+    },
+    "biolincc:hlb00650808a": {
+      "title": "BioLINCC HLB00650808A",
+      "url": "https://biolincc.nhlbi.nih.gov/studies/factt/"
+    },
+    "biolincc:hlb00660808a": {
+      "title": "BioLINCC HLB00660808A",
+      "url": "https://biolincc.nhlbi.nih.gov/studies/lasrs/"
+    },
+    "biolincc:hlb00881120a": {
+      "title": "BioLINCC HLB00881120A",
+      "url": "https://biolincc.nhlbi.nih.gov/studies/bmtctn0102/"
+    },
+    "biolincc:hlb00931212a": {
+      "title": "BioLINCC HLB00931212A",
+      "url": "https://biolincc.nhlbi.nih.gov/studies/h1n1/"
+    },
+    "biolincc:hlb01051313a": {
+      "title": "BioLINCC HLB01051313A",
+      "url": "https://biolincc.nhlbi.nih.gov/studies/alta/"
+    },
+    "biolincc:hlb01141426a": {
+      "title": "BioLINCC HLB01141426A",
+      "url": "https://biolincc.nhlbi.nih.gov/studies/hchssol/"
+    },
+    "biolincc:hlb01171414a": {
+      "title": "BioLINCC HLB01171414A",
+      "url": "https://biolincc.nhlbi.nih.gov/studies/eden/"
+    },
+    "biolincc:hlb01181414a": {
+      "title": "BioLINCC HLB01181414A",
+      "url": "https://biolincc.nhlbi.nih.gov/studies/omega/"
+    },
+    "biolincc:hlb01201414a": {
+      "title": "BioLINCC HLB01201414A",
+      "url": "https://biolincc.nhlbi.nih.gov/studies/sails/"
+    },
+    "biolincc:hlb01221515a": {
+      "title": "BioLINCC HLB01221515A",
+      "url": "https://biolincc.nhlbi.nih.gov/studies/aimhigh/"
+    },
+    "biolincc:hlb01261520a": {
+      "title": "Heart Failure: A Controlled Trial Investigating Outcomes of Exercise Training (HF-ACTION)",
+      "url": "https://biolincc.nhlbi.nih.gov/studies/hf_action/"
+    },
+    "biolincc:hlb01331616a": {
+      "title": "BioLINCC HLB01331616A",
+      "url": "https://biolincc.nhlbi.nih.gov/studies/coag/"
+    },
+    "dash:20225": {
+      "title": "Global Network Maternal Newborn Health Registry",
+      "url": "https://dash.nichd.nih.gov/study/20225"
+    },
+    "dash:226648": {
+      "title": "Pharmacokinetics of Clindamycin and Trimethoprim-Sulfamethoxazole in Infants and Children (PBPK) Datasets",
+      "url": "https://dash.nichd.nih.gov/study/226648"
+    },
+    "dbgap:phs000810": {
+      "title": "Hispanic Community Health Study /Study of Latinos (HCHS/SOL)",
+      "url": "https://www.ncbi.nlm.nih.gov/projects/gap/cgi-bin/study.cgi?study_id=phs000810.v2.p2"
+    },
+    "dbgap:phs001319": {
+      "title": "Glioma International Case Control Study (GICC)",
+      "url": "https://www.ncbi.nlm.nih.gov/projects/gap/cgi-bin/study.cgi?study_id=phs001319.v1.p1"
+    },
+    "dbgap:phs001713": {
+      "title": "LCCC 1108 (UNCseqTM)",
+      "url": "https://www.ncbi.nlm.nih.gov/projects/gap/cgi-bin/study.cgi?study_id=phs001713.v1.p1"
+    },
+    "dcri:tomorrow-301": {
+      "title": "TOMMORROW 301 Clinical Trial Dataset",
+      "url": "https://dcri.org/solutions/analytics-and-data-science/data-sharing/soar-data#tomorrow"
+    },
+    "doi:10.13026/77z6-9w59": {
+      "title": "MIMIC-IV-ED",
+      "url": "https://physionet.org/content/mimic-iv-ed/1.0/"
+    },
+    "doi:10.13026/cc78-ad74": {
+      "title": "OpenOximetry Repository",
+      "url": "https://physionet.org/content/openox-repo/1.0.0/"
+    },
+    "doi:10.13026/mcgk-1s42": {
+      "title": "ENCoDE, mEasuring skiN Color to correct pulse Oximetry DisparitiEs: skin tone and clinical data from a prospective trial on acute care patients.",
+      "url": "https://physionet.org/content/encode-skin-color/1.0.0/"
+    },
+    "doi:10.13026/phvt-3277": {
+      "title": "BOLD, a blood-gas and oximetry linked dataset",
+      "url": "https://physionet.org/content/blood-gas-oximetry/1.0/"
+    },
+    "doi:10.15139/s3/xexqxo": {
+      "title": "10.15139/s3/xexqxo",
+      "url": "https://dataverse.unc.edu/dataset.xhtml?persistentId=doi:10.15139/S3/XEXQXO"
+    },
+    "doi:10.17605/osf.io/8rg4h": {
+      "title": "SPIRIT-CONSORT-TM: a corpus for assessing transparency of clinical trial protocol and results publications",
+      "url": "https://osf.io/8rg4h/"
+    },
+    "doi:10.17605/osf.io/pu7f2": {
+      "title": "Wordsworth: A generative word dataset for comparison of speech representations in humans and neural networks",
+      "url": "https://osf.io/pu7f2/"
+    },
+    "doi:10.17605/osf.io/r26fh": {
+      "title": "ANPHY-Sleep",
+      "url": "https://osf.io/r26fh/"
+    },
+    "doi:10.17605/osf.io/wdr78": {
+      "title": "BOBsRepository",
+      "url": "https://osf.io/wdr78/"
+    },
+    "doi:10.17605/osf.io/wxy2v": {
+      "title": "Risk for Financial Exploitation: Characterizing the Role of Socioeconomic Status, Cognition, and Social Decision Making",
+      "url": "https://osf.io/wxy2v/"
+    },
+    "doi:10.17615/4a6p-ne76": {
+      "title": "Dataset for \"The Effects of Plantarflexor Weakness and Reduced Tendon Stiffness with Aging on Gait Stability\"",
+      "url": "https://cdr.lib.unc.edu/concern/data_sets/6d5707327"
+    },
+    "doi:10.17615/ect4-8e09": {
+      "title": "Enhancing post-acute mental health outcomes for patients with psychosis in Malawi through nurse-delivered community-based rehabilitation: The ENHANCE Pilot Trial ",
+      "url": "https://cdr.lib.unc.edu/concern/data_sets/4q77g796z"
+    },
+    "doi:10.18112/openneuro.ds003900.v1.1.1": {
+      "title": "TractoInferno: A large-scale, open-source, multi-site database for machine learning dMRI tractography",
+      "url": "https://openneuro.org/datasets/ds003900/versions/1.1.1"
+    },
+    "doi:10.18112/openneuro.ds005534.v1.0.0": {
+      "title": "MultiRat_se",
+      "url": "https://openneuro.org/datasets/ds005534/versions/1.0.0"
+    },
+    "doi:10.25452/figshare.plus.29328746.v2": {
+      "title": "<b><i>A Wearable Motion Capture Dataset for Gait Analysis Using IMUs and Shank-Mounted Egocentric Cameras</i></b>",
+      "url": "https://plus.figshare.com/articles/dataset/_b_i_A_Wearable_Motion_Capture_Dataset_for_Gait_Analysis_Using_IMUs_and_Shank-Mounted_Egocentric_Cameras_i_b_/29328746/2"
+    },
+    "doi:10.25934/00006005": {
+      "title": "Safety, Pharmacokinetics and Hemodynamic Effects of Ambrisentan in Single Ventricle Pediatric Patients",
+      "url": "https://dcri.org/solutions/analytics-and-data-science/data-sharing/soar-data#Ambrisentan"
+    },
+    "doi:10.26275/8ssx-gcil": {
+      "title": "Characterization of open-source Python package PyFibers to simulate electrical stimulation of model nerve fibers using NEURON",
+      "url": "https://sparc.science/datasets/484/version/1"
+    },
+    "doi:10.5061/dryad.4j0zpc8g1": {
+      "title": "Simulations of cochlear nucleus bushy cells reconstructed from serial blockface electron microscopy (V1.3)",
+      "url": "https://datadryad.org/dataset/doi:10.5061/dryad.4j0zpc8g1"
+    },
+    "doi:10.5061/dryad.6hdr7srf6": {
+      "title": "Data from: Projecting the new body: How body image evolves during learning to walk with a wearable robot",
+      "url": "https://datadryad.org/dataset/doi:10.5061/dryad.6hdr7srf6"
+    },
+    "doi:10.5061/dryad.9zw3r22jz": {
+      "title": "Data from: Health trade-offs of boiling drinking water with solid fuels: A modeling study",
+      "url": "https://datadryad.org/dataset/doi:10.5061/dryad.9zw3r22jz"
+    },
+    "doi:10.5061/dryad.c866t1gn7": {
+      "title": "Data for generating patient-specific computational models with point cloud data from human atrial electrophysiology studies",
+      "url": "https://datadryad.org/dataset/doi:10.5061/dryad.c866t1gn7"
+    },
+    "doi:10.5061/dryad.sn02v6x9t": {
+      "title": "Attitudes toward seeking mental health services and use of mobile technology survey",
+      "url": "https://datadryad.org/dataset/doi:10.5061/dryad.sn02v6x9t"
+    },
+    "doi:10.5281/zenodo.14341321": {
+      "title": "Dataset for \"Multidimensional library for the improved identification of per- and polyfluoroalkyl substances (PFAS)\"",
+      "url": "https://zenodo.org/doi/10.5281/zenodo.14341321"
+    },
+    "doi:10.5281/zenodo.14527770": {
+      "title": "Transcallosal inhibition does not influence motor recovery in subacute stroke",
+      "url": "https://doi.org/10.5281/zenodo.14527770"
+    },
+    "doi:10.5281/zenodo.15328429": {
+      "title": "Mitochondrial fission controls astrocyte morphogenesis and organization in the cortex",
+      "url": "https://zenodo.org/doi/10.5281/zenodo.15328429"
+    },
+    "doi:10.5281/zenodo.17653308": {
+      "title": "sivaven/OmniConnectModel: v1.2  Added a standalone utility for integrating any atlas or connectome into the common hierarchical framework",
+      "url": "https://zenodo.org/doi/10.5281/zenodo.17653308"
+    },
+    "doi:10.5281/zenodo.19324440": {
+      "title": "MFNet whole-brain neuronal cell-type atlas (mouse, CCFv3, 10 µm isotropic)",
+      "url": "https://doi.org/10.5281/zenodo.19324440"
+    },
+    "doi:10.58020/2v81-5f48": {
+      "title": "DILIN: Retrospective (DILIN Retro)",
+      "url": "https://repository.niddk.nih.gov/study/160"
+    },
+    "doi:10.58020/rs4w-6k77": {
+      "title": "DILIN: Prospective (DILIN Pro)",
+      "url": "https://repository.niddk.nih.gov/study/163"
+    },
+    "doi:10.60701/h6k0-a61v": {
+      "title": "The Duke University Cervical Spine MRI Segmentation Dataset (CSpineSeg)",
+      "url": "https://data.midrc.org/discovery/H6K0-A61V/"
+    },
+    "doi:10.6084/m9.figshare.28751156.v1": {
+      "title": "ULTRA-MoCap: A Multimodal IMU and sEMG Dataset for Upper Body Joint Kinematics Analysis",
+      "url": "https://figshare.com/articles/dataset/ULTRA-MoCap_A_Multimodal_IMU_and_sEMG_Dataset_for_Upper_Body_Joint_Kinematics_Analysis/28751156/1"
+    },
+    "doi:10.7910/dvn/gd8uzg": {
+      "title": "InterMEL biorepository and clinical database to report methods &amp; best practices_dataset-III",
+      "url": "https://dataverse.harvard.edu/citation?persistentId=doi:10.7910/DVN/GD8UZG"
+    },
+    "doi:10.7910/dvn/hk7lvx": {
+      "title": "InterMEL biorepository and clinical database to report methods &amp; best practices_dataset-II",
+      "url": "https://dataverse.harvard.edu/citation?persistentId=doi:10.7910/DVN/HK7LVX"
+    },
+    "doi:10.7910/dvn/m1dfbo": {
+      "title": "Citizen Survey Dataset, India",
+      "url": "https://dataverse.harvard.edu/citation?persistentId=doi:10.7910/DVN/M1DFBO"
+    },
+    "doi:10.7910/dvn/qg5ksr": {
+      "title": "InterMEL biorepository and clinical database to report methods &amp; best practices_dataset-I",
+      "url": "https://dataverse.harvard.edu/citation?persistentId=doi:10.7910/DVN/QG5KSR"
+    },
+    "doi:10.7924/r4474kt5f": {
+      "title": "Data and scripts from: Deep compressed multi-channel adaptive optics scanning light ophthalmoscope",
+      "url": "https://idn.duke.edu/ark:/87924/r4474kt5f"
+    },
+    "geo:gse116335": {
+      "title": "CALGB 40601: Randomized Phase III Trial of Paclitaxel Combined With Trastuzumab, Lapatinib, or Both As Neoadjuvant Treatment of HER2-Positive Primary Breast Cancer",
+      "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE116335"
+    },
+    "geo:gse136031": {
+      "title": "Expression data from 4T1 subclones derived from mammary fat pad tumors (MFP), axillary lymph node tumors (AxLN), and axillary lymph node-derived lung metastases (AxLN-LuM)",
+      "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE136031"
+    },
+    "geo:gse18229": {
+      "title": "Phenotypic and Molecular Characterization of the Claudin-low Intrinsic Subtype of Breast Cancer",
+      "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE18229"
+    },
+    "geo:gse186319": {
+      "title": "Clemastine suppresses proneural glioblastoma stem cell growth",
+      "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE186319"
+    },
+    "geo:gse186392": {
+      "title": "Clemastine suppresses proneural glioblastoma stem cell growth II",
+      "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE186392"
+    },
+    "geo:gse196576": {
+      "title": "Tumor immunogenomic features determine outcomes in metastatic colorectal cancer patients treated with standard-of-care combinations of bevacizumab and cetuximab",
+      "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE196576"
+    },
+    "geo:gse210377": {
+      "title": "Effect of caspase-3 and -7 knockout on doxorubicin treated B16 melanoma cells",
+      "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE210377"
+    },
+    "geo:gse210746": {
+      "title": "Characterization of 3′UTRCES-mediated alternative polyadenylation (APA) engineering in prostate cancer and 293FT cells",
+      "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE210746"
+    },
+    "geo:gse215873": {
+      "title": "Effect of IL7 and/or Flt3L expression of CAR T cells on gene expression and TCR diversity in EGFRvIII heterogenous mouse glioblastoma with 0.5 Gy irradiation",
+      "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE215873"
+    },
+    "geo:gse221327": {
+      "title": "Multi-omics analyses reveal ClpP activators disrupt essential mitochondrial pathways in triple-negative breast cancer",
+      "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE221327"
+    },
+    "geo:gse221376": {
+      "title": "Immunotoxin-αCD40 therapy activates innate and adaptive immunity and generates a durable antitumor response in glioblastoma models",
+      "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE221376"
+    },
+    "geo:gse234519": {
+      "title": "NSABP B-41: A Study of AC Followed by a Combination of Paclitaxel Plus Trastuzumab or Lapatinib or Both Given Before Surgery to Patients With Operable HER2 Positive Invasive Breast Cancer",
+      "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE234519"
+    },
+    "geo:gse241601": {
+      "title": "Proteasome inhibition reprograms chromatin landscape in breast cancer",
+      "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE241601"
+    },
+    "geo:gse255674": {
+      "title": "Gene expression profiling of human colorectal cancer cell lines [Affymetrix]",
+      "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE255674"
+    },
+    "geo:gse256340": {
+      "title": "Characterization of extracellular vesicles in plasma and synovial fluid of horses with naturally occurring post-traumatic osteoarthritis: An exploratory study to identify transcriptomic profiles.",
+      "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE256340"
+    },
+    "geo:gse263184": {
+      "title": "Comparing the transcriptome expression differences between breast cancer cells EO771-tdT-Parental and EO771-tdT-LM2 using high-throughput sequencing.",
+      "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE263184"
+    },
+    "geo:gse269267": {
+      "title": "Snord67 promotes breast cancer metastasis by guiding U6 modification and modulating the splicing landscape",
+      "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE269267"
+    },
+    "geo:gse270163": {
+      "title": "EZH2-targeted PROTACs target the EZH2/FOXM1 axis and reduce breast cancer cell growth [CUT&Tag]",
+      "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE270163"
+    },
+    "geo:gse270769": {
+      "title": "EZH2-targeted PROTACs target the EZH2/FOXM1 axis and reduce breast cancer cell growth",
+      "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE270769"
+    },
+    "geo:gse273804": {
+      "title": "A single-cell atlas of spatial and temporal gene expression in the mouse cranial neural plate",
+      "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE273804"
+    },
+    "geo:gse274590": {
+      "title": "Snord67 promotes breast cancer metastasis by guiding U6 modification and modulating the splicing landscape",
+      "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE274590"
+    },
+    "geo:gse274815": {
+      "title": "Snord67 promotes breast cancer metastasis by guiding U6 modification and modulating the splicing landscape",
+      "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE274815"
+    },
+    "geo:gse275065": {
+      "title": "NSABP B-41: A Study of AC Followed by a Combination of Paclitaxel Plus Trastuzumab or Lapatinib or Both Given Before Surgery to Patients With Operable HER2 Positive Invasive Breast Cancer [B41_27_POST]",
+      "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE275065"
+    },
+    "geo:gse284066": {
+      "title": "Obesity promotes inflammatory, metabolic, and proliferative transcriptional programs in orthotopically transplanted murine colon tumors",
+      "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE284066"
+    },
+    "geo:gse288436": {
+      "title": "IL-7-mediated expansion of autologous lymphocytes increases CD8+ T Cell VLA-4 expression and accumulation within glioblastoma",
+      "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE288436"
+    },
+    "geo:gse291237": {
+      "title": "Epigenetic determinants of an immune-evasive phenotype in HER2-low triple-negative breast cancer",
+      "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE291237"
+    },
+    "geo:gse304115": {
+      "title": "Bulk RNA-seq of Genetically Diverse Triple-Negative Breast Cancer Mouse Models Treated with Immunotherapy, Chemotherapy, Erlotinib, or Trametinib",
+      "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE304115"
+    },
+    "geo:gse307770": {
+      "title": "Epigenetic markers of tumor progression in breast cancer patients with high nodal involvement",
+      "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE307770"
+    },
+    "geo:gse317550": {
+      "title": "miRNA expression profiling of mouse hearts following myocardial infarction",
+      "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE317550"
+    },
+    "geo:gse325996": {
+      "title": "Interleukin-34 induced Arg1+ macrophages play a key role in breast cancer brain metastasis",
+      "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE325996"
+    },
+    "geo:gse326070": {
+      "title": "Interleukin-34 induced Arg1+ macrophages play a key role in breast cancer brain metastasis.",
+      "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE326070"
+    },
+    "geo:gse330171": {
+      "title": "RUNX1T1 roles in neuroendocrine prostate cancer",
+      "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE330171"
+    },
+    "geo:gse331356": {
+      "title": "RNA-seq analysis of SUM149 inflammatory breast cancer cells treated with computationally predicted drug combinations",
+      "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE331356"
+    },
+    "geo:gse334366": {
+      "title": "Differential Methylation at Novel Putative Imprinting Control Regions on Chromosome 20 Associated with Childhood Obesity",
+      "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE334366"
+    },
+    "geo:gse98703": {
+      "title": "M-Wnt claudin-low breast cancer model : metastatic derivatives",
+      "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE98703"
+    },
+    "github:1002799169": {
+      "title": "Md-Sanzid-Bin-Hossain/Multi-modal-IMU-and-Wearable-Camera-Dataset",
+      "url": "https://github.com/Md-Sanzid-Bin-Hossain/Multi-modal-IMU-and-Wearable-Camera-Dataset"
+    },
+    "github:1010198505": {
+      "title": "wmglab-duke/pyfibers",
+      "url": "https://github.com/wmglab-duke/pyfibers"
+    },
+    "github:1019718116": {
+      "title": "nctracsidsci/caring_for_communities",
+      "url": "https://github.com/nctracsidsci/caring_for_communities"
+    },
+    "github:1025113764": {
+      "title": "brain-lab-unc/spherical-transformer",
+      "url": "https://github.com/brain-lab-unc/spherical-transformer"
+    },
+    "github:1060244386": {
+      "title": "mazurowski-lab/pulmonaryembolismsegmentation",
+      "url": "https://github.com/mazurowski-lab/pulmonaryembolismsegmentation"
+    },
+    "github:1073823077": {
+      "title": "nctracsidsci/nctracs_vascular_foundation",
+      "url": "https://github.com/nctracsidsci/nctracs_vascular_foundation"
+    },
+    "github:1079482942": {
+      "title": "nyuolab/llms-in-clinical-medicine-systematic-review",
+      "url": "https://github.com/nyuolab/llms-in-clinical-medicine-systematic-review"
+    },
+    "github:1085335402": {
+      "title": "pinton-lab/fullwave25",
+      "url": "https://github.com/pinton-lab/fullwave25"
+    },
+    "github:1093073878": {
+      "title": "dlabella29/BraTS-MEN-RT_Data_Resource",
+      "url": "https://github.com/dlabella29/BraTS-MEN-RT_Data_Resource"
+    },
+    "github:1096750460": {
+      "title": "pinton-lab/us_degrade_reconstruction",
+      "url": "https://github.com/pinton-lab/us_degrade_reconstruction"
+    },
+    "github:1126872208": {
+      "title": "rtiinternational/allofus_nih_wear",
+      "url": "https://github.com/rtiinternational/allofus_nih_wear"
+    },
+    "github:1131974963": {
+      "title": "krisocer/fairgen",
+      "url": "https://github.com/krisocer/fairgen"
+    },
+    "github:1345083790": {
+      "title": "biomechatronics001/cardiac-endovascular-robot-data",
+      "url": "https://github.com/biomechatronics001/cardiac-endovascular-robot-data"
+    },
+    "github:199873124": {
+      "title": "exposuresprovider/fhir-pit",
+      "url": "https://github.com/exposuresprovider/fhir-pit"
+    },
+    "github:314332294": {
+      "title": "ThomasBudd/ovseg",
+      "url": "https://github.com/ThomasBudd/ovseg"
+    },
+    "github:335836404": {
+      "title": "nel-lab/smartLLSM",
+      "url": "https://github.com/nel-lab/smartLLSM"
+    },
+    "github:37219106": {
+      "title": "pbmanis/vcnmodel",
+      "url": "https://github.com/pbmanis/vcnmodel"
+    },
+    "github:374795731": {
+      "title": "niehs/flood-risk-health-effects",
+      "url": "https://github.com/niehs/flood-risk-health-effects"
+    },
+    "github:533082542": {
+      "title": "ScienceNLP-Lab/RCT-Transparency",
+      "url": "https://github.com/ScienceNLP-Lab/RCT-Transparency"
+    },
+    "github:540153207": {
+      "title": "mazurowski-lab/3d-breast-fgt-and-blood-vessel-segmentation",
+      "url": "https://github.com/mazurowski-lab/3d-breast-fgt-and-blood-vessel-segmentation"
+    },
+    "github:581322204": {
+      "title": "rtiinternational/childcare_lead_bnmodels",
+      "url": "https://github.com/rtiinternational/childcare_lead_bnmodels"
+    },
+    "github:588337822": {
+      "title": "kitwaremedicalpublications/2023-eval-pocus-onsd",
+      "url": "https://github.com/kitwaremedicalpublications/2023-eval-pocus-onsd"
+    },
+    "github:593670059": {
+      "title": "zeineb-bouzid/sharing-github-nature-medicine",
+      "url": "https://github.com/zeineb-bouzid/sharing-github-nature-medicine"
+    },
+    "github:607208539": {
+      "title": "mazurowski-lab/dbt-cancer-detection-algorithms",
+      "url": "https://github.com/mazurowski-lab/dbt-cancer-detection-algorithms"
+    },
+    "github:645485312": {
+      "title": "joamats/pulse-ox-dataset",
+      "url": "https://github.com/joamats/pulse-ox-dataset"
+    },
+    "github:662949170": {
+      "title": "nliulab/FL-Benchmark",
+      "url": "https://github.com/nliulab/FL-Benchmark"
+    },
+    "github:683882571": {
+      "title": "ecalabr/nnUNet_models",
+      "url": "https://github.com/ecalabr/nnUNet_models"
+    },
+    "github:689779388": {
+      "title": "big-ideas-lab/bil-dhl-survey-analysis",
+      "url": "https://github.com/big-ideas-lab/bil-dhl-survey-analysis"
+    },
+    "github:749136779": {
+      "title": "kcnguyen3191/modeling-tumor-spheroids",
+      "url": "https://github.com/kcnguyen3191/modeling-tumor-spheroids"
+    },
+    "github:752037127": {
+      "title": "pks1207/regional_Brain_age",
+      "url": "https://github.com/pks1207/regional_Brain_age"
+    },
+    "github:775660959": {
+      "title": "niehs/brassens",
+      "url": "https://github.com/niehs/brassens"
+    },
+    "github:775679144": {
+      "title": "niehs/mercury",
+      "url": "https://github.com/niehs/mercury"
+    },
+    "github:788433972": {
+      "title": "richardobi/frd-score",
+      "url": "https://github.com/richardobi/frd-score"
+    },
+    "github:791961745": {
+      "title": "MIT-LCP/the-bias-glossary",
+      "url": "https://github.com/MIT-LCP/the-bias-glossary"
+    },
+    "github:798841635": {
+      "title": "yunkz5115/Wordsworth",
+      "url": "https://github.com/yunkz5115/Wordsworth"
+    },
+    "github:800658304": {
+      "title": "nctracsidsci/macrovisits",
+      "url": "https://github.com/nctracsidsci/macrovisits"
+    },
+    "github:821540515": {
+      "title": "nctracsidsci/state_death_data_linkage",
+      "url": "https://github.com/nctracsidsci/state_death_data_linkage"
+    },
+    "github:836764446": {
+      "title": "aiwonglab/ENCoDE_tutorial",
+      "url": "https://github.com/aiwonglab/ENCoDE_tutorial"
+    },
+    "github:844662389": {
+      "title": "niehs/samba",
+      "url": "https://github.com/niehs/samba"
+    },
+    "github:860053206": {
+      "title": "oliverkristianfritsche/MocapDatasetScripting_REALLAB",
+      "url": "https://github.com/oliverkristianfritsche/MocapDatasetScripting_REALLAB"
+    },
+    "github:897593567": {
+      "title": "sallystoyell/BOBs_manuscript",
+      "url": "https://github.com/sallystoyell/BOBs_manuscript"
+    },
+    "github:914452022": {
+      "title": "j-merenstein/high-res_dwi_ad",
+      "url": "https://github.com/j-merenstein/high-res_dwi_ad"
+    },
+    "github:958170802": {
+      "title": "JikaiZ/CSpineSeg",
+      "url": "https://github.com/JikaiZ/CSpineSeg"
+    },
+    "github:959995077": {
+      "title": "NeuroBridge/LLM-Metadata-Extraction-Paper-2025",
+      "url": "https://github.com/NeuroBridge/LLM-Metadata-Extraction-Paper-2025"
+    },
+    "nct:nct00000579": {
+      "title": "Acute Respiratory Distress Syndrome Clinical Network (ARDSNet)",
+      "url": "https://clinicaltrials.gov/study/NCT00000579"
+    },
+    "nct:nct00037765": {
+      "title": "Gene Modifiers of Cystic Fibrosis Lung Disease",
+      "url": "https://clinicaltrials.gov/study/NCT00037765"
+    },
+    "nct:nct00047437": {
+      "title": "Exercise Training Program to Improve Clinical Outcomes in Individuals With Congestive Heart Failure",
+      "url": "https://clinicaltrials.gov/study/NCT00047437"
+    },
+    "nct:nct00075829": {
+      "title": "Stem Cell Transplantation in Individuals With Multiple Myeloma (BMT CTN 0102)",
+      "url": "https://clinicaltrials.gov/study/NCT00075829"
+    },
+    "nct:nct00120289": {
+      "title": "Niacin Plus Statin to Prevent Vascular Events",
+      "url": "https://clinicaltrials.gov/study/NCT00120289"
+    },
+    "nct:nct00345930": {
+      "title": "DILIN - Prospective Study",
+      "url": "https://clinicaltrials.gov/study/NCT00345930"
+    },
+    "nct:nct00360646": {
+      "title": "Drug-Induced Liver Injury (DILI) Network Retrospective",
+      "url": "https://clinicaltrials.gov/study/NCT00360646"
+    },
+    "nct:nct00434993": {
+      "title": "Drug Study of Albuterol to Treat Acute Lung Injury",
+      "url": "https://clinicaltrials.gov/study/NCT00434993"
+    },
+    "nct:nct00609180": {
+      "title": "Early Versus Delayed Enteral Feeding and Omega-3 Fatty Acid/Antioxidant Supplementation for Treating People With Acute Lung Injury or Acute Respiratory Distress Syndrome (The EDEN-Omega Study)",
+      "url": "https://clinicaltrials.gov/study/NCT00609180"
+    },
+    "nct:nct00839657": {
+      "title": "Clarification of Optimal Anticoagulation Through Genetics",
+      "url": "https://clinicaltrials.gov/study/NCT00839657"
+    },
+    "nct:nct00883948": {
+      "title": "Early Versus Delayed Enteral Feeding to Treat People With Acute Lung Injury or Acute Respiratory Distress Syndrome (The EDEN Study)",
+      "url": "https://clinicaltrials.gov/study/NCT00883948"
+    },
+    "nct:nct00979121": {
+      "title": "Statins for Acutely Injured Lungs From Sepsis",
+      "url": "https://clinicaltrials.gov/study/NCT00979121"
+    },
+    "nct:nct01046331": {
+      "title": "Novel Influenza A (H1N1) Surveillance Registry",
+      "url": "https://clinicaltrials.gov/study/NCT01046331"
+    },
+    "nct:nct01073475": {
+      "title": "Maternal Newborn Health Registry",
+      "url": "https://clinicaltrials.gov/study/NCT01073475"
+    },
+    "nct:nct01239082": {
+      "title": "Colonoscopy Versus Fecal Immunochemical Test in Reducing Mortality From Colorectal Cancer (CONFIRM)",
+      "url": "https://clinicaltrials.gov/study/NCT01239082"
+    },
+    "nct:nct01406184": {
+      "title": "Durham Connects RCT Evaluation",
+      "url": "https://clinicaltrials.gov/study/NCT01406184"
+    },
+    "nct:nct01653535": {
+      "title": "Multisite Prevention of Conduct Problems (Fast Track)",
+      "url": "https://clinicaltrials.gov/study/NCT01653535"
+    },
+    "nct:nct01794143": {
+      "title": "A Comparative Effectiveness Study of Major Glycemia-lowering Medications for Treatment of Type 2 Diabetes",
+      "url": "https://clinicaltrials.gov/study/NCT01794143"
+    },
+    "nct:nct01803854": {
+      "title": "Gulf War Era Cohort and Biorepository",
+      "url": "https://clinicaltrials.gov/study/NCT01803854"
+    },
+    "nct:nct01855412": {
+      "title": "Observational Study to Evaluate PAD Treatment Clinical and Economic Outcomes",
+      "url": "https://clinicaltrials.gov/study/NCT01855412"
+    },
+    "nct:nct01931566": {
+      "title": "Biomarker Qualification for Risk of Mild Cognitive Impairment (MCI) Due to Alzheimer's Disease (AD) and Safety and Efficacy Evaluation of Pioglitazone in Delaying Its Onset",
+      "url": "https://clinicaltrials.gov/study/NCT01931566"
+    },
+    "nct:nct01969344": {
+      "title": "Study of COPD Subgroups and Biomarkers",
+      "url": "https://clinicaltrials.gov/study/NCT01969344"
+    },
+    "nct:nct02057510": {
+      "title": "Observational Study of Dental Outcomes in Head and Neck Cancer Patients",
+      "url": "https://clinicaltrials.gov/study/NCT02057510"
+    },
+    "nct:nct02060344": {
+      "title": "Hispanic Community Health Study / Study of Latinos",
+      "url": "https://clinicaltrials.gov/study/NCT02060344"
+    },
+    "nct:nct02080637": {
+      "title": "Ambrisentan in Single Ventricle",
+      "url": "https://clinicaltrials.gov/study/NCT02080637"
+    },
+    "nct:nct02344290": {
+      "title": "Evaluating the Use of Pitavastatin to Reduce the Risk of Cardiovascular Disease in HIV-Infected Adults",
+      "url": "https://clinicaltrials.gov/study/NCT02344290"
+    },
+    "nct:nct02475876": {
+      "title": "PK of Clindamycin and Trimethoprim-sulfamethoxazole in Infants and Children",
+      "url": "https://clinicaltrials.gov/study/NCT02475876"
+    },
+    "nct:nct02577354": {
+      "title": "ReActiv8 Implantable Neurostimulation System for Chronic Low Back Pain",
+      "url": "https://clinicaltrials.gov/study/NCT02577354"
+    },
+    "nct:nct02657005": {
+      "title": "TK216 in Patients With Relapsed or Refractory Ewing Sarcoma",
+      "url": "https://clinicaltrials.gov/study/NCT02657005"
+    },
+    "nct:nct02689531": {
+      "title": "CTTI Risk Factors for HABP/VABP Study",
+      "url": "https://clinicaltrials.gov/study/NCT02689531"
+    },
+    "nct:nct02766465": {
+      "title": "Bone Marrow Transplantation vs Standard of Care in Patients With Severe Sickle Cell Disease (BMT CTN 1503)",
+      "url": "https://clinicaltrials.gov/study/NCT02766465"
+    },
+    "nct:nct02965014": {
+      "title": "NC Young Women's CoOp",
+      "url": "https://clinicaltrials.gov/study/NCT02965014"
+    },
+    "nct:nct03052257": {
+      "title": "Improve Glaucoma Medication Adherence",
+      "url": "https://clinicaltrials.gov/study/NCT03052257"
+    },
+    "nct:nct03241589": {
+      "title": "Teledermatology Mobile App: Patient Facing",
+      "url": "https://clinicaltrials.gov/study/NCT03241589"
+    },
+    "nct:nct03263559": {
+      "title": "Haploidentical Bone Marrow Transplantation in Sickle Cell Patients (BMTCTN1507)",
+      "url": "https://clinicaltrials.gov/study/NCT03263559"
+    },
+    "nct:nct03444298": {
+      "title": "A Study of Gamma Tocopherol-enriched Supplement on Lower Airway Responses to Inhaled Wood Smoke in Healthy Adults",
+      "url": "https://clinicaltrials.gov/study/NCT03444298"
+    },
+    "nct:nct03454555": {
+      "title": "Integrated Services for Pain: Interventions to Reduce Pain Effectively",
+      "url": "https://clinicaltrials.gov/study/NCT03454555"
+    },
+    "nct:nct03471247": {
+      "title": "CYCLE: A Randomized Clinical Trial of Early In-bed Cycling for Mechanically Ventilated Patients",
+      "url": "https://clinicaltrials.gov/study/NCT03471247"
+    },
+    "nct:nct03506451": {
+      "title": "PaRTNer: Patient Reported Outcomes and Financial Toxicity in Head and Neck Cancer A Pilot, Survey Based Study",
+      "url": "https://clinicaltrials.gov/study/NCT03506451"
+    },
+    "nct:nct03511664": {
+      "title": "Study of 177Lu-PSMA-617 In Metastatic Castrate-Resistant Prostate Cancer",
+      "url": "https://clinicaltrials.gov/study/NCT03511664"
+    },
+    "nct:nct03547115": {
+      "title": "A Study of Voruciclib Alone or in Combination With Venetoclax in Subjects With B-Cell Malignancies or AML",
+      "url": "https://clinicaltrials.gov/study/NCT03547115"
+    },
+    "nct:nct03686215": {
+      "title": "Investigation of Novel Surgical Imaging for Tumor Excision",
+      "url": "https://clinicaltrials.gov/study/NCT03686215"
+    },
+    "nct:nct03721796": {
+      "title": "Cancer Treatment Decision-making in the HIV Population: an Observational Study of Physician-patient Interactions",
+      "url": "https://clinicaltrials.gov/study/NCT03721796"
+    },
+    "nct:nct03727438": {
+      "title": "Tele-Self CBTI Trial",
+      "url": "https://clinicaltrials.gov/study/NCT03727438"
+    },
+    "nct:nct03737149": {
+      "title": "A Prospective Multicenter Longitudinal Cohort Study of the Mymobility Platform",
+      "url": "https://clinicaltrials.gov/study/NCT03737149"
+    },
+    "nct:nct03772145": {
+      "title": "Tofacitinib Response in Ulcerative Colitis - a Real World Prospective Multi-center Study",
+      "url": "https://clinicaltrials.gov/study/NCT03772145"
+    },
+    "nct:nct03775759": {
+      "title": "Treatment of Tricuspid Valve Regurgitation in Patients Undergoing Left Ventricular Assist Device Implantation Study",
+      "url": "https://clinicaltrials.gov/study/NCT03775759"
+    },
+    "nct:nct03890679": {
+      "title": "Genomic Medicine for Ill Neonates and Infants (The GEMINI Study)",
+      "url": "https://clinicaltrials.gov/study/NCT03890679"
+    },
+    "nct:nct03913221": {
+      "title": "Caffeine for Hypoxic-Ischemic Encephalopathy",
+      "url": "https://clinicaltrials.gov/study/NCT03913221"
+    },
+    "nct:nct04000282": {
+      "title": "First-in-human Single Agent Study of SAR442085 in Relapsed or Refractory Multiple Myeloma",
+      "url": "https://clinicaltrials.gov/study/NCT04000282"
+    },
+    "nct:nct04004936": {
+      "title": "Reducing Potentially Inappropriate Medication Prescribing for Older Patients in the ED",
+      "url": "https://clinicaltrials.gov/study/NCT04004936"
+    },
+    "nct:nct04025125": {
+      "title": "Pathways to Cardiovascular Disease Prevention (DCRI Central and Statistical Coordinating Center)",
+      "url": "https://clinicaltrials.gov/study/NCT04025125"
+    },
+    "nct:nct04042467": {
+      "title": "Greenlight Plus Study: Approaches to Early Childhood Obesity Prevention",
+      "url": "https://clinicaltrials.gov/study/NCT04042467"
+    },
+    "nct:nct04076813": {
+      "title": "Cangrelor in Acute Myocardial Infarction: Effectiveness and Outcomes Registry",
+      "url": "https://clinicaltrials.gov/study/NCT04076813"
+    },
+    "nct:nct04160169": {
+      "title": "Counseling on Injectable Contraception and HIV Risk in Tanzania",
+      "url": "https://clinicaltrials.gov/study/NCT04160169"
+    },
+    "nct:nct04164901": {
+      "title": "Study of Vorasidenib (AG-881) in Participants With Residual or Recurrent Grade 2 Glioma With an IDH1 or IDH2 Mutation (INDIGO)",
+      "url": "https://clinicaltrials.gov/study/NCT04164901"
+    },
+    "nct:nct04191824": {
+      "title": "Genetic Testing to Understand and Address Renal Disease Disparities Across the United States",
+      "url": "https://clinicaltrials.gov/study/NCT04191824"
+    },
+    "nct:nct04225871": {
+      "title": "Open-Label Extension of Zilucoplan in Subjects With Generalized Myasthenia Gravis",
+      "url": "https://clinicaltrials.gov/study/NCT04225871"
+    },
+    "nct:nct04437706": {
+      "title": "Network-Targeted Strategies for Efficient Community SARS-CoV-2 (COVID-19) Sampling",
+      "url": "https://clinicaltrials.gov/study/NCT04437706"
+    },
+    "nct:nct04438031": {
+      "title": "Navigation Study: Durham",
+      "url": "https://clinicaltrials.gov/study/NCT04438031"
+    },
+    "nct:nct04445792": {
+      "title": "A Depression and Opioid Pragmatic Trial in Pharmacogenetics (DCRI Coordinating Center)",
+      "url": "https://clinicaltrials.gov/study/NCT04445792"
+    },
+    "nct:nct04490369": {
+      "title": "Evaluation of Pain and Discomfort in the Cardiac Catheterization Lab",
+      "url": "https://clinicaltrials.gov/study/NCT04490369"
+    },
+    "nct:nct04518410": {
+      "title": "ACTIV-2: A Study for Outpatients With COVID-19",
+      "url": "https://clinicaltrials.gov/study/NCT04518410"
+    },
+    "nct:nct04545489": {
+      "title": "A Nurse-led Intervention to Extend the Veteran HIV Treatment Cascade for Cardiovascular Disease Prevention",
+      "url": "https://clinicaltrials.gov/study/NCT04545489"
+    },
+    "nct:nct04587336": {
+      "title": "Tailored Approaches to Reduce Distress and Improve Self-Management for Veterans With Diabetes",
+      "url": "https://clinicaltrials.gov/study/NCT04587336"
+    },
+    "nct:nct04607135": {
+      "title": "ARFI Imaging for Targeted Prostate Biopsy",
+      "url": "https://clinicaltrials.gov/study/NCT04607135"
+    },
+    "nct:nct04652700": {
+      "title": "Oral Islatravir (MK-8591) Once-Monthly as Preexposure Prophylaxis (PrEP) in Men and Transgender Women Who Are at High Risk for HIV-1 Infection (MK-8591-024)",
+      "url": "https://clinicaltrials.gov/study/NCT04652700"
+    },
+    "nct:nct04688931": {
+      "title": "A Phase 3 Study of UGN-102 for Low-Grade Intermediate-Risk Non-Muscle Invasive Bladder Cancer",
+      "url": "https://clinicaltrials.gov/study/NCT04688931"
+    },
+    "nct:nct04707469": {
+      "title": "Research Study to Compare Three Doses of Semaglutide Tablets Taken Once Daily in People With Type 2 Diabetes",
+      "url": "https://clinicaltrials.gov/study/NCT04707469"
+    },
+    "nct:nct04722042": {
+      "title": "Place-based Mapping in EAS Listeners",
+      "url": "https://clinicaltrials.gov/study/NCT04722042"
+    },
+    "nct:nct04763564": {
+      "title": "Efficacy of Liraglutide Therapy in Patients With IPAA",
+      "url": "https://clinicaltrials.gov/study/NCT04763564"
+    },
+    "nct:nct04931251": {
+      "title": "Addressing Cancer-Related Financial Toxicity in North Carolina Oncology Care Settings",
+      "url": "https://clinicaltrials.gov/study/NCT04931251"
+    },
+    "nct:nct05016531": {
+      "title": "Optimizing Parameters of Low-Intensity Focused Ultrasound for Cortical Modulation in Stroke Patients",
+      "url": "https://clinicaltrials.gov/study/NCT05016531"
+    },
+    "nct:nct05076838": {
+      "title": "Pharmacokinetics Study of VALTOCO® in Pediatric Subjects With Epilepsy",
+      "url": "https://clinicaltrials.gov/study/NCT05076838"
+    },
+    "nct:nct05111613": {
+      "title": "The PEERLESS Study",
+      "url": "https://clinicaltrials.gov/study/NCT05111613"
+    },
+    "nct:nct05139992": {
+      "title": "COVID-19 Vaccine Response in Sickle Cell Disease",
+      "url": "https://clinicaltrials.gov/study/NCT05139992"
+    },
+    "nct:nct05244226": {
+      "title": "Pediatric Pain Optimization After Tonsillectomy",
+      "url": "https://clinicaltrials.gov/study/NCT05244226"
+    },
+    "nct:nct05374109": {
+      "title": "SYV: A Mental Health Intervention to Improve HIV Outcomes in Tanzanian Youth",
+      "url": "https://clinicaltrials.gov/study/NCT05374109"
+    },
+    "nct:nct05394025": {
+      "title": "COVID-19 Observational Research Collaboratory",
+      "url": "https://clinicaltrials.gov/study/NCT05394025"
+    },
+    "nct:nct05514873": {
+      "title": "An Open-label Study to Evaluate the Safety, Tolerability, and Efficacy of Subcutaneous Zilucoplan in Participants With Generalized Myasthenia Gravis Who Were Previously Receiving Intravenous Complement Component 5 Inhibitors",
+      "url": "https://clinicaltrials.gov/study/NCT05514873"
+    },
+    "nct:nct05551728": {
+      "title": "Autism Caregiver Coaching in Africa",
+      "url": "https://clinicaltrials.gov/study/NCT05551728"
+    },
+    "nct:nct05686837": {
+      "title": "Prospective Healthcare-Associated Links in Transmission of Nontuberculous Mycobacteria",
+      "url": "https://clinicaltrials.gov/study/NCT05686837"
+    },
+    "nct:nct05966129": {
+      "title": "A Depression and Opioid Pragmatic Trial in Pharmacogenetics (Acute Pain Trial)",
+      "url": "https://clinicaltrials.gov/study/NCT05966129"
+    },
+    "nct:nct06014866": {
+      "title": "Conduction System Pacing With INGEVITY+",
+      "url": "https://clinicaltrials.gov/study/NCT06014866"
+    },
+    "nct:nct06155747": {
+      "title": "Transmission and Acquisition of Nontuberculous Mycobacteria Outbreak Investigation (TrANsMIt)",
+      "url": "https://clinicaltrials.gov/study/NCT06155747"
+    },
+    "nct:nct06422104": {
+      "title": "Neuromodulation Therapy for Task-Specific Dystonia",
+      "url": "https://clinicaltrials.gov/study/NCT06422104"
+    },
+    "nct:nct06503991": {
+      "title": "Community Health Worker Optimization of Antihypertensive Care in HIV",
+      "url": "https://clinicaltrials.gov/study/NCT06503991"
+    },
+    "nct:nct06538246": {
+      "title": "Adaptive Coping Skills Training to Improve Psychological Distress Among Cardiorespiratory Failure Survivors",
+      "url": "https://clinicaltrials.gov/study/NCT06538246"
+    },
+    "nct:nct06696014": {
+      "title": "Mirikizumab Real World Protocol",
+      "url": "https://clinicaltrials.gov/study/NCT06696014"
+    },
+    "nct:nct06972251": {
+      "title": "TARDIS - Photo Elicitation and Intervention",
+      "url": "https://clinicaltrials.gov/study/NCT06972251"
+    },
+    "nct:nct07044375": {
+      "title": "Going Places: A Multi-level Intervention to Improve Youth Transportation Efficacy and Physical Activity",
+      "url": "https://clinicaltrials.gov/study/NCT07044375"
+    },
+    "pride:pxd038990": {
+      "title": "Proteomics and phosphoproteomics analysis of SUM159 cells upon ClpP activation with ONC201 and TR57 compounds",
+      "url": "https://www.ebi.ac.uk/pride/archive/projects/PXD038990"
+    },
+    "vivli:pr00008648": {
+      "title": "Prospective Observational Study of the Risk Factors for Hospital-Acquired and Ventilator-Associated Bacterial Pneumonia (PROPHETIC)",
+      "url": "https://search.vivli.org/doiLanding/studies/PR00008648/isLanding"
+    }
+  },
+  "relationships": [
+    {
+      "from": "doi:10.1001/jamanetworkopen.2023.0524",
+      "to": "github:607208539",
+      "type": "challenge_code_library",
+      "evidence": [
+        {
+          "type": "repository",
+          "url": "https://github.com/mazurowski-lab/dbt-cancer-detection-algorithms#readme"
+        },
+        {
+          "type": "destination",
+          "url": "https://github.com/mazurowski-lab/dbt-cancer-detection-algorithms"
+        }
+      ]
+    },
+    {
+      "from": "doi:10.1007/s10278-026-01958-4",
+      "to": "github:1060244386",
+      "type": "study_code",
+      "evidence": [
+        {
+          "type": "repository",
+          "url": "https://github.com/mazurowski-lab/pulmonaryembolismsegmentation#readme"
+        },
+        {
+          "type": "destination",
+          "url": "https://github.com/mazurowski-lab/pulmonaryembolismsegmentation"
+        }
+      ]
+    },
+    {
+      "from": "doi:10.1007/s11606-025-09867-y",
+      "to": "github:1019718116",
+      "type": "study_code",
+      "evidence": [
+        {
+          "type": "publication",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12894526/"
+        },
+        {
+          "type": "destination",
+          "url": "https://github.com/nctracsidsci/caring_for_communities"
+        }
+      ]
+    },
+    {
+      "from": "doi:10.1016/j.gore.2025.101795",
+      "to": "dbgap:phs001713",
+      "type": "dataset_availability",
+      "evidence": [
+        {
+          "type": "publication",
+          "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&id=12274730&retmode=xml"
+        },
+        {
+          "type": "repository",
+          "url": "https://www.ncbi.nlm.nih.gov/projects/gap/cgi-bin/study.cgi?study_id=phs001713.v1.p1"
+        }
+      ]
+    },
+    {
+      "from": "doi:10.1016/j.jss.2026.03.089",
+      "to": "github:1073823077",
+      "type": "study_code",
+      "evidence": [
+        {
+          "type": "publication",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13647325/"
+        },
+        {
+          "type": "destination",
+          "url": "https://github.com/nctracsidsci/nctracs_vascular_foundation"
+        }
+      ]
+    },
+    {
+      "from": "doi:10.1016/j.landig.2025.100942",
+      "to": "github:752037127",
+      "type": "study_code",
+      "evidence": [
+        {
+          "type": "publication",
+          "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC12949600.1/PMC12949600.1.xml"
+        },
+        {
+          "type": "destination",
+          "url": "https://github.com/pks1207/regional_Brain_age"
+        }
+      ]
+    },
+    {
+      "from": "doi:10.1016/j.media.2026.103943",
+      "to": "github:788433972",
+      "type": "study_code",
+      "evidence": [
+        {
+          "type": "repository",
+          "url": "https://github.com/richardobi/frd-score#readme"
+        },
+        {
+          "type": "destination",
+          "url": "https://github.com/richardobi/frd-score"
+        }
+      ]
+    },
+    {
+      "from": "doi:10.1016/j.neuroimage.2025.121370",
+      "to": "github:1025113764",
+      "type": "study_code",
+      "evidence": [
+        {
+          "type": "publication",
+          "url": "https://doi.org/10.1016/j.neuroimage.2025.121370"
+        },
+        {
+          "type": "destination",
+          "url": "https://github.com/brain-lab-unc/spherical-transformer"
+        }
+      ]
+    },
+    {
+      "from": "doi:10.1016/j.xhgg.2025.100451",
+      "to": "dbgap:phs000810",
+      "type": "uses_dataset",
+      "evidence": [
+        {
+          "type": "publication",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12159222/fullTextXML"
+        },
+        {
+          "type": "repository",
+          "url": "https://www.ncbi.nlm.nih.gov/projects/gap/cgi-bin/study.cgi?study_id=phs000810.v2.p2"
+        }
+      ]
+    },
+    {
+      "from": "doi:10.1021/acs.est.2c07477",
+      "to": "github:581322204",
+      "type": "study_code",
+      "evidence": [
+        {
+          "type": "publication",
+          "url": "https://zenodo.org/records/7703183"
+        },
+        {
+          "type": "destination",
+          "url": "https://github.com/rtiinternational/childcare_lead_bnmodels"
+        }
+      ]
+    },
+    {
+      "from": "doi:10.1029/2025gh001451",
+      "to": "github:775660959",
+      "type": "study_code",
+      "evidence": [
+        {
+          "type": "publication",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12415529/"
+        },
+        {
+          "type": "destination",
+          "url": "https://github.com/niehs/brassens"
+        }
+      ]
+    },
+    {
+      "from": "doi:10.1029/2025gh001451",
+      "to": "github:775679144",
+      "type": "study_code",
+      "evidence": [
+        {
+          "type": "publication",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12415529/"
+        },
+        {
+          "type": "destination",
+          "url": "https://github.com/niehs/mercury"
+        }
+      ]
+    },
+    {
+      "from": "doi:10.1029/2025gh001451",
+      "to": "github:844662389",
+      "type": "study_code",
+      "evidence": [
+        {
+          "type": "publication",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12415529/"
+        },
+        {
+          "type": "destination",
+          "url": "https://github.com/niehs/samba"
+        }
+      ]
+    },
+    {
+      "from": "doi:10.1038/s41467-025-66615-w",
+      "to": "doi:10.18112/openneuro.ds003900.v1.1.1",
+      "type": "uses_dataset",
+      "evidence": [
+        {
+          "type": "publication",
+          "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC12764483.1/PMC12764483.1.xml"
+        },
+        {
+          "type": "destination",
+          "url": "https://api.datacite.org/dois/10.18112/openneuro.ds003900.v1.1.1"
+        }
+      ]
+    },
+    {
+      "from": "doi:10.1038/s41467-026-75837-5",
+      "to": "doi:10.5281/zenodo.17653308",
+      "type": "study_code",
+      "evidence": [
+        {
+          "type": "publication",
+          "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13503721.1/PMC13503721.1.xml"
+        },
+        {
+          "type": "destination",
+          "url": "https://api.datacite.org/dois/10.5281/zenodo.17653308"
+        }
+      ]
+    },
+    {
+      "from": "doi:10.1038/s41540-025-00492-3",
+      "to": "github:749136779",
+      "type": "study_code",
+      "evidence": [
+        {
+          "type": "publication",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11830081/"
+        },
+        {
+          "type": "destination",
+          "url": "https://github.com/kcnguyen3191/modeling-tumor-spheroids"
+        }
+      ]
+    },
+    {
+      "from": "doi:10.1038/s41591-023-02396-3",
+      "to": "github:593670059",
+      "type": "study_code",
+      "evidence": [
+        {
+          "type": "publication",
+          "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC10353937.1/PMC10353937.1.xml"
+        },
+        {
+          "type": "destination",
+          "url": "https://github.com/zeineb-bouzid/sharing-github-nature-medicine"
+        }
+      ]
+    },
+    {
+      "from": "doi:10.1038/s41591-026-04229-5",
+      "to": "github:1079482942",
+      "type": "study_code",
+      "evidence": [
+        {
+          "type": "publication",
+          "url": "https://www.nature.com/articles/s41591-026-04229-5"
+        },
+        {
+          "type": "destination",
+          "url": "https://github.com/nyuolab/llms-in-clinical-medicine-systematic-review"
+        }
+      ]
+    },
+    {
+      "from": "doi:10.1038/s41591-026-04352-3",
+      "to": "github:1126872208",
+      "type": "study_code",
+      "evidence": [
+        {
+          "type": "publication",
+          "url": "https://www.nature.com/articles/s41591-026-04352-3"
+        },
+        {
+          "type": "destination",
+          "url": "https://github.com/rtiinternational/allofus_nih_wear"
+        }
+      ]
+    },
+    {
+      "from": "doi:10.1038/s41592-023-02126-0",
+      "to": "github:335836404",
+      "type": "study_code",
+      "evidence": [
+        {
+          "type": "publication",
+          "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC11216155.319/PMC11216155.319.xml"
+        },
+        {
+          "type": "destination",
+          "url": "https://github.com/nel-lab/smartLLSM"
+        }
+      ]
+    },
+    {
+      "from": "doi:10.1038/s41597-024-03225-z",
+      "to": "doi:10.13026/phvt-3277",
+      "type": "describes_dataset",
+      "evidence": [
+        {
+          "type": "publication",
+          "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC11126612.1/PMC11126612.1.xml"
+        },
+        {
+          "type": "destination",
+          "url": "https://api.datacite.org/dois/10.13026/phvt-3277"
+        }
+      ]
+    },
+    {
+      "from": "doi:10.1038/s41597-024-03225-z",
+      "to": "github:645485312",
+      "type": "study_code",
+      "evidence": [
+        {
+          "type": "publication",
+          "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC11126612.1/PMC11126612.1.xml"
+        },
+        {
+          "type": "destination",
+          "url": "https://github.com/joamats/pulse-ox-dataset"
+        }
+      ]
+    },
+    {
+      "from": "doi:10.1038/s41597-024-03350-9",
+      "to": "github:683882571",
+      "type": "uses_software",
+      "evidence": [
+        {
+          "type": "publication",
+          "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC11096318.1/PMC11096318.1.xml"
+        },
+        {
+          "type": "destination",
+          "url": "https://github.com/ecalabr/nnUNet_models"
+        }
+      ]
+    },
+    {
+      "from": "doi:10.1038/s41597-024-03722-1",
+      "to": "doi:10.17605/osf.io/r26fh",
+      "type": "describes_dataset",
+      "evidence": [
+        {
+          "type": "publication",
+          "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC11330504.1/PMC11330504.1.xml"
+        },
+        {
+          "type": "destination",
+          "url": "https://api.datacite.org/dois/10.17605/osf.io/r26fh"
+        },
+        {
+          "type": "repository",
+          "url": "https://api.osf.io/v2/nodes/r26fh/files/osfstorage/"
+        }
+      ]
+    },
+    {
+      "from": "doi:10.1038/s41597-024-04363-0",
+      "to": "doi:10.5281/zenodo.14341321",
+      "type": "describes_dataset",
+      "evidence": [
+        {
+          "type": "publication",
+          "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC11763048.1/PMC11763048.1.xml"
+        },
+        {
+          "type": "destination",
+          "url": "https://api.datacite.org/dois/10.5281/zenodo.14341321"
+        }
+      ]
+    },
+    {
+      "from": "doi:10.1038/s41597-025-04629-1",
+      "to": "doi:10.17605/osf.io/8rg4h",
+      "type": "describes_dataset",
+      "evidence": [
+        {
+          "type": "publication",
+          "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC11871027.1/PMC11871027.1.xml"
+        },
+        {
+          "type": "destination",
+          "url": "https://api.datacite.org/dois/10.17605/osf.io/8rg4h"
+        },
+        {
+          "type": "repository",
+          "url": "https://api.osf.io/v2/nodes/8rg4h/files/osfstorage/679e639c4b94dfac320eac5e/"
+        }
+      ]
+    },
+    {
+      "from": "doi:10.1038/s41597-025-04629-1",
+      "to": "github:533082542",
+      "type": "study_code",
+      "evidence": [
+        {
+          "type": "publication",
+          "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC11871027.1/PMC11871027.1.xml"
+        },
+        {
+          "type": "destination",
+          "url": "https://github.com/ScienceNLP-Lab/RCT-Transparency"
+        }
+      ]
+    },
+    {
+      "from": "doi:10.1038/s41597-025-04870-8",
+      "to": "doi:10.13026/cc78-ad74",
+      "type": "describes_dataset",
+      "evidence": [
+        {
+          "type": "publication",
+          "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC11968964.1/PMC11968964.1.xml"
+        },
+        {
+          "type": "destination",
+          "url": "https://api.datacite.org/dois/10.13026/cc78-ad74"
+        }
+      ]
+    },
+    {
+      "from": "doi:10.1038/s41597-025-05404-y",
+      "to": "doi:10.17605/osf.io/wdr78",
+      "type": "describes_dataset",
+      "evidence": [
+        {
+          "type": "publication",
+          "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC12354739.1/PMC12354739.1.xml"
+        },
+        {
+          "type": "destination",
+          "url": "https://api.datacite.org/dois/10.17605/osf.io/wdr78"
+        }
+      ]
+    },
+    {
+      "from": "doi:10.1038/s41597-025-05404-y",
+      "to": "github:897593567",
+      "type": "study_code",
+      "evidence": [
+        {
+          "type": "publication",
+          "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC12354739.1/PMC12354739.1.xml"
+        },
+        {
+          "type": "destination",
+          "url": "https://github.com/sallystoyell/BOBs_manuscript"
+        }
+      ]
+    },
+    {
+      "from": "doi:10.1038/s41597-025-05769-0",
+      "to": "doi:10.17605/osf.io/pu7f2",
+      "type": "describes_dataset",
+      "evidence": [
+        {
+          "type": "publication",
+          "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC12475094.1/PMC12475094.1.xml"
+        },
+        {
+          "type": "destination",
+          "url": "https://api.datacite.org/dois/10.17605/osf.io/pu7f2"
+        },
+        {
+          "type": "repository",
+          "url": "https://api.osf.io/v2/nodes/pu7f2/files/osfstorage/663e61f6e8eec547c56beba7/"
+        }
+      ]
+    },
+    {
+      "from": "doi:10.1038/s41597-025-05769-0",
+      "to": "github:798841635",
+      "type": "study_code",
+      "evidence": [
+        {
+          "type": "publication",
+          "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC12475094.1/PMC12475094.1.xml"
+        },
+        {
+          "type": "destination",
+          "url": "https://github.com/yunkz5115/Wordsworth"
+        }
+      ]
+    },
+    {
+      "from": "doi:10.1038/s41597-025-05975-w",
+      "to": "doi:10.60701/h6k0-a61v",
+      "type": "describes_dataset",
+      "evidence": [
+        {
+          "type": "publication",
+          "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC12559328.1/PMC12559328.1.xml"
+        },
+        {
+          "type": "destination",
+          "url": "https://api.datacite.org/dois/10.60701/h6k0-a61v"
+        }
+      ]
+    },
+    {
+      "from": "doi:10.1038/s41597-025-05975-w",
+      "to": "github:958170802",
+      "type": "example_code",
+      "evidence": [
+        {
+          "type": "publication",
+          "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC12559328.1/PMC12559328.1.xml"
+        },
+        {
+          "type": "destination",
+          "url": "https://github.com/JikaiZ/CSpineSeg"
+        }
+      ]
+    },
+    {
+      "from": "doi:10.1038/s41597-025-06457-9",
+      "to": "doi:10.13026/mcgk-1s42",
+      "type": "describes_dataset",
+      "evidence": [
+        {
+          "type": "publication",
+          "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC12864885.1/PMC12864885.1.xml"
+        },
+        {
+          "type": "destination",
+          "url": "https://api.datacite.org/dois/10.13026/mcgk-1s42"
+        }
+      ]
+    },
+    {
+      "from": "doi:10.1038/s41597-025-06457-9",
+      "to": "github:836764446",
+      "type": "study_tutorial",
+      "evidence": [
+        {
+          "type": "publication",
+          "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC12864885.1/PMC12864885.1.xml"
+        },
+        {
+          "type": "destination",
+          "url": "https://github.com/aiwonglab/ENCoDE_tutorial"
+        }
+      ]
+    },
+    {
+      "from": "doi:10.1038/s41597-026-06649-x",
+      "to": "github:1093073878",
+      "type": "study_code",
+      "evidence": [
+        {
+          "type": "publication",
+          "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC12948943.1/PMC12948943.1.xml"
+        },
+        {
+          "type": "destination",
+          "url": "https://github.com/dlabella29/BraTS-MEN-RT_Data_Resource"
+        }
+      ]
+    },
+    {
+      "from": "doi:10.1038/s41597-026-06687-5",
+      "to": "doi:10.6084/m9.figshare.28751156.v1",
+      "type": "describes_dataset",
+      "evidence": [
+        {
+          "type": "publication",
+          "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13096661.1/PMC13096661.1.xml"
+        },
+        {
+          "type": "destination",
+          "url": "https://api.datacite.org/dois/10.6084/m9.figshare.28751156.v1"
+        }
+      ]
+    },
+    {
+      "from": "doi:10.1038/s41597-026-06687-5",
+      "to": "github:860053206",
+      "type": "study_code",
+      "evidence": [
+        {
+          "type": "publication",
+          "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13096661.1/PMC13096661.1.xml"
+        },
+        {
+          "type": "destination",
+          "url": "https://github.com/oliverkristianfritsche/MocapDatasetScripting_REALLAB"
+        }
+      ]
+    },
+    {
+      "from": "doi:10.1038/s41597-026-06775-6",
+      "to": "doi:10.7910/dvn/m1dfbo",
+      "type": "describes_dataset",
+      "evidence": [
+        {
+          "type": "publication",
+          "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13013603.1/PMC13013603.1.xml"
+        },
+        {
+          "type": "destination",
+          "url": "https://api.datacite.org/dois/10.7910/dvn/m1dfbo"
+        }
+      ]
+    },
+    {
+      "from": "doi:10.1038/s41597-026-07657-7",
+      "to": "doi:10.25452/figshare.plus.29328746.v2",
+      "type": "describes_dataset",
+      "evidence": [
+        {
+          "type": "publication",
+          "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13691112.1/PMC13691112.1.xml"
+        },
+        {
+          "type": "destination",
+          "url": "https://api.datacite.org/dois/10.25452/figshare.plus.29328746.v2"
+        }
+      ]
+    },
+    {
+      "from": "doi:10.1038/s41597-026-07657-7",
+      "to": "github:1002799169",
+      "type": "study_code",
+      "evidence": [
+        {
+          "type": "publication",
+          "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13691112.1/PMC13691112.1.xml"
+        },
+        {
+          "type": "destination",
+          "url": "https://github.com/Md-Sanzid-Bin-Hossain/Multi-modal-IMU-and-Wearable-Camera-Dataset"
+        }
+      ]
+    },
+    {
+      "from": "doi:10.1038/s41598-024-54048-2",
+      "to": "github:540153207",
+      "type": "study_code",
+      "evidence": [
+        {
+          "type": "publication",
+          "url": "https://www.nature.com/articles/s41598-024-54048-2"
+        },
+        {
+          "type": "destination",
+          "url": "https://github.com/mazurowski-lab/3d-breast-fgt-and-blood-vessel-segmentation"
+        }
+      ]
+    },
+    {
+      "from": "doi:10.1038/s41746-024-01030-x",
+      "to": "github:689779388",
+      "type": "study_code",
+      "evidence": [
+        {
+          "type": "publication",
+          "url": "https://www.nature.com/articles/s41746-024-01030-x"
+        },
+        {
+          "type": "destination",
+          "url": "https://github.com/big-ideas-lab/bil-dhl-survey-analysis"
+        }
+      ]
+    },
+    {
+      "from": "doi:10.1038/s41746-026-02868-z",
+      "to": "github:1131974963",
+      "type": "study_code",
+      "evidence": [
+        {
+          "type": "publication",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13627665/"
+        },
+        {
+          "type": "destination",
+          "url": "https://github.com/krisocer/fairgen"
+        }
+      ]
+    },
+    {
+      "from": "doi:10.1038/s42003-026-10608-y",
+      "to": "doi:10.5281/zenodo.19324440",
+      "type": "dataset_deposit",
+      "evidence": [
+        {
+          "type": "publication",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13720108/fullTextXML"
+        },
+        {
+          "type": "repository",
+          "url": "https://doi.org/10.5281/zenodo.19324440"
+        }
+      ]
+    },
+    {
+      "from": "doi:10.1038/s44271-025-00266-x",
+      "to": "doi:10.17605/osf.io/wxy2v",
+      "type": "study_data",
+      "evidence": [
+        {
+          "type": "publication",
+          "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC12141040.2/PMC12141040.2.xml"
+        },
+        {
+          "type": "destination",
+          "url": "https://api.datacite.org/dois/10.17605/osf.io/wxy2v"
+        },
+        {
+          "type": "repository",
+          "url": "https://api.osf.io/v2/nodes/wxy2v/files/osfstorage/6320cfad4ff6c40b73714999/"
+        }
+      ]
+    },
+    {
+      "from": "doi:10.1083/jcb.202410130",
+      "to": "doi:10.5281/zenodo.15328429",
+      "type": "study_data",
+      "evidence": [
+        {
+          "type": "publication",
+          "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC12406776.1/PMC12406776.1.xml"
+        },
+        {
+          "type": "destination",
+          "url": "https://api.datacite.org/dois/10.5281/zenodo.15328429"
+        }
+      ]
+    },
+    {
+      "from": "doi:10.1088/1361-6560/ae9116",
+      "to": "github:1085335402",
+      "type": "study_code",
+      "evidence": [
+        {
+          "type": "publication",
+          "url": "https://europepmc.org/articles/PMC13579090"
+        },
+        {
+          "type": "destination",
+          "url": "https://github.com/pinton-lab/fullwave25"
+        }
+      ]
+    },
+    {
+      "from": "doi:10.1088/2057-1976/ae4d4d",
+      "to": "github:1096750460",
+      "type": "study_code",
+      "evidence": [
+        {
+          "type": "publication",
+          "url": "https://europepmc.org/articles/PMC13192475"
+        },
+        {
+          "type": "destination",
+          "url": "https://github.com/pinton-lab/us_degrade_reconstruction"
+        }
+      ]
+    },
+    {
+      "from": "doi:10.1093/aje/kwae093",
+      "to": "github:374795731",
+      "type": "study_code",
+      "evidence": [
+        {
+          "type": "publication",
+          "url": "https://doi.org/10.1093/aje/kwae093"
+        },
+        {
+          "type": "destination",
+          "url": "https://github.com/niehs/flood-risk-health-effects"
+        }
+      ]
+    },
+    {
+      "from": "doi:10.1093/brain/awaf095",
+      "to": "doi:10.5281/zenodo.14527770",
+      "type": "dataset_deposit",
+      "evidence": [
+        {
+          "type": "publication",
+          "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&id=12753154&retmode=xml"
+        },
+        {
+          "type": "repository",
+          "url": "https://doi.org/10.5281/zenodo.14527770"
+        }
+      ]
+    },
+    {
+      "from": "doi:10.1093/jamia/ocad057",
+      "to": "github:800658304",
+      "type": "paper_documented_software",
+      "evidence": [
+        {
+          "type": "repository",
+          "url": "https://github.com/nctracsidsci/macrovisits#readme"
+        },
+        {
+          "type": "destination",
+          "url": "https://github.com/nctracsidsci/macrovisits"
+        }
+      ]
+    },
+    {
+      "from": "doi:10.1093/jamia/ocaf060",
+      "to": "github:821540515",
+      "type": "study_code",
+      "evidence": [
+        {
+          "type": "publication",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12089760/"
+        },
+        {
+          "type": "destination",
+          "url": "https://github.com/nctracsidsci/state_death_data_linkage"
+        }
+      ]
+    },
+    {
+      "from": "doi:10.1093/jamiaopen/ooad088",
+      "to": "doi:10.5061/dryad.sn02v6x9t",
+      "type": "study_data",
+      "evidence": [
+        {
+          "type": "publication",
+          "url": "https://datadryad.org/api/v2/datasets/doi%3A10.5061%2Fdryad.sn02v6x9t"
+        },
+        {
+          "type": "destination",
+          "url": "https://api.datacite.org/dois/10.5061/dryad.sn02v6x9t"
+        }
+      ]
+    },
+    {
+      "from": "doi:10.1093/neuonc/noad042",
+      "to": "dbgap:phs001319",
+      "type": "uses_dataset",
+      "evidence": [
+        {
+          "type": "publication",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC10484172/fullTextXML"
+        },
+        {
+          "type": "repository",
+          "url": "https://www.ncbi.nlm.nih.gov/projects/gap/cgi-bin/study.cgi?study_id=phs001319.v1.p1"
+        }
+      ]
+    },
+    {
+      "from": "doi:10.1093/pnasnexus/pgag016",
+      "to": "doi:10.5061/dryad.6hdr7srf6",
+      "type": "study_data",
+      "evidence": [
+        {
+          "type": "publication",
+          "url": "https://datadryad.org/api/v2/datasets/doi%3A10.5061%2Fdryad.6hdr7srf6"
+        },
+        {
+          "type": "destination",
+          "url": "https://api.datacite.org/dois/10.5061/dryad.6hdr7srf6"
+        }
+      ]
+    },
+    {
+      "from": "doi:10.1101/2023.03.31.535077",
+      "to": "doi:10.15252/embr.202357264",
+      "type": "published_version",
+      "evidence": [
+        {
+          "type": "publication",
+          "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC10626427.1/PMC10626427.1.xml"
+        }
+      ]
+    },
+    {
+      "from": "doi:10.1101/2023.04.24.23289025",
+      "to": "doi:10.1371/journal.pone.0285351",
+      "type": "published_version",
+      "evidence": [
+        {
+          "type": "publication",
+          "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC10734909.1/PMC10734909.1.xml"
+        }
+      ]
+    },
+    {
+      "from": "doi:10.1101/2024.01.18.24301478",
+      "to": "doi:10.1038/s41467-024-55611-1",
+      "type": "published_version",
+      "evidence": [
+        {
+          "type": "publication",
+          "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC11700164.1/PMC11700164.1.xml"
+        }
+      ]
+    },
+    {
+      "from": "doi:10.1101/2024.10.03.24314715",
+      "to": "doi:10.3389/fpara.2024.1509261",
+      "type": "published_version",
+      "evidence": [
+        {
+          "type": "publication",
+          "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC11835963.1/PMC11835963.1.xml"
+        }
+      ]
+    },
+    {
+      "from": "doi:10.1109/tmech.2025.3559911",
+      "to": "github:1345083790",
+      "type": "study_code",
+      "evidence": [
+        {
+          "type": "publication",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/41267909/"
+        },
+        {
+          "type": "destination",
+          "url": "https://github.com/biomechatronics001/cardiac-endovascular-robot-data"
+        }
+      ]
+    },
+    {
+      "from": "doi:10.1117/1.jmi.13.6.062203",
+      "to": "github:1085335402",
+      "type": "paper_documented_software",
+      "evidence": [
+        {
+          "type": "repository",
+          "url": "https://github.com/pinton-lab/fullwave25#readme"
+        },
+        {
+          "type": "destination",
+          "url": "https://github.com/pinton-lab/fullwave25"
+        }
+      ]
+    },
+    {
+      "from": "doi:10.1126/sciadv.adr5912",
+      "to": "doi:10.7924/r4474kt5f",
+      "type": "study_data",
+      "evidence": [
+        {
+          "type": "publication",
+          "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC12063668.1/PMC12063668.1.xml"
+        },
+        {
+          "type": "destination",
+          "url": "https://api.datacite.org/dois/10.7924/r4474kt5f"
+        }
+      ]
+    },
+    {
+      "from": "doi:10.1162/imag.a.1078",
+      "to": "github:914452022",
+      "type": "study_code",
+      "evidence": [
+        {
+          "type": "publication",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12779751/"
+        },
+        {
+          "type": "destination",
+          "url": "https://github.com/j-merenstein/high-res_dwi_ad"
+        }
+      ]
+    },
+    {
+      "from": "doi:10.1162/imag.a.157",
+      "to": "doi:10.18112/openneuro.ds005534.v1.0.0",
+      "type": "dataset_deposit",
+      "evidence": [
+        {
+          "type": "publication",
+          "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&id=12455057&retmode=xml"
+        },
+        {
+          "type": "repository",
+          "url": "https://openneuro.org/datasets/ds005534/versions/1.0.0"
+        }
+      ]
+    },
+    {
+      "from": "doi:10.1186/s12911-024-02815-6",
+      "to": "github:199873124",
+      "type": "study_code",
+      "evidence": [
+        {
+          "type": "publication",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11734467/"
+        },
+        {
+          "type": "destination",
+          "url": "https://github.com/exposuresprovider/fhir-pit"
+        }
+      ]
+    },
+    {
+      "from": "doi:10.1186/s12929-024-01106-6",
+      "to": "github:791961745",
+      "type": "study_code",
+      "evidence": [
+        {
+          "type": "publication",
+          "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC11792693.1/PMC11792693.1.xml"
+        },
+        {
+          "type": "destination",
+          "url": "https://github.com/MIT-LCP/the-bias-glossary"
+        }
+      ]
+    },
+    {
+      "from": "doi:10.1186/s13089-023-00331-8",
+      "to": "github:588337822",
+      "type": "study_code",
+      "evidence": [
+        {
+          "type": "publication",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10397168/"
+        },
+        {
+          "type": "destination",
+          "url": "https://github.com/kitwaremedicalpublications/2023-eval-pocus-onsd"
+        }
+      ]
+    },
+    {
+      "from": "doi:10.1186/s41747-023-00388-z",
+      "to": "github:314332294",
+      "type": "study_code",
+      "evidence": [
+        {
+          "type": "publication",
+          "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC10700248.1/PMC10700248.1.xml"
+        },
+        {
+          "type": "destination",
+          "url": "https://github.com/ThomasBudd/ovseg"
+        }
+      ]
+    },
+    {
+      "from": "doi:10.1289/ehp15059",
+      "to": "doi:10.5061/dryad.9zw3r22jz",
+      "type": "study_data",
+      "evidence": [
+        {
+          "type": "publication",
+          "url": "https://datadryad.org/api/v2/datasets/doi%3A10.5061%2Fdryad.9zw3r22jz"
+        },
+        {
+          "type": "destination",
+          "url": "https://api.datacite.org/dois/10.5061/dryad.9zw3r22jz"
+        }
+      ]
+    },
+    {
+      "from": "doi:10.1371/journal.pcbi.1013764",
+      "to": "github:1010198505",
+      "type": "study_code",
+      "evidence": [
+        {
+          "type": "publication",
+          "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC12700385.1/PMC12700385.1.xml"
+        },
+        {
+          "type": "destination",
+          "url": "https://github.com/wmglab-duke/pyfibers"
+        }
+      ]
+    },
+    {
+      "from": "doi:10.1371/journal.pcbi.1013764",
+      "to": "doi:10.26275/8ssx-gcil",
+      "type": "study_data",
+      "evidence": [
+        {
+          "type": "publication",
+          "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC12700385.1/PMC12700385.1.xml"
+        },
+        {
+          "type": "destination",
+          "url": "https://api.datacite.org/dois/10.26275/8ssx-gcil"
+        }
+      ]
+    },
+    {
+      "from": "doi:10.1371/journal.pmen.0000696",
+      "to": "doi:10.17615/ect4-8e09",
+      "type": "study_data",
+      "evidence": [
+        {
+          "type": "publication",
+          "url": "https://journals.plos.org/mentalhealth/article?id=10.1371/journal.pmen.0000696"
+        },
+        {
+          "type": "destination",
+          "url": "https://api.datacite.org/dois/10.17615/ect4-8e09"
+        }
+      ]
+    },
+    {
+      "from": "doi:10.1371/journal.pone.0269324",
+      "to": "doi:10.7910/dvn/gd8uzg",
+      "type": "study_data",
+      "evidence": [
+        {
+          "type": "publication",
+          "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC10069769.1/PMC10069769.1.xml"
+        },
+        {
+          "type": "destination",
+          "url": "https://api.datacite.org/dois/10.7910/dvn/gd8uzg"
+        }
+      ]
+    },
+    {
+      "from": "doi:10.1371/journal.pone.0269324",
+      "to": "doi:10.7910/dvn/hk7lvx",
+      "type": "study_data",
+      "evidence": [
+        {
+          "type": "publication",
+          "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC10069769.1/PMC10069769.1.xml"
+        },
+        {
+          "type": "destination",
+          "url": "https://api.datacite.org/dois/10.7910/dvn/hk7lvx"
+        }
+      ]
+    },
+    {
+      "from": "doi:10.1371/journal.pone.0269324",
+      "to": "doi:10.7910/dvn/qg5ksr",
+      "type": "study_data",
+      "evidence": [
+        {
+          "type": "publication",
+          "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC10069769.1/PMC10069769.1.xml"
+        },
+        {
+          "type": "destination",
+          "url": "https://api.datacite.org/dois/10.7910/dvn/qg5ksr"
+        }
+      ]
+    },
+    {
+      "from": "doi:10.1371/journal.pone.0302021",
+      "to": "doi:10.17615/4a6p-ne76",
+      "type": "study_data",
+      "evidence": [
+        {
+          "type": "publication",
+          "url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0302021"
+        },
+        {
+          "type": "destination",
+          "url": "https://api.datacite.org/dois/10.17615/4a6p-ne76"
+        }
+      ]
+    },
+    {
+      "from": "doi:10.1371/journal.pone.0344274",
+      "to": "doi:10.5061/dryad.c866t1gn7",
+      "type": "study_data",
+      "evidence": [
+        {
+          "type": "publication",
+          "url": "https://datadryad.org/api/v2/datasets/doi%3A10.5061%2Fdryad.c866t1gn7"
+        },
+        {
+          "type": "destination",
+          "url": "https://api.datacite.org/dois/10.5061/dryad.c866t1gn7"
+        }
+      ]
+    },
+    {
+      "from": "doi:10.31234/osf.io/wgb9t",
+      "to": "doi:10.1093/pnasnexus/pgag227",
+      "type": "published_version",
+      "evidence": [
+        {
+          "type": "publication",
+          "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13335800.1/PMC13335800.1.xml"
+        }
+      ]
+    },
+    {
+      "from": "doi:10.3389/fninf.2025.1609077",
+      "to": "github:959995077",
+      "type": "study_code",
+      "evidence": [
+        {
+          "type": "publication",
+          "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC12405296.1/PMC12405296.1.xml"
+        },
+        {
+          "type": "destination",
+          "url": "https://github.com/NeuroBridge/LLM-Metadata-Extraction-Paper-2025"
+        }
+      ]
+    },
+    {
+      "from": "doi:10.3389/fphar.2023.1136317",
+      "to": "pride:pxd038990",
+      "type": "dataset_deposit",
+      "evidence": [
+        {
+          "type": "publication",
+          "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&id=10103842&retmode=xml"
+        },
+        {
+          "type": "repository",
+          "url": "https://www.ebi.ac.uk/pride/archive/projects/PXD038990"
+        }
+      ]
+    },
+    {
+      "from": "doi:10.34133/hds.0196",
+      "to": "github:662949170",
+      "type": "study_code",
+      "evidence": [
+        {
+          "type": "publication",
+          "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC11615161.1/PMC11615161.1.xml"
+        },
+        {
+          "type": "destination",
+          "url": "https://github.com/nliulab/FL-Benchmark"
+        }
+      ]
+    },
+    {
+      "from": "doi:10.34133/hds.0196",
+      "to": "doi:10.13026/77z6-9w59",
+      "type": "uses_dataset",
+      "evidence": [
+        {
+          "type": "publication",
+          "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC11615161.1/PMC11615161.1.xml"
+        },
+        {
+          "type": "destination",
+          "url": "https://api.datacite.org/dois/10.13026/77z6-9w59"
+        }
+      ]
+    },
+    {
+      "from": "doi:10.7554/elife.83393",
+      "to": "github:37219106",
+      "type": "study_code",
+      "evidence": [
+        {
+          "type": "publication",
+          "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC10435236.1/PMC10435236.1.xml"
+        },
+        {
+          "type": "destination",
+          "url": "https://github.com/pbmanis/vcnmodel"
+        }
+      ]
+    },
+    {
+      "from": "doi:10.7554/elife.83393",
+      "to": "doi:10.5061/dryad.4j0zpc8g1",
+      "type": "study_data",
+      "evidence": [
+        {
+          "type": "publication",
+          "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC10435236.1/PMC10435236.1.xml"
+        },
+        {
+          "type": "destination",
+          "url": "https://api.datacite.org/dois/10.5061/dryad.4j0zpc8g1"
+        }
+      ]
+    },
+    {
+      "from": "geo:gse116335",
+      "to": "doi:10.1038/s41467-023-42635-2",
+      "type": "dataset_repository_cites",
+      "evidence": [
+        {
+          "type": "repository",
+          "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE116335&targ=self&form=text&view=brief"
+        }
+      ]
+    },
+    {
+      "from": "geo:gse136031",
+      "to": "doi:10.1038/s41467-025-59406-w",
+      "type": "dataset_repository_cites",
+      "evidence": [
+        {
+          "type": "repository",
+          "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE136031&targ=self&form=text&view=brief"
+        }
+      ]
+    },
+    {
+      "from": "geo:gse18229",
+      "to": "doi:10.1158/0008-5472.can-26-0855",
+      "type": "dataset_repository_cites",
+      "evidence": [
+        {
+          "type": "repository",
+          "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE18229&targ=self&form=text&view=brief"
+        }
+      ]
+    },
+    {
+      "from": "geo:gse186319",
+      "to": "doi:10.3390/cancers15184619",
+      "type": "dataset_repository_cites",
+      "evidence": [
+        {
+          "type": "repository",
+          "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE186319&targ=self&form=text&view=brief"
+        }
+      ]
+    },
+    {
+      "from": "geo:gse186392",
+      "to": "doi:10.3390/cancers15184619",
+      "type": "dataset_repository_cites",
+      "evidence": [
+        {
+          "type": "repository",
+          "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE186392&targ=self&form=text&view=brief"
+        }
+      ]
+    },
+    {
+      "from": "geo:gse196576",
+      "to": "doi:10.1038/s43856-024-00728-z",
+      "type": "dataset_repository_cites",
+      "evidence": [
+        {
+          "type": "repository",
+          "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE196576&targ=self&form=text&view=brief"
+        }
+      ]
+    },
+    {
+      "from": "geo:gse210377",
+      "to": "doi:10.1038/s41467-023-37146-z",
+      "type": "dataset_repository_cites",
+      "evidence": [
+        {
+          "type": "repository",
+          "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE210377&targ=self&form=text&view=brief"
+        }
+      ]
+    },
+    {
+      "from": "geo:gse210746",
+      "to": "doi:10.1038/s41551-026-01720-9",
+      "type": "dataset_repository_cites",
+      "evidence": [
+        {
+          "type": "repository",
+          "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE210746&targ=self&form=text&view=brief"
+        }
+      ]
+    },
+    {
+      "from": "geo:gse215873",
+      "to": "doi:10.3389/fimmu.2023.1085547",
+      "type": "dataset_repository_cites",
+      "evidence": [
+        {
+          "type": "repository",
+          "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE215873&targ=self&form=text&view=brief"
+        }
+      ]
+    },
+    {
+      "from": "geo:gse221327",
+      "to": "doi:10.3389/fphar.2023.1136317",
+      "type": "dataset_repository_cites",
+      "evidence": [
+        {
+          "type": "repository",
+          "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE221327&targ=self&form=text&view=brief"
+        }
+      ]
+    },
+    {
+      "from": "geo:gse221376",
+      "to": "doi:10.1126/scitranslmed.abn5649",
+      "type": "dataset_repository_cites",
+      "evidence": [
+        {
+          "type": "repository",
+          "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE221376&targ=self&form=text&view=brief"
+        }
+      ]
+    },
+    {
+      "from": "geo:gse234519",
+      "to": "doi:10.1001/jamaoncol.2023.7304",
+      "type": "dataset_repository_cites",
+      "evidence": [
+        {
+          "type": "repository",
+          "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE234519&targ=self&form=text&view=brief"
+        }
+      ]
+    },
+    {
+      "from": "geo:gse241601",
+      "to": "doi:10.1016/j.isci.2025.112864",
+      "type": "dataset_repository_cites",
+      "evidence": [
+        {
+          "type": "repository",
+          "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE241601&targ=self&form=text&view=brief"
+        }
+      ]
+    },
+    {
+      "from": "geo:gse255674",
+      "to": "doi:10.1016/j.isci.2024.109450",
+      "type": "dataset_repository_cites",
+      "evidence": [
+        {
+          "type": "repository",
+          "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE255674&targ=self&form=text&view=brief"
+        }
+      ]
+    },
+    {
+      "from": "geo:gse256340",
+      "to": "doi:10.2460/javma.24.02.0102",
+      "type": "dataset_repository_cites",
+      "evidence": [
+        {
+          "type": "repository",
+          "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE256340&targ=self&form=text&view=brief"
+        }
+      ]
+    },
+    {
+      "from": "geo:gse263184",
+      "to": "doi:10.1126/science.adh5548",
+      "type": "dataset_repository_cites",
+      "evidence": [
+        {
+          "type": "repository",
+          "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE263184&targ=self&form=text&view=brief"
+        }
+      ]
+    },
+    {
+      "from": "geo:gse269267",
+      "to": "doi:10.1038/s41467-025-59406-w",
+      "type": "dataset_repository_cites",
+      "evidence": [
+        {
+          "type": "repository",
+          "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE269267&targ=self&form=text&view=brief"
+        }
+      ]
+    },
+    {
+      "from": "geo:gse270163",
+      "to": "doi:10.1038/s41388-024-03119-9",
+      "type": "dataset_repository_cites",
+      "evidence": [
+        {
+          "type": "repository",
+          "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE270163&targ=self&form=text&view=brief"
+        }
+      ]
+    },
+    {
+      "from": "geo:gse270769",
+      "to": "doi:10.1038/s41388-024-03119-9",
+      "type": "dataset_repository_cites",
+      "evidence": [
+        {
+          "type": "repository",
+          "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE270769&targ=self&form=text&view=brief"
+        }
+      ]
+    },
+    {
+      "from": "geo:gse273804",
+      "to": "doi:10.7554/elife.102819",
+      "type": "dataset_repository_cites",
+      "evidence": [
+        {
+          "type": "repository",
+          "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE273804&targ=self&form=text&view=brief"
+        }
+      ]
+    },
+    {
+      "from": "geo:gse274590",
+      "to": "doi:10.1038/s41467-025-59406-w",
+      "type": "dataset_repository_cites",
+      "evidence": [
+        {
+          "type": "repository",
+          "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE274590&targ=self&form=text&view=brief"
+        }
+      ]
+    },
+    {
+      "from": "geo:gse274815",
+      "to": "doi:10.1038/s41467-025-59406-w",
+      "type": "dataset_repository_cites",
+      "evidence": [
+        {
+          "type": "repository",
+          "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE274815&targ=self&form=text&view=brief"
+        }
+      ]
+    },
+    {
+      "from": "geo:gse275065",
+      "to": "doi:10.1016/j.annonc.2024.12.010",
+      "type": "dataset_repository_cites",
+      "evidence": [
+        {
+          "type": "repository",
+          "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE275065&targ=self&form=text&view=brief"
+        }
+      ]
+    },
+    {
+      "from": "geo:gse284066",
+      "to": "doi:10.1016/j.ajcnut.2025.09.031",
+      "type": "dataset_repository_cites",
+      "evidence": [
+        {
+          "type": "repository",
+          "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE284066&targ=self&form=text&view=brief"
+        }
+      ]
+    },
+    {
+      "from": "geo:gse288436",
+      "to": "doi:10.1172/jci181471",
+      "type": "dataset_repository_cites",
+      "evidence": [
+        {
+          "type": "repository",
+          "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE288436&targ=self&form=text&view=brief"
+        }
+      ]
+    },
+    {
+      "from": "geo:gse291237",
+      "to": "doi:10.1038/s41698-025-01023-3",
+      "type": "dataset_repository_cites",
+      "evidence": [
+        {
+          "type": "repository",
+          "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE291237&targ=self&form=text&view=brief"
+        }
+      ]
+    },
+    {
+      "from": "geo:gse304115",
+      "to": "doi:10.1158/0008-5472.can-26-0855",
+      "type": "dataset_repository_cites",
+      "evidence": [
+        {
+          "type": "repository",
+          "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE304115&targ=self&form=text&view=brief"
+        }
+      ]
+    },
+    {
+      "from": "geo:gse307770",
+      "to": "doi:10.3390/ijms27177901",
+      "type": "dataset_repository_cites",
+      "evidence": [
+        {
+          "type": "repository",
+          "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE307770&targ=self&form=text&view=brief"
+        }
+      ]
+    },
+    {
+      "from": "geo:gse317550",
+      "to": "doi:10.3389/fcvm.2026.1821660",
+      "type": "dataset_repository_cites",
+      "evidence": [
+        {
+          "type": "repository",
+          "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE317550&targ=self&form=text&view=brief"
+        }
+      ]
+    },
+    {
+      "from": "geo:gse325996",
+      "to": "doi:10.1158/2767-9764.crc-25-0639",
+      "type": "dataset_repository_cites",
+      "evidence": [
+        {
+          "type": "repository",
+          "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE325996&targ=self&form=text&view=brief"
+        }
+      ]
+    },
+    {
+      "from": "geo:gse326070",
+      "to": "doi:10.1158/2767-9764.crc-25-0639",
+      "type": "dataset_repository_cites",
+      "evidence": [
+        {
+          "type": "repository",
+          "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE326070&targ=self&form=text&view=brief"
+        }
+      ]
+    },
+    {
+      "from": "geo:gse330171",
+      "to": "doi:10.3389/fcell.2026.1882758",
+      "type": "dataset_repository_cites",
+      "evidence": [
+        {
+          "type": "repository",
+          "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE330171&targ=self&form=text&view=brief"
+        }
+      ]
+    },
+    {
+      "from": "geo:gse331356",
+      "to": "doi:10.1371/journal.pone.0339543",
+      "type": "dataset_repository_cites",
+      "evidence": [
+        {
+          "type": "repository",
+          "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE331356&targ=self&form=text&view=brief"
+        }
+      ]
+    },
+    {
+      "from": "geo:gse334366",
+      "to": "doi:10.1080/15592294.2026.2732477",
+      "type": "dataset_repository_cites",
+      "evidence": [
+        {
+          "type": "repository",
+          "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE334366&targ=self&form=text&view=brief"
+        }
+      ]
+    },
+    {
+      "from": "geo:gse98703",
+      "to": "doi:10.1186/s13058-025-02134-2",
+      "type": "dataset_repository_cites",
+      "evidence": [
+        {
+          "type": "repository",
+          "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE98703&targ=self&form=text&view=brief"
+        }
+      ]
+    },
+    {
+      "from": "nct:nct00000579",
+      "to": "biolincc:hlb00240315a",
+      "type": "registry_data_package",
+      "evidence": [
+        {
+          "type": "registry",
+          "url": "https://clinicaltrials.gov/api/v2/studies/NCT00000579"
+        },
+        {
+          "type": "repository",
+          "url": "https://biolincc.nhlbi.nih.gov/studies/ardsnet/"
+        }
+      ]
+    },
+    {
+      "from": "nct:nct00000579",
+      "to": "biolincc:hlb00500606a",
+      "type": "registry_data_package",
+      "evidence": [
+        {
+          "type": "registry",
+          "url": "https://clinicaltrials.gov/api/v2/studies/NCT00000579"
+        },
+        {
+          "type": "repository",
+          "url": "https://biolincc.nhlbi.nih.gov/studies/alveoli/"
+        }
+      ]
+    },
+    {
+      "from": "nct:nct00000579",
+      "to": "biolincc:hlb00650808a",
+      "type": "registry_data_package",
+      "evidence": [
+        {
+          "type": "registry",
+          "url": "https://clinicaltrials.gov/api/v2/studies/NCT00000579"
+        },
+        {
+          "type": "repository",
+          "url": "https://biolincc.nhlbi.nih.gov/studies/factt/"
+        }
+      ]
+    },
+    {
+      "from": "nct:nct00000579",
+      "to": "biolincc:hlb00660808a",
+      "type": "registry_data_package",
+      "evidence": [
+        {
+          "type": "registry",
+          "url": "https://clinicaltrials.gov/api/v2/studies/NCT00000579"
+        },
+        {
+          "type": "repository",
+          "url": "https://biolincc.nhlbi.nih.gov/studies/lasrs/"
+        }
+      ]
+    },
+    {
+      "from": "nct:nct00037765",
+      "to": "doi:10.1164/rccm.202209-1653oc",
+      "type": "study_results",
+      "evidence": [
+        {
+          "type": "registry",
+          "url": "https://clinicaltrials.gov/api/v2/studies/NCT00037765"
+        }
+      ]
+    },
+    {
+      "from": "nct:nct00047437",
+      "to": "biolincc:hlb01261520a",
+      "type": "repository_data_package",
+      "evidence": [
+        {
+          "type": "repository",
+          "url": "https://biolincc.nhlbi.nih.gov/studies/hf_action/"
+        },
+        {
+          "type": "registry",
+          "url": "https://clinicaltrials.gov/api/v2/studies/NCT00047437"
+        }
+      ]
+    },
+    {
+      "from": "nct:nct00075829",
+      "to": "biolincc:hlb00881120a",
+      "type": "registry_data_package",
+      "evidence": [
+        {
+          "type": "registry",
+          "url": "https://clinicaltrials.gov/api/v2/studies/NCT00075829"
+        },
+        {
+          "type": "repository",
+          "url": "https://biolincc.nhlbi.nih.gov/studies/bmtctn0102/"
+        }
+      ]
+    },
+    {
+      "from": "nct:nct00120289",
+      "to": "biolincc:hlb01221515a",
+      "type": "registry_data_package",
+      "evidence": [
+        {
+          "type": "registry",
+          "url": "https://clinicaltrials.gov/api/v2/studies/NCT00120289"
+        },
+        {
+          "type": "repository",
+          "url": "https://biolincc.nhlbi.nih.gov/studies/aimhigh/"
+        }
+      ]
+    },
+    {
+      "from": "nct:nct00345930",
+      "to": "doi:10.58020/rs4w-6k77",
+      "type": "repository_data_package",
+      "evidence": [
+        {
+          "type": "repository",
+          "url": "https://repository.niddk.nih.gov/study/163"
+        },
+        {
+          "type": "registry",
+          "url": "https://clinicaltrials.gov/api/v2/studies/NCT00345930"
+        }
+      ]
+    },
+    {
+      "from": "nct:nct00360646",
+      "to": "doi:10.58020/2v81-5f48",
+      "type": "repository_data_package",
+      "evidence": [
+        {
+          "type": "repository",
+          "url": "https://repository.niddk.nih.gov/study/160"
+        },
+        {
+          "type": "registry",
+          "url": "https://clinicaltrials.gov/api/v2/studies/NCT00360646"
+        }
+      ]
+    },
+    {
+      "from": "nct:nct00434993",
+      "to": "biolincc:hlb01051313a",
+      "type": "registry_data_package",
+      "evidence": [
+        {
+          "type": "registry",
+          "url": "https://clinicaltrials.gov/api/v2/studies/NCT00434993"
+        },
+        {
+          "type": "repository",
+          "url": "https://biolincc.nhlbi.nih.gov/studies/alta/"
+        }
+      ]
+    },
+    {
+      "from": "nct:nct00609180",
+      "to": "biolincc:hlb01181414a",
+      "type": "registry_data_package",
+      "evidence": [
+        {
+          "type": "registry",
+          "url": "https://clinicaltrials.gov/api/v2/studies/NCT00609180"
+        },
+        {
+          "type": "repository",
+          "url": "https://biolincc.nhlbi.nih.gov/studies/omega/"
+        }
+      ]
+    },
+    {
+      "from": "nct:nct00839657",
+      "to": "biolincc:hlb01331616a",
+      "type": "registry_data_package",
+      "evidence": [
+        {
+          "type": "registry",
+          "url": "https://clinicaltrials.gov/api/v2/studies/NCT00839657"
+        },
+        {
+          "type": "repository",
+          "url": "https://biolincc.nhlbi.nih.gov/studies/coag/"
+        }
+      ]
+    },
+    {
+      "from": "nct:nct00883948",
+      "to": "biolincc:hlb01171414a",
+      "type": "registry_data_package",
+      "evidence": [
+        {
+          "type": "registry",
+          "url": "https://clinicaltrials.gov/api/v2/studies/NCT00883948"
+        },
+        {
+          "type": "repository",
+          "url": "https://biolincc.nhlbi.nih.gov/studies/eden/"
+        }
+      ]
+    },
+    {
+      "from": "nct:nct00979121",
+      "to": "biolincc:hlb01201414a",
+      "type": "registry_data_package",
+      "evidence": [
+        {
+          "type": "registry",
+          "url": "https://clinicaltrials.gov/api/v2/studies/NCT00979121"
+        },
+        {
+          "type": "repository",
+          "url": "https://biolincc.nhlbi.nih.gov/studies/sails/"
+        }
+      ]
+    },
+    {
+      "from": "nct:nct01046331",
+      "to": "biolincc:hlb00931212a",
+      "type": "registry_data_package",
+      "evidence": [
+        {
+          "type": "registry",
+          "url": "https://clinicaltrials.gov/api/v2/studies/NCT01046331"
+        },
+        {
+          "type": "repository",
+          "url": "https://biolincc.nhlbi.nih.gov/studies/h1n1/"
+        }
+      ]
+    },
+    {
+      "from": "nct:nct01073475",
+      "to": "dash:20225",
+      "type": "repository_data_package",
+      "evidence": [
+        {
+          "type": "repository",
+          "url": "https://dash.nichd.nih.gov/study/20225"
+        },
+        {
+          "type": "repository",
+          "url": "https://globalnetwork.azurewebsites.net/Studies/MNHR"
+        },
+        {
+          "type": "repository",
+          "url": "https://globalnetwork.azurewebsites.net/Studies/PublicData"
+        },
+        {
+          "type": "registry",
+          "url": "https://clinicaltrials.gov/api/v2/studies/NCT01073475"
+        }
+      ]
+    },
+    {
+      "from": "nct:nct01239082",
+      "to": "doi:10.1001/jamanetworkopen.2023.21730",
+      "type": "study_results",
+      "evidence": [
+        {
+          "type": "registry",
+          "url": "https://clinicaltrials.gov/api/v2/studies/NCT01239082"
+        }
+      ]
+    },
+    {
+      "from": "nct:nct01406184",
+      "to": "doi:10.1007/s11121-025-01827-6",
+      "type": "study_results",
+      "evidence": [
+        {
+          "type": "registry",
+          "url": "https://clinicaltrials.gov/api/v2/studies/NCT01406184"
+        }
+      ]
+    },
+    {
+      "from": "nct:nct01406184",
+      "to": "doi:10.1016/j.chiabu.2023.106140",
+      "type": "study_results",
+      "evidence": [
+        {
+          "type": "registry",
+          "url": "https://clinicaltrials.gov/api/v2/studies/NCT01406184"
+        }
+      ]
+    },
+    {
+      "from": "nct:nct01406184",
+      "to": "doi:10.1016/j.lana.2022.100356",
+      "type": "study_results",
+      "evidence": [
+        {
+          "type": "registry",
+          "url": "https://clinicaltrials.gov/api/v2/studies/NCT01406184"
+        }
+      ]
+    },
+    {
+      "from": "nct:nct01653535",
+      "to": "doi:10.1007/s11121-023-01581-7",
+      "type": "study_results",
+      "evidence": [
+        {
+          "type": "registry",
+          "url": "https://clinicaltrials.gov/api/v2/studies/NCT01653535"
+        }
+      ]
+    },
+    {
+      "from": "nct:nct01653535",
+      "to": "doi:10.1007/s11121-024-01736-0",
+      "type": "study_results",
+      "evidence": [
+        {
+          "type": "registry",
+          "url": "https://clinicaltrials.gov/api/v2/studies/NCT01653535"
+        }
+      ]
+    },
+    {
+      "from": "nct:nct01653535",
+      "to": "doi:10.1176/appi.ajp.20220927",
+      "type": "study_results",
+      "evidence": [
+        {
+          "type": "registry",
+          "url": "https://clinicaltrials.gov/api/v2/studies/NCT01653535"
+        }
+      ]
+    },
+    {
+      "from": "nct:nct01794143",
+      "to": "doi:10.1136/bmjdrc-2022-003159",
+      "type": "study_results",
+      "evidence": [
+        {
+          "type": "registry",
+          "url": "https://clinicaltrials.gov/api/v2/studies/NCT01794143"
+        }
+      ]
+    },
+    {
+      "from": "nct:nct01794143",
+      "to": "doi:10.1161/circulationaha.123.066604",
+      "type": "study_results",
+      "evidence": [
+        {
+          "type": "registry",
+          "url": "https://clinicaltrials.gov/api/v2/studies/NCT01794143"
+        }
+      ]
+    },
+    {
+      "from": "nct:nct01794143",
+      "to": "doi:10.1177/17407745231175919",
+      "type": "study_results",
+      "evidence": [
+        {
+          "type": "registry",
+          "url": "https://clinicaltrials.gov/api/v2/studies/NCT01794143"
+        }
+      ]
+    },
+    {
+      "from": "nct:nct01794143",
+      "to": "doi:10.2337/dc21-2659",
+      "type": "study_results",
+      "evidence": [
+        {
+          "type": "registry",
+          "url": "https://clinicaltrials.gov/api/v2/studies/NCT01794143"
+        }
+      ]
+    },
+    {
+      "from": "nct:nct01794143",
+      "to": "doi:10.2337/dc23-1332",
+      "type": "study_results",
+      "evidence": [
+        {
+          "type": "registry",
+          "url": "https://clinicaltrials.gov/api/v2/studies/NCT01794143"
+        }
+      ]
+    },
+    {
+      "from": "nct:nct01794143",
+      "to": "doi:10.2337/dc23-1356",
+      "type": "study_results",
+      "evidence": [
+        {
+          "type": "registry",
+          "url": "https://clinicaltrials.gov/api/v2/studies/NCT01794143"
+        }
+      ]
+    },
+    {
+      "from": "nct:nct01794143",
+      "to": "doi:10.2337/dc24-1362",
+      "type": "study_results",
+      "evidence": [
+        {
+          "type": "registry",
+          "url": "https://clinicaltrials.gov/api/v2/studies/NCT01794143"
+        }
+      ]
+    },
+    {
+      "from": "nct:nct01794143",
+      "to": "doi:10.2337/dc24-2839",
+      "type": "study_results",
+      "evidence": [
+        {
+          "type": "registry",
+          "url": "https://clinicaltrials.gov/api/v2/studies/NCT01794143"
+        }
+      ]
+    },
+    {
+      "from": "nct:nct01794143",
+      "to": "doi:10.2337/dc25-1087",
+      "type": "study_results",
+      "evidence": [
+        {
+          "type": "registry",
+          "url": "https://clinicaltrials.gov/api/v2/studies/NCT01794143"
+        }
+      ]
+    },
+    {
+      "from": "nct:nct01803854",
+      "to": "doi:10.1002/jts.22994",
+      "type": "study_results",
+      "evidence": [
+        {
+          "type": "registry",
+          "url": "https://clinicaltrials.gov/api/v2/studies/NCT01803854"
+        }
+      ]
+    },
+    {
+      "from": "nct:nct01803854",
+      "to": "doi:10.1177/08982643241245163",
+      "type": "study_results",
+      "evidence": [
+        {
+          "type": "registry",
+          "url": "https://clinicaltrials.gov/api/v2/studies/NCT01803854"
+        }
+      ]
+    },
+    {
+      "from": "nct:nct01803854",
+      "to": "doi:10.14283/jfa.2024.44",
+      "type": "study_results",
+      "evidence": [
+        {
+          "type": "registry",
+          "url": "https://clinicaltrials.gov/api/v2/studies/NCT01803854"
+        }
+      ]
+    },
+    {
+      "from": "nct:nct01855412",
+      "to": "pmid:37066103",
+      "type": "study_results",
+      "evidence": [
+        {
+          "type": "registry",
+          "url": "https://clinicaltrials.gov/api/v2/studies/NCT01855412"
+        }
+      ]
+    },
+    {
+      "from": "nct:nct01931566",
+      "to": "dcri:tomorrow-301",
+      "type": "repository_data_package",
+      "evidence": [
+        {
+          "type": "repository",
+          "url": "https://dcri.org/solutions/analytics-and-data-science/data-sharing/soar-data#tomorrow"
+        },
+        {
+          "type": "registry",
+          "url": "https://clinicaltrials.gov/api/v2/studies/NCT01931566"
+        }
+      ]
+    },
+    {
+      "from": "nct:nct01969344",
+      "to": "doi:10.1001/jama.2023.11676",
+      "type": "study_results",
+      "evidence": [
+        {
+          "type": "registry",
+          "url": "https://clinicaltrials.gov/api/v2/studies/NCT01969344"
+        }
+      ]
+    },
+    {
+      "from": "nct:nct01969344",
+      "to": "doi:10.1016/j.clim.2023.109324",
+      "type": "study_results",
+      "evidence": [
+        {
+          "type": "registry",
+          "url": "https://clinicaltrials.gov/api/v2/studies/NCT01969344"
+        }
+      ]
+    },
+    {
+      "from": "nct:nct01969344",
+      "to": "doi:10.1016/s2589-7500(22)00232-1",
+      "type": "study_results",
+      "evidence": [
+        {
+          "type": "registry",
+          "url": "https://clinicaltrials.gov/api/v2/studies/NCT01969344"
+        }
+      ]
+    },
+    {
+      "from": "nct:nct01969344",
+      "to": "doi:10.1038/s41598-023-32216-0",
+      "type": "study_results",
+      "evidence": [
+        {
+          "type": "registry",
+          "url": "https://clinicaltrials.gov/api/v2/studies/NCT01969344"
+        }
+      ]
+    },
+    {
+      "from": "nct:nct01969344",
+      "to": "doi:10.1038/s41598-023-34866-6",
+      "type": "study_results",
+      "evidence": [
+        {
+          "type": "registry",
+          "url": "https://clinicaltrials.gov/api/v2/studies/NCT01969344"
+        }
+      ]
+    },
+    {
+      "from": "nct:nct01969344",
+      "to": "doi:10.1136/thorax-2022-219158",
+      "type": "study_results",
+      "evidence": [
+        {
+          "type": "registry",
+          "url": "https://clinicaltrials.gov/api/v2/studies/NCT01969344"
+        }
+      ]
+    },
+    {
+      "from": "nct:nct01969344",
+      "to": "doi:10.1164/rccm.202209-1698pp",
+      "type": "study_results",
+      "evidence": [
+        {
+          "type": "registry",
+          "url": "https://clinicaltrials.gov/api/v2/studies/NCT01969344"
+        }
+      ]
+    },
+    {
+      "from": "nct:nct01969344",
+      "to": "doi:10.1164/rccm.202301-0085oc",
+      "type": "study_results",
+      "evidence": [
+        {
+          "type": "registry",
+          "url": "https://clinicaltrials.gov/api/v2/studies/NCT01969344"
+        }
+      ]
+    },
+    {
+      "from": "nct:nct01969344",
+      "to": "doi:10.1164/rccm.202302-0207oc",
+      "type": "study_results",
+      "evidence": [
+        {
+          "type": "registry",
+          "url": "https://clinicaltrials.gov/api/v2/studies/NCT01969344"
+        }
+      ]
+    },
+    {
+      "from": "nct:nct01969344",
+      "to": "doi:10.1371/journal.pgen.1010445",
+      "type": "study_results",
+      "evidence": [
+        {
+          "type": "registry",
+          "url": "https://clinicaltrials.gov/api/v2/studies/NCT01969344"
+        }
+      ]
+    },
+    {
+      "from": "nct:nct01969344",
+      "to": "doi:10.15326/jcopdf.2022.0350",
+      "type": "study_results",
+      "evidence": [
+        {
+          "type": "registry",
+          "url": "https://clinicaltrials.gov/api/v2/studies/NCT01969344"
+        }
+      ]
+    },
+    {
+      "from": "nct:nct01969344",
+      "to": "doi:10.15326/jcopdf.2022.0363",
+      "type": "study_results",
+      "evidence": [
+        {
+          "type": "registry",
+          "url": "https://clinicaltrials.gov/api/v2/studies/NCT01969344"
+        }
+      ]
+    },
+    {
+      "from": "nct:nct01969344",
+      "to": "doi:10.15326/jcopdf.2022.0378",
+      "type": "study_results",
+      "evidence": [
+        {
+          "type": "registry",
+          "url": "https://clinicaltrials.gov/api/v2/studies/NCT01969344"
+        }
+      ]
+    },
+    {
+      "from": "nct:nct01969344",
+      "to": "doi:10.15326/jcopdf.2023.0388",
+      "type": "study_results",
+      "evidence": [
+        {
+          "type": "registry",
+          "url": "https://clinicaltrials.gov/api/v2/studies/NCT01969344"
+        }
+      ]
+    },
+    {
+      "from": "nct:nct01969344",
+      "to": "doi:10.15326/jcopdf.2023.0411",
+      "type": "study_results",
+      "evidence": [
+        {
+          "type": "registry",
+          "url": "https://clinicaltrials.gov/api/v2/studies/NCT01969344"
+        }
+      ]
+    },
+    {
+      "from": "nct:nct01969344",
+      "to": "doi:10.5664/jcsm.10624",
+      "type": "study_results",
+      "evidence": [
+        {
+          "type": "registry",
+          "url": "https://clinicaltrials.gov/api/v2/studies/NCT01969344"
+        }
+      ]
+    },
+    {
+      "from": "nct:nct02057510",
+      "to": "doi:10.1007/s00520-023-07750-2",
+      "type": "study_results",
+      "evidence": [
+        {
+          "type": "registry",
+          "url": "https://clinicaltrials.gov/api/v2/studies/NCT02057510"
+        }
+      ]
+    },
+    {
+      "from": "nct:nct02057510",
+      "to": "doi:10.1016/j.oooo.2022.11.011",
+      "type": "study_results",
+      "evidence": [
+        {
+          "type": "registry",
+          "url": "https://clinicaltrials.gov/api/v2/studies/NCT02057510"
+        }
+      ]
+    },
+    {
+      "from": "nct:nct02057510",
+      "to": "doi:10.1016/j.oooo.2023.11.012",
+      "type": "study_results",
+      "evidence": [
+        {
+          "type": "registry",
+          "url": "https://clinicaltrials.gov/api/v2/studies/NCT02057510"
+        }
+      ]
+    },
+    {
+      "from": "nct:nct02057510",
+      "to": "doi:10.1016/j.oooo.2025.06.019",
+      "type": "study_results",
+      "evidence": [
+        {
+          "type": "registry",
+          "url": "https://clinicaltrials.gov/api/v2/studies/NCT02057510"
+        }
+      ]
+    },
+    {
+      "from": "nct:nct02057510",
+      "to": "doi:10.1111/odi.15068",
+      "type": "study_results",
+      "evidence": [
+        {
+          "type": "registry",
+          "url": "https://clinicaltrials.gov/api/v2/studies/NCT02057510"
+        }
+      ]
+    },
+    {
+      "from": "nct:nct02060344",
+      "to": "biolincc:hlb01141426a",
+      "type": "registry_data_package",
+      "evidence": [
+        {
+          "type": "registry",
+          "url": "https://clinicaltrials.gov/api/v2/studies/NCT02060344"
+        },
+        {
+          "type": "repository",
+          "url": "https://biolincc.nhlbi.nih.gov/studies/hchssol/"
+        }
+      ]
+    },
+    {
+      "from": "nct:nct02080637",
+      "to": "doi:10.25934/00006005",
+      "type": "repository_data_package",
+      "evidence": [
+        {
+          "type": "repository",
+          "url": "https://dcri.org/solutions/analytics-and-data-science/data-sharing/soar-data#Ambrisentan"
+        },
+        {
+          "type": "repository",
+          "url": "https://api.datacite.org/dois/10.25934/00006005"
+        },
+        {
+          "type": "registry",
+          "url": "https://clinicaltrials.gov/api/v2/studies/NCT02080637"
+        }
+      ]
+    },
+    {
+      "from": "nct:nct02344290",
+      "to": "doi:10.1001/jamacardio.2023.5661",
+      "type": "study_results",
+      "evidence": [
+        {
+          "type": "registry",
+          "url": "https://clinicaltrials.gov/api/v2/studies/NCT02344290"
+        }
+      ]
+    },
+    {
+      "from": "nct:nct02344290",
+      "to": "doi:10.1016/j.ebiom.2023.104538",
+      "type": "study_results",
+      "evidence": [
+        {
+          "type": "registry",
+          "url": "https://clinicaltrials.gov/api/v2/studies/NCT02344290"
+        }
+      ]
+    },
+    {
+      "from": "nct:nct02344290",
+      "to": "doi:10.1056/nejmc2400870",
+      "type": "study_results",
+      "evidence": [
+        {
+          "type": "registry",
+          "url": "https://clinicaltrials.gov/api/v2/studies/NCT02344290"
+        }
+      ]
+    },
+    {
+      "from": "nct:nct02344290",
+      "to": "doi:10.1056/nejmoa2304146",
+      "type": "study_results",
+      "evidence": [
+        {
+          "type": "registry",
+          "url": "https://clinicaltrials.gov/api/v2/studies/NCT02344290"
+        }
+      ]
+    },
+    {
+      "from": "nct:nct02344290",
+      "to": "doi:10.1093/cid/ciad107",
+      "type": "study_results",
+      "evidence": [
+        {
+          "type": "registry",
+          "url": "https://clinicaltrials.gov/api/v2/studies/NCT02344290"
+        }
+      ]
+    },
+    {
+      "from": "nct:nct02344290",
+      "to": "doi:10.1093/cid/ciad419",
+      "type": "study_results",
+      "evidence": [
+        {
+          "type": "registry",
+          "url": "https://clinicaltrials.gov/api/v2/studies/NCT02344290"
+        }
+      ]
+    },
+    {
+      "from": "nct:nct02344290",
+      "to": "doi:10.1093/ofid/ofad106",
+      "type": "study_results",
+      "evidence": [
+        {
+          "type": "registry",
+          "url": "https://clinicaltrials.gov/api/v2/studies/NCT02344290"
+        }
+      ]
+    },
+    {
+      "from": "nct:nct02344290",
+      "to": "doi:10.1093/ofid/ofad467",
+      "type": "study_results",
+      "evidence": [
+        {
+          "type": "registry",
+          "url": "https://clinicaltrials.gov/api/v2/studies/NCT02344290"
+        }
+      ]
+    },
+    {
+      "from": "nct:nct02344290",
+      "to": "doi:10.1097/qad.0000000000003671",
+      "type": "study_results",
+      "evidence": [
+        {
+          "type": "registry",
+          "url": "https://clinicaltrials.gov/api/v2/studies/NCT02344290"
+        }
+      ]
+    },
+    {
+      "from": "nct:nct02344290",
+      "to": "doi:10.1161/jaha.123.033413",
+      "type": "study_results",
+      "evidence": [
+        {
+          "type": "registry",
+          "url": "https://clinicaltrials.gov/api/v2/studies/NCT02344290"
+        }
+      ]
+    },
+    {
+      "from": "nct:nct02344290",
+      "to": "doi:10.1172/jci.insight.166848",
+      "type": "study_results",
+      "evidence": [
+        {
+          "type": "registry",
+          "url": "https://clinicaltrials.gov/api/v2/studies/NCT02344290"
+        }
+      ]
+    },
+    {
+      "from": "nct:nct02344290",
+      "to": "doi:10.1182/bloodadvances.2023011324",
+      "type": "study_results",
+      "evidence": [
+        {
+          "type": "registry",
+          "url": "https://clinicaltrials.gov/api/v2/studies/NCT02344290"
+        }
+      ]
+    },
+    {
+      "from": "nct:nct02475876",
+      "to": "dash:226648",
+      "type": "repository_data_package",
+      "evidence": [
+        {
+          "type": "repository",
+          "url": "https://dash.nichd.nih.gov/study/226648"
+        },
+        {
+          "type": "repository",
+          "url": "https://dcri.org/solutions/analytics-and-data-science/data-sharing/soar-data#pharma"
+        },
+        {
+          "type": "registry",
+          "url": "https://clinicaltrials.gov/api/v2/studies/NCT02475876"
+        }
+      ]
+    },
+    {
+      "from": "nct:nct02577354",
+      "to": "doi:10.1016/j.neurom.2024.01.006",
+      "type": "study_results",
+      "evidence": [
+        {
+          "type": "registry",
+          "url": "https://clinicaltrials.gov/api/v2/studies/NCT02577354"
+        }
+      ]
+    },
+    {
+      "from": "nct:nct02657005",
+      "to": "doi:10.1200/jco.24.00020",
+      "type": "study_results",
+      "evidence": [
+        {
+          "type": "registry",
+          "url": "https://clinicaltrials.gov/api/v2/studies/NCT02657005"
+        }
+      ]
+    },
+    {
+      "from": "nct:nct02689531",
+      "to": "vivli:pr00008648",
+      "type": "registry_data_package",
+      "evidence": [
+        {
+          "type": "registry",
+          "url": "https://clinicaltrials.gov/api/v2/studies/NCT02689531"
+        },
+        {
+          "type": "repository",
+          "url": "https://api.datacite.org/dois/10.25934/PR00008648"
+        },
+        {
+          "type": "repository",
+          "url": "https://dcri.org/solutions/analytics-and-data-science/data-sharing/soar-data#PROPHETIC"
+        }
+      ]
+    },
+    {
+      "from": "nct:nct02766465",
+      "to": "doi:10.1182/bloodadvances.2024013926",
+      "type": "study_results",
+      "evidence": [
+        {
+          "type": "registry",
+          "url": "https://clinicaltrials.gov/api/v2/studies/NCT02766465"
+        }
+      ]
+    },
+    {
+      "from": "nct:nct02965014",
+      "to": "doi:10.1007/s40615-023-01693-4",
+      "type": "study_results",
+      "evidence": [
+        {
+          "type": "registry",
+          "url": "https://clinicaltrials.gov/api/v2/studies/NCT02965014"
+        }
+      ]
+    },
+    {
+      "from": "nct:nct02965014",
+      "to": "doi:10.1186/s40352-023-00228-7",
+      "type": "study_results",
+      "evidence": [
+        {
+          "type": "registry",
+          "url": "https://clinicaltrials.gov/api/v2/studies/NCT02965014"
+        }
+      ]
+    },
+    {
+      "from": "nct:nct03052257",
+      "to": "doi:10.1159/000528857",
+      "type": "study_results",
+      "evidence": [
+        {
+          "type": "registry",
+          "url": "https://clinicaltrials.gov/api/v2/studies/NCT03052257"
+        }
+      ]
+    },
+    {
+      "from": "nct:nct03241589",
+      "to": "doi:10.1007/s11606-023-08480-1",
+      "type": "study_results",
+      "evidence": [
+        {
+          "type": "registry",
+          "url": "https://clinicaltrials.gov/api/v2/studies/NCT03241589"
+        }
+      ]
+    },
+    {
+      "from": "nct:nct03241589",
+      "to": "doi:10.1177/15305627261458160",
+      "type": "study_results",
+      "evidence": [
+        {
+          "type": "registry",
+          "url": "https://clinicaltrials.gov/api/v2/studies/NCT03241589"
+        }
+      ]
+    },
+    {
+      "from": "nct:nct03263559",
+      "to": "doi:10.1056/evide2400428",
+      "type": "study_results",
+      "evidence": [
+        {
+          "type": "registry",
+          "url": "https://clinicaltrials.gov/api/v2/studies/NCT03263559"
+        }
+      ]
+    },
+    {
+      "from": "nct:nct03263559",
+      "to": "doi:10.1056/evidoa2400192",
+      "type": "study_results",
+      "evidence": [
+        {
+          "type": "registry",
+          "url": "https://clinicaltrials.gov/api/v2/studies/NCT03263559"
+        }
+      ]
+    },
+    {
+      "from": "nct:nct03444298",
+      "to": "doi:10.1016/j.jacig.2023.100177",
+      "type": "study_results",
+      "evidence": [
+        {
+          "type": "registry",
+          "url": "https://clinicaltrials.gov/api/v2/studies/NCT03444298"
+        }
+      ]
+    },
+    {
+      "from": "nct:nct03454555",
+      "to": "doi:10.1093/jamiaopen/ooaf053",
+      "type": "study_results",
+      "evidence": [
+        {
+          "type": "registry",
+          "url": "https://clinicaltrials.gov/api/v2/studies/NCT03454555"
+        }
+      ]
+    },
+    {
+      "from": "nct:nct03454555",
+      "to": "doi:10.1093/pm/pnaf049",
+      "type": "study_results",
+      "evidence": [
+        {
+          "type": "registry",
+          "url": "https://clinicaltrials.gov/api/v2/studies/NCT03454555"
+        }
+      ]
+    },
+    {
+      "from": "nct:nct03471247",
+      "to": "doi:10.1056/evidoa2400137",
+      "type": "study_results",
+      "evidence": [
+        {
+          "type": "registry",
+          "url": "https://clinicaltrials.gov/api/v2/studies/NCT03471247"
+        }
+      ]
+    },
+    {
+      "from": "nct:nct03506451",
+      "to": "doi:10.1001/jamaoncol.2026.3615",
+      "type": "study_results",
+      "evidence": [
+        {
+          "type": "registry",
+          "url": "https://clinicaltrials.gov/api/v2/studies/NCT03506451"
+        }
+      ]
+    },
+    {
+      "from": "nct:nct03511664",
+      "to": "doi:10.1016/j.eururo.2023.12.004",
+      "type": "study_results",
+      "evidence": [
+        {
+          "type": "registry",
+          "url": "https://clinicaltrials.gov/api/v2/studies/NCT03511664"
+        }
+      ]
+    },
+    {
+      "from": "nct:nct03511664",
+      "to": "doi:10.1016/j.eururo.2024.08.021",
+      "type": "study_results",
+      "evidence": [
+        {
+          "type": "registry",
+          "url": "https://clinicaltrials.gov/api/v2/studies/NCT03511664"
+        }
+      ]
+    },
+    {
+      "from": "nct:nct03511664",
+      "to": "doi:10.1148/radiol.233460",
+      "type": "study_results",
+      "evidence": [
+        {
+          "type": "registry",
+          "url": "https://clinicaltrials.gov/api/v2/studies/NCT03511664"
+        }
+      ]
+    },
+    {
+      "from": "nct:nct03547115",
+      "to": "doi:10.1182/bloodadvances.2024014633",
+      "type": "study_results",
+      "evidence": [
+        {
+          "type": "registry",
+          "url": "https://clinicaltrials.gov/api/v2/studies/NCT03547115"
+        }
+      ]
+    },
+    {
+      "from": "nct:nct03686215",
+      "to": "doi:10.1056/evidoa2200333",
+      "type": "study_results",
+      "evidence": [
+        {
+          "type": "registry",
+          "url": "https://clinicaltrials.gov/api/v2/studies/NCT03686215"
+        }
+      ]
+    },
+    {
+      "from": "nct:nct03721796",
+      "to": "doi:10.1016/j.ijrobp.2023.01.045",
+      "type": "study_results",
+      "evidence": [
+        {
+          "type": "registry",
+          "url": "https://clinicaltrials.gov/api/v2/studies/NCT03721796"
+        }
+      ]
+    },
+    {
+      "from": "nct:nct03727438",
+      "to": "doi:10.1001/jamainternmed.2024.4419",
+      "type": "study_results",
+      "evidence": [
+        {
+          "type": "registry",
+          "url": "https://clinicaltrials.gov/api/v2/studies/NCT03727438"
+        }
+      ]
+    },
+    {
+      "from": "nct:nct03737149",
+      "to": "doi:10.1002/jeo2.70048",
+      "type": "study_results",
+      "evidence": [
+        {
+          "type": "registry",
+          "url": "https://clinicaltrials.gov/api/v2/studies/NCT03737149"
+        }
+      ]
+    },
+    {
+      "from": "nct:nct03737149",
+      "to": "doi:10.1002/ksa.12675",
+      "type": "study_results",
+      "evidence": [
+        {
+          "type": "registry",
+          "url": "https://clinicaltrials.gov/api/v2/studies/NCT03737149"
+        }
+      ]
+    },
+    {
+      "from": "nct:nct03737149",
+      "to": "doi:10.1016/j.arth.2024.12.007",
+      "type": "study_results",
+      "evidence": [
+        {
+          "type": "registry",
+          "url": "https://clinicaltrials.gov/api/v2/studies/NCT03737149"
+        }
+      ]
+    },
+    {
+      "from": "nct:nct03737149",
+      "to": "doi:10.1016/j.arth.2025.03.061",
+      "type": "study_results",
+      "evidence": [
+        {
+          "type": "registry",
+          "url": "https://clinicaltrials.gov/api/v2/studies/NCT03737149"
+        }
+      ]
+    },
+    {
+      "from": "nct:nct03737149",
+      "to": "doi:10.1016/j.gaitpost.2023.05.014",
+      "type": "study_results",
+      "evidence": [
+        {
+          "type": "registry",
+          "url": "https://clinicaltrials.gov/api/v2/studies/NCT03737149"
+        }
+      ]
+    },
+    {
+      "from": "nct:nct03772145",
+      "to": "doi:10.14309/ctg.0000000000000669",
+      "type": "study_results",
+      "evidence": [
+        {
+          "type": "registry",
+          "url": "https://clinicaltrials.gov/api/v2/studies/NCT03772145"
+        }
+      ]
+    },
+    {
+      "from": "nct:nct03775759",
+      "to": "doi:10.1016/j.jtcvs.2022.10.054",
+      "type": "study_results",
+      "evidence": [
+        {
+          "type": "registry",
+          "url": "https://clinicaltrials.gov/api/v2/studies/NCT03775759"
+        }
+      ]
+    },
+    {
+      "from": "nct:nct03890679",
+      "to": "doi:10.1001/jama.2023.9350",
+      "type": "study_results",
+      "evidence": [
+        {
+          "type": "registry",
+          "url": "https://clinicaltrials.gov/api/v2/studies/NCT03890679"
+        }
+      ]
+    },
+    {
+      "from": "nct:nct03913221",
+      "to": "doi:10.1038/s41372-023-01752-y",
+      "type": "study_results",
+      "evidence": [
+        {
+          "type": "registry",
+          "url": "https://clinicaltrials.gov/api/v2/studies/NCT03913221"
+        }
+      ]
+    },
+    {
+      "from": "nct:nct04000282",
+      "to": "doi:10.1111/ejh.14270",
+      "type": "study_results",
+      "evidence": [
+        {
+          "type": "registry",
+          "url": "https://clinicaltrials.gov/api/v2/studies/NCT04000282"
+        }
+      ]
+    },
+    {
+      "from": "nct:nct04004936",
+      "to": "doi:10.1055/s-0043-1771393",
+      "type": "study_results",
+      "evidence": [
+        {
+          "type": "registry",
+          "url": "https://clinicaltrials.gov/api/v2/studies/NCT04004936"
+        }
+      ]
+    },
+    {
+      "from": "nct:nct04004936",
+      "to": "doi:10.1111/acem.14697",
+      "type": "study_results",
+      "evidence": [
+        {
+          "type": "registry",
+          "url": "https://clinicaltrials.gov/api/v2/studies/NCT04004936"
+        }
+      ]
+    },
+    {
+      "from": "nct:nct04025125",
+      "to": "doi:10.1007/s40615-023-01627-0",
+      "type": "study_results",
+      "evidence": [
+        {
+          "type": "registry",
+          "url": "https://clinicaltrials.gov/api/v2/studies/NCT04025125"
+        }
+      ]
+    },
+    {
+      "from": "nct:nct04025125",
+      "to": "doi:10.1089/apc.2024.0066",
+      "type": "study_results",
+      "evidence": [
+        {
+          "type": "registry",
+          "url": "https://clinicaltrials.gov/api/v2/studies/NCT04025125"
+        }
+      ]
+    },
+    {
+      "from": "nct:nct04025125",
+      "to": "doi:10.1161/jaha.124.038462",
+      "type": "study_results",
+      "evidence": [
+        {
+          "type": "registry",
+          "url": "https://clinicaltrials.gov/api/v2/studies/NCT04025125"
+        }
+      ]
+    },
+    {
+      "from": "nct:nct04042467",
+      "to": "doi:10.1001/jama.2024.22362",
+      "type": "study_results",
+      "evidence": [
+        {
+          "type": "registry",
+          "url": "https://clinicaltrials.gov/api/v2/studies/NCT04042467"
+        }
+      ]
+    },
+    {
+      "from": "nct:nct04042467",
+      "to": "doi:10.1016/j.jpeds.2026.115313",
+      "type": "study_results",
+      "evidence": [
+        {
+          "type": "registry",
+          "url": "https://clinicaltrials.gov/api/v2/studies/NCT04042467"
+        }
+      ]
+    },
+    {
+      "from": "nct:nct04076813",
+      "to": "doi:10.1016/j.cardfail.2024.08.003",
+      "type": "study_results",
+      "evidence": [
+        {
+          "type": "registry",
+          "url": "https://clinicaltrials.gov/api/v2/studies/NCT04076813"
+        }
+      ]
+    },
+    {
+      "from": "nct:nct04076813",
+      "to": "doi:10.1016/j.jscai.2023.101202",
+      "type": "study_results",
+      "evidence": [
+        {
+          "type": "registry",
+          "url": "https://clinicaltrials.gov/api/v2/studies/NCT04076813"
+        }
+      ]
+    },
+    {
+      "from": "nct:nct04160169",
+      "to": "doi:10.15139/s3/xexqxo",
+      "type": "registry_data_package",
+      "evidence": [
+        {
+          "type": "registry",
+          "url": "https://clinicaltrials.gov/api/v2/studies/NCT04160169"
+        },
+        {
+          "type": "repository",
+          "url": "https://dataverse.unc.edu/api/datasets/:persistentId/?persistentId=doi%3A10.15139%2FS3%2FXEXQXO"
+        }
+      ]
+    },
+    {
+      "from": "nct:nct04164901",
+      "to": "doi:10.1056/nejmoa2304194",
+      "type": "study_results",
+      "evidence": [
+        {
+          "type": "registry",
+          "url": "https://clinicaltrials.gov/api/v2/studies/NCT04164901"
+        }
+      ]
+    },
+    {
+      "from": "nct:nct04191824",
+      "to": "doi:10.1001/jamanetworkopen.2026.0528",
+      "type": "study_results",
+      "evidence": [
+        {
+          "type": "registry",
+          "url": "https://clinicaltrials.gov/api/v2/studies/NCT04191824"
+        }
+      ]
+    },
+    {
+      "from": "nct:nct04225871",
+      "to": "doi:10.1007/s00415-024-12209-3",
+      "type": "study_results",
+      "evidence": [
+        {
+          "type": "registry",
+          "url": "https://clinicaltrials.gov/api/v2/studies/NCT04225871"
+        }
+      ]
+    },
+    {
+      "from": "nct:nct04225871",
+      "to": "doi:10.1007/s00415-025-13113-0",
+      "type": "study_results",
+      "evidence": [
+        {
+          "type": "registry",
+          "url": "https://clinicaltrials.gov/api/v2/studies/NCT04225871"
+        }
+      ]
+    },
+    {
+      "from": "nct:nct04225871",
+      "to": "doi:10.1177/17562864241279125",
+      "type": "study_results",
+      "evidence": [
+        {
+          "type": "registry",
+          "url": "https://clinicaltrials.gov/api/v2/studies/NCT04225871"
+        }
+      ]
+    },
+    {
+      "from": "nct:nct04437706",
+      "to": "doi:10.1097/phh.0000000000001780",
+      "type": "study_results",
+      "evidence": [
+        {
+          "type": "registry",
+          "url": "https://clinicaltrials.gov/api/v2/studies/NCT04437706"
+        }
+      ]
+    },
+    {
+      "from": "nct:nct04437706",
+      "to": "doi:10.1371/journal.pone.0303677",
+      "type": "study_results",
+      "evidence": [
+        {
+          "type": "registry",
+          "url": "https://clinicaltrials.gov/api/v2/studies/NCT04437706"
+        }
+      ]
+    },
+    {
+      "from": "nct:nct04438031",
+      "to": "doi:10.1007/s11121-026-01939-7",
+      "type": "study_results",
+      "evidence": [
+        {
+          "type": "registry",
+          "url": "https://clinicaltrials.gov/api/v2/studies/NCT04438031"
+        }
+      ]
+    },
+    {
+      "from": "nct:nct04445792",
+      "to": "doi:10.1001/jamanetworkopen.2025.58299",
+      "type": "study_results",
+      "evidence": [
+        {
+          "type": "registry",
+          "url": "https://clinicaltrials.gov/api/v2/studies/NCT04445792"
+        }
+      ]
+    },
+    {
+      "from": "nct:nct04490369",
+      "to": "doi:10.1002/ccd.30535",
+      "type": "study_results",
+      "evidence": [
+        {
+          "type": "registry",
+          "url": "https://clinicaltrials.gov/api/v2/studies/NCT04490369"
+        }
+      ]
+    },
+    {
+      "from": "nct:nct04518410",
+      "to": "doi:10.1001/jamanetworkopen.2023.10039",
+      "type": "study_results",
+      "evidence": [
+        {
+          "type": "registry",
+          "url": "https://clinicaltrials.gov/api/v2/studies/NCT04518410"
+        }
+      ]
+    },
+    {
+      "from": "nct:nct04518410",
+      "to": "doi:10.1016/j.eclinm.2023.102250",
+      "type": "study_results",
+      "evidence": [
+        {
+          "type": "registry",
+          "url": "https://clinicaltrials.gov/api/v2/studies/NCT04518410"
+        }
+      ]
+    },
+    {
+      "from": "nct:nct04518410",
+      "to": "doi:10.1093/cid/ciad342",
+      "type": "study_results",
+      "evidence": [
+        {
+          "type": "registry",
+          "url": "https://clinicaltrials.gov/api/v2/studies/NCT04518410"
+        }
+      ]
+    },
+    {
+      "from": "nct:nct04518410",
+      "to": "doi:10.1093/infdis/jiad013",
+      "type": "study_results",
+      "evidence": [
+        {
+          "type": "registry",
+          "url": "https://clinicaltrials.gov/api/v2/studies/NCT04518410"
+        }
+      ]
+    },
+    {
+      "from": "nct:nct04518410",
+      "to": "doi:10.1093/infdis/jiad200",
+      "type": "study_results",
+      "evidence": [
+        {
+          "type": "registry",
+          "url": "https://clinicaltrials.gov/api/v2/studies/NCT04518410"
+        }
+      ]
+    },
+    {
+      "from": "nct:nct04518410",
+      "to": "doi:10.1093/infdis/jiad286",
+      "type": "study_results",
+      "evidence": [
+        {
+          "type": "registry",
+          "url": "https://clinicaltrials.gov/api/v2/studies/NCT04518410"
+        }
+      ]
+    },
+    {
+      "from": "nct:nct04518410",
+      "to": "doi:10.1093/infdis/jiad287",
+      "type": "study_results",
+      "evidence": [
+        {
+          "type": "registry",
+          "url": "https://clinicaltrials.gov/api/v2/studies/NCT04518410"
+        }
+      ]
+    },
+    {
+      "from": "nct:nct04518410",
+      "to": "doi:10.1093/infdis/jiad314",
+      "type": "study_results",
+      "evidence": [
+        {
+          "type": "registry",
+          "url": "https://clinicaltrials.gov/api/v2/studies/NCT04518410"
+        }
+      ]
+    },
+    {
+      "from": "nct:nct04545489",
+      "to": "doi:10.1080/25787489.2023.2261747",
+      "type": "study_results",
+      "evidence": [
+        {
+          "type": "registry",
+          "url": "https://clinicaltrials.gov/api/v2/studies/NCT04545489"
+        }
+      ]
+    },
+    {
+      "from": "nct:nct04545489",
+      "to": "doi:10.1177/10497323231167348",
+      "type": "study_results",
+      "evidence": [
+        {
+          "type": "registry",
+          "url": "https://clinicaltrials.gov/api/v2/studies/NCT04545489"
+        }
+      ]
+    },
+    {
+      "from": "nct:nct04587336",
+      "to": "doi:10.1007/s11606-023-08029-2",
+      "type": "study_results",
+      "evidence": [
+        {
+          "type": "registry",
+          "url": "https://clinicaltrials.gov/api/v2/studies/NCT04587336"
+        }
+      ]
+    },
+    {
+      "from": "nct:nct04587336",
+      "to": "doi:10.1016/j.cct.2024.107673",
+      "type": "study_results",
+      "evidence": [
+        {
+          "type": "registry",
+          "url": "https://clinicaltrials.gov/api/v2/studies/NCT04587336"
+        }
+      ]
+    },
+    {
+      "from": "nct:nct04607135",
+      "to": "doi:10.1177/01617346241311901",
+      "type": "study_results",
+      "evidence": [
+        {
+          "type": "registry",
+          "url": "https://clinicaltrials.gov/api/v2/studies/NCT04607135"
+        }
+      ]
+    },
+    {
+      "from": "nct:nct04607135",
+      "to": "doi:10.1186/s40644-025-00874-0",
+      "type": "study_results",
+      "evidence": [
+        {
+          "type": "registry",
+          "url": "https://clinicaltrials.gov/api/v2/studies/NCT04607135"
+        }
+      ]
+    },
+    {
+      "from": "nct:nct04652700",
+      "to": "doi:10.1093/cid/ciag171",
+      "type": "study_results",
+      "evidence": [
+        {
+          "type": "registry",
+          "url": "https://clinicaltrials.gov/api/v2/studies/NCT04652700"
+        }
+      ]
+    },
+    {
+      "from": "nct:nct04688931",
+      "to": "doi:10.1097/ju.0000000000003645",
+      "type": "study_results",
+      "evidence": [
+        {
+          "type": "registry",
+          "url": "https://clinicaltrials.gov/api/v2/studies/NCT04688931"
+        }
+      ]
+    },
+    {
+      "from": "nct:nct04707469",
+      "to": "doi:10.1016/s0140-6736(23)01127-3",
+      "type": "study_results",
+      "evidence": [
+        {
+          "type": "registry",
+          "url": "https://clinicaltrials.gov/api/v2/studies/NCT04707469"
+        }
+      ]
+    },
+    {
+      "from": "nct:nct04722042",
+      "to": "doi:10.1044/2022_aja-21-00254",
+      "type": "study_results",
+      "evidence": [
+        {
+          "type": "registry",
+          "url": "https://clinicaltrials.gov/api/v2/studies/NCT04722042"
+        }
+      ]
+    },
+    {
+      "from": "nct:nct04763564",
+      "to": "doi:10.14309/ajg.0000000000002801",
+      "type": "study_results",
+      "evidence": [
+        {
+          "type": "registry",
+          "url": "https://clinicaltrials.gov/api/v2/studies/NCT04763564"
+        }
+      ]
+    },
+    {
+      "from": "nct:nct04931251",
+      "to": "doi:10.3389/frhs.2022.958831",
+      "type": "study_results",
+      "evidence": [
+        {
+          "type": "registry",
+          "url": "https://clinicaltrials.gov/api/v2/studies/NCT04931251"
+        }
+      ]
+    },
+    {
+      "from": "nct:nct04931251",
+      "to": "doi:10.3389/frhs.2023.1148887",
+      "type": "study_results",
+      "evidence": [
+        {
+          "type": "registry",
+          "url": "https://clinicaltrials.gov/api/v2/studies/NCT04931251"
+        }
+      ]
+    },
+    {
+      "from": "nct:nct05016531",
+      "to": "doi:10.1016/j.brs.2025.01.015",
+      "type": "study_results",
+      "evidence": [
+        {
+          "type": "registry",
+          "url": "https://clinicaltrials.gov/api/v2/studies/NCT05016531"
+        }
+      ]
+    },
+    {
+      "from": "nct:nct05076838",
+      "to": "doi:10.1111/epi.18473",
+      "type": "study_results",
+      "evidence": [
+        {
+          "type": "registry",
+          "url": "https://clinicaltrials.gov/api/v2/studies/NCT05076838"
+        }
+      ]
+    },
+    {
+      "from": "nct:nct05111613",
+      "to": "doi:10.1161/circulationaha.124.072364",
+      "type": "study_results",
+      "evidence": [
+        {
+          "type": "registry",
+          "url": "https://clinicaltrials.gov/api/v2/studies/NCT05111613"
+        }
+      ]
+    },
+    {
+      "from": "nct:nct05139992",
+      "to": "doi:10.1182/bloodadvances.2024013878",
+      "type": "study_results",
+      "evidence": [
+        {
+          "type": "registry",
+          "url": "https://clinicaltrials.gov/api/v2/studies/NCT05139992"
+        }
+      ]
+    },
+    {
+      "from": "nct:nct05244226",
+      "to": "doi:10.1097/aln.0000000000005031",
+      "type": "study_results",
+      "evidence": [
+        {
+          "type": "registry",
+          "url": "https://clinicaltrials.gov/api/v2/studies/NCT05244226"
+        }
+      ]
+    },
+    {
+      "from": "nct:nct05374109",
+      "to": "doi:10.1097/qad.0000000000004279",
+      "type": "study_results",
+      "evidence": [
+        {
+          "type": "registry",
+          "url": "https://clinicaltrials.gov/api/v2/studies/NCT05374109"
+        }
+      ]
+    },
+    {
+      "from": "nct:nct05374109",
+      "to": "doi:10.1542/peds.2025-070739d",
+      "type": "study_results",
+      "evidence": [
+        {
+          "type": "registry",
+          "url": "https://clinicaltrials.gov/api/v2/studies/NCT05374109"
+        }
+      ]
+    },
+    {
+      "from": "nct:nct05394025",
+      "to": "doi:10.1001/jamainternmed.2023.3587",
+      "type": "study_results",
+      "evidence": [
+        {
+          "type": "registry",
+          "url": "https://clinicaltrials.gov/api/v2/studies/NCT05394025"
+        }
+      ]
+    },
+    {
+      "from": "nct:nct05394025",
+      "to": "doi:10.1001/jamanetworkopen.2022.54387",
+      "type": "study_results",
+      "evidence": [
+        {
+          "type": "registry",
+          "url": "https://clinicaltrials.gov/api/v2/studies/NCT05394025"
+        }
+      ]
+    },
+    {
+      "from": "nct:nct05394025",
+      "to": "doi:10.1001/jamanetworkopen.2023.46783",
+      "type": "study_results",
+      "evidence": [
+        {
+          "type": "registry",
+          "url": "https://clinicaltrials.gov/api/v2/studies/NCT05394025"
+        }
+      ]
+    },
+    {
+      "from": "nct:nct05394025",
+      "to": "doi:10.1001/jamanetworkopen.2023.55387",
+      "type": "study_results",
+      "evidence": [
+        {
+          "type": "registry",
+          "url": "https://clinicaltrials.gov/api/v2/studies/NCT05394025"
+        }
+      ]
+    },
+    {
+      "from": "nct:nct05394025",
+      "to": "doi:10.1001/jamanetworkopen.2024.0869",
+      "type": "study_results",
+      "evidence": [
+        {
+          "type": "registry",
+          "url": "https://clinicaltrials.gov/api/v2/studies/NCT05394025"
+        }
+      ]
+    },
+    {
+      "from": "nct:nct05394025",
+      "to": "doi:10.1007/s11606-023-08440-9",
+      "type": "study_results",
+      "evidence": [
+        {
+          "type": "registry",
+          "url": "https://clinicaltrials.gov/api/v2/studies/NCT05394025"
+        }
+      ]
+    },
+    {
+      "from": "nct:nct05394025",
+      "to": "doi:10.1007/s11606-024-08630-z",
+      "type": "study_results",
+      "evidence": [
+        {
+          "type": "registry",
+          "url": "https://clinicaltrials.gov/api/v2/studies/NCT05394025"
+        }
+      ]
+    },
+    {
+      "from": "nct:nct05394025",
+      "to": "doi:10.1093/haschl/qxae075",
+      "type": "study_results",
+      "evidence": [
+        {
+          "type": "registry",
+          "url": "https://clinicaltrials.gov/api/v2/studies/NCT05394025"
+        }
+      ]
+    },
+    {
+      "from": "nct:nct05394025",
+      "to": "doi:10.1111/1475-6773.14622",
+      "type": "study_results",
+      "evidence": [
+        {
+          "type": "registry",
+          "url": "https://clinicaltrials.gov/api/v2/studies/NCT05394025"
+        }
+      ]
+    },
+    {
+      "from": "nct:nct05394025",
+      "to": "doi:10.1136/bmj-2022-074521",
+      "type": "study_results",
+      "evidence": [
+        {
+          "type": "registry",
+          "url": "https://clinicaltrials.gov/api/v2/studies/NCT05394025"
+        }
+      ]
+    },
+    {
+      "from": "nct:nct05394025",
+      "to": "doi:10.1186/s12913-024-11421-1",
+      "type": "study_results",
+      "evidence": [
+        {
+          "type": "registry",
+          "url": "https://clinicaltrials.gov/api/v2/studies/NCT05394025"
+        }
+      ]
+    },
+    {
+      "from": "nct:nct05394025",
+      "to": "doi:10.7326/annals-24-01015",
+      "type": "study_results",
+      "evidence": [
+        {
+          "type": "registry",
+          "url": "https://clinicaltrials.gov/api/v2/studies/NCT05394025"
+        }
+      ]
+    },
+    {
+      "from": "nct:nct05514873",
+      "to": "doi:10.1177/17562864251347283",
+      "type": "study_results",
+      "evidence": [
+        {
+          "type": "registry",
+          "url": "https://clinicaltrials.gov/api/v2/studies/NCT05514873"
+        }
+      ]
+    },
+    {
+      "from": "nct:nct05551728",
+      "to": "doi:10.1177/13623613241300774",
+      "type": "study_results",
+      "evidence": [
+        {
+          "type": "registry",
+          "url": "https://clinicaltrials.gov/api/v2/studies/NCT05551728"
+        }
+      ]
+    },
+    {
+      "from": "nct:nct05551728",
+      "to": "doi:10.1186/s13034-023-00611-0",
+      "type": "study_results",
+      "evidence": [
+        {
+          "type": "registry",
+          "url": "https://clinicaltrials.gov/api/v2/studies/NCT05551728"
+        }
+      ]
+    },
+    {
+      "from": "nct:nct05551728",
+      "to": "doi:10.1371/journal.pone.0291883",
+      "type": "study_results",
+      "evidence": [
+        {
+          "type": "registry",
+          "url": "https://clinicaltrials.gov/api/v2/studies/NCT05551728"
+        }
+      ]
+    },
+    {
+      "from": "nct:nct05686837",
+      "to": "doi:10.1016/j.jcf.2025.07.003",
+      "type": "study_results",
+      "evidence": [
+        {
+          "type": "registry",
+          "url": "https://clinicaltrials.gov/api/v2/studies/NCT05686837"
+        }
+      ]
+    },
+    {
+      "from": "nct:nct05966129",
+      "to": "doi:10.1001/jamanetworkopen.2025.58299",
+      "type": "study_results",
+      "evidence": [
+        {
+          "type": "registry",
+          "url": "https://clinicaltrials.gov/api/v2/studies/NCT05966129"
+        }
+      ]
+    },
+    {
+      "from": "nct:nct06014866",
+      "to": "doi:10.1016/j.hrthm.2025.01.041",
+      "type": "study_results",
+      "evidence": [
+        {
+          "type": "registry",
+          "url": "https://clinicaltrials.gov/api/v2/studies/NCT06014866"
+        }
+      ]
+    },
+    {
+      "from": "nct:nct06155747",
+      "to": "doi:10.1017/ice.2025.10344",
+      "type": "study_results",
+      "evidence": [
+        {
+          "type": "registry",
+          "url": "https://clinicaltrials.gov/api/v2/studies/NCT06155747"
+        }
+      ]
+    },
+    {
+      "from": "nct:nct06422104",
+      "to": "doi:10.1016/j.brs.2025.02.005",
+      "type": "study_results",
+      "evidence": [
+        {
+          "type": "registry",
+          "url": "https://clinicaltrials.gov/api/v2/studies/NCT06422104"
+        }
+      ]
+    },
+    {
+      "from": "nct:nct06503991",
+      "to": "doi:10.1097/qai.0000000000003874",
+      "type": "study_results",
+      "evidence": [
+        {
+          "type": "registry",
+          "url": "https://clinicaltrials.gov/api/v2/studies/NCT06503991"
+        }
+      ]
+    },
+    {
+      "from": "nct:nct06538246",
+      "to": "doi:10.1001/jamainternmed.2024.0823",
+      "type": "study_results",
+      "evidence": [
+        {
+          "type": "registry",
+          "url": "https://clinicaltrials.gov/api/v2/studies/NCT06538246"
+        }
+      ]
+    },
+    {
+      "from": "nct:nct06696014",
+      "to": "doi:10.1053/j.gastro.2022.12.007",
+      "type": "study_results",
+      "evidence": [
+        {
+          "type": "registry",
+          "url": "https://clinicaltrials.gov/api/v2/studies/NCT06696014"
+        }
+      ]
+    },
+    {
+      "from": "nct:nct06972251",
+      "to": "doi:10.1177/13591053241233387",
+      "type": "study_results",
+      "evidence": [
+        {
+          "type": "registry",
+          "url": "https://clinicaltrials.gov/api/v2/studies/NCT06972251"
+        }
+      ]
+    },
+    {
+      "from": "nct:nct07044375",
+      "to": "doi:10.2105/ajph.2025.308012",
+      "type": "study_results",
+      "evidence": [
+        {
+          "type": "registry",
+          "url": "https://clinicaltrials.gov/api/v2/studies/NCT07044375"
+        }
+      ]
+    }
+  ]
+}

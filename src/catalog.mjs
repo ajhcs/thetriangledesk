@@ -1,4 +1,4 @@
-export const catalogDate = '2026-12-01';
+export const catalogDate = '2026-12-02';
 
 // County order follows the Triangle from west to east: Chapel Hill, Durham, Raleigh.
 export const counties = {
@@ -52,6 +52,7 @@ export const formats = {
   'conference-abstract': { name: 'Abstract', plural: 'Conference abstracts', group: 'publication' },
   other: { name: 'Publication', plural: 'Other publications', group: 'publication' },
   project: { name: 'Software', plural: 'Software projects', group: 'project' },
+  lab: { name: 'Lab or center', plural: 'Labs and centers', group: 'lab' },
   study: { name: 'Clinical study', plural: 'Clinical studies', group: 'study' },
   dataset: { name: 'Dataset', plural: 'Research datasets', group: 'dataset' },
   'regional-data': { name: 'Regional data', plural: 'Regional datasets', group: 'regional-data' },
@@ -60,6 +61,7 @@ export const formats = {
 export const kinds = {
   publication: { name: 'Publications', singular: 'Publication', nav: 'Publications', date: 'Published', path: '/discover/publications/' },
   project: { name: 'Software projects', singular: 'Software project', nav: 'Software', date: 'Released', path: '/discover/software/' },
+  lab: { name: 'Labs and centers', singular: 'Lab or center', nav: 'Labs', date: 'Published', path: '/discover/labs/' },
   study: { name: 'Clinical studies', singular: 'Clinical study', nav: 'Studies', date: 'First posted', path: '/discover/studies/' },
   dataset: { name: 'Research datasets', singular: 'Research dataset', nav: 'Datasets', date: 'Published', path: '/discover/datasets/' },
   'regional-data': { name: 'Regional datasets', singular: 'Regional dataset', date: 'Edition', path: '/discover/regional-data/' },

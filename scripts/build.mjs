@@ -9,12 +9,15 @@
 import { cp, copyFile, mkdir, readFile, rm, writeFile } from 'node:fs/promises';
 import { join } from 'node:path';
 import { fileURLToPath } from 'node:url';
-import { catalogDate, counties, topics } from '../src/catalog.mjs';
+import { catalogDate, counties, kinds, topics } from '../src/catalog.mjs';
 import { horizonLayers, monthRange, number } from '../src/charts.mjs';
 import {
   adaptListings, byNewest, countyCombinations, countyIds, familyPairs, loadInstitutions, loadPublications, monthKey, profile, similarity,
 } from '../src/data.mjs';
 import { card, packProfile, specificInstitutions, workPath } from '../src/render.mjs';
+import { loadStudies } from '../src/studies.mjs';
+import { attachRecordLinks } from '../src/record-links.mjs';
+import { buildCommons } from './build-commons.mjs';
 
 const started = Date.now();
 const project = fileURLToPath(new URL('../', import.meta.url));
@@ -23,17 +26,37 @@ const sqlDir = join(project, 'build', 'd1');
 const readJson = async file => JSON.parse(await readFile(join(project, file), 'utf8'));
 const log = message => console.log(`${((Date.now() - started) / 1000).toFixed(1).padStart(5)}s  ${message}`);
 
+// Static assets ------------------------------------------------------------------------
+
+await rm(dist, { recursive: true, force: true });
+await mkdir(join(dist, 'api'), { recursive: true });
+await cp(join(project, 'src', 'assets'), join(dist, 'assets'), { recursive: true });
+await Promise.all([
+  ...Object.entries(horizonLayers()).map(([name, svg]) => writeFile(join(dist, 'assets', `horizon-${name}.svg`), svg)),
+  ...['publications.jsonl.gz', 'publications.schema.json', 'publication-institutions.json', 'publications-manifest.json'].map(file =>
+    copyFile(join(project, 'data', file), join(dist, 'api', file))),
+]);
+await buildCommons(dist);
+log('Wrote static assets and commons projections to dist/');
+
 // Load ------------------------------------------------------------------------
 
-const [manifest, map, seed] = await Promise.all([
+const [manifest, map, seed, software, labs, datasets, recordLinks] = await Promise.all([
   readJson('data/publications-manifest.json'), readJson('src/county-map.json'), readJson('src/records.json'),
+  readJson('data/software-listings.json'), readJson('data/lab-listings.json'), readJson('data/dataset-listings.json'),
+  readJson('data/record-links.json'),
 ]);
 const institutions = await loadInstitutions(join(project, 'data/publication-institutions.json'));
 const publications = await loadPublications(join(project, 'data/publications.jsonl.gz'), institutions);
 if (publications.length !== manifest.records) throw new Error(`Archive has ${publications.length} records; manifest says ${manifest.records}`);
-const curated = adaptListings(seed, institutions);
-const all = [...publications, ...curated];
-log(`Loaded ${number(publications.length)} publications and ${curated.length} curated listings`);
+const studies = await loadStudies(join(project, 'data/clinical-studies.jsonl.gz'), institutions, seed);
+const curated = adaptListings([...seed, ...software, ...labs, ...datasets], institutions).filter(item => item.group !== 'study');
+const listings = [...curated, ...studies];
+const all = [...publications, ...listings];
+if (new Set(all.map(item => item.id)).size !== all.length) throw new Error('Duplicate directory record ID');
+const links = attachRecordLinks(all, recordLinks);
+log(`Linked ${number(links.internal)} local pairs and ${number(links.external)} source records`);
+log(`Loaded ${number(publications.length)} publications, ${number(studies.length)} studies and ${number(curated.length)} curated listings`);
 
 // Site-wide figures -------------------------------------------------------------
 
@@ -43,7 +66,8 @@ const familyCounts = new Map(allStats.roots);
 const unitCounts = new Map(allStats.units);
 const roots = Object.values(institutions).filter(item => !item.parent).map(item => item.id);
 const families = roots.filter(id => familyCounts.get(id)).sort((a, b) => familyCounts.get(b) - familyCounts.get(a) || a.localeCompare(b));
-const curatedCounts = Object.fromEntries(['project', 'study', 'dataset', 'regional-data'].map(id => [id, curated.filter(item => item.group === id).length]));
+const curatedCounts = Object.fromEntries(Object.keys(kinds).filter(id => id !== 'publication')
+  .map(id => [id, listings.filter(item => item.group === id).length]));
 const chartRange = { from: manifest.first_index_coverage_from.slice(0, 7), to: manifest.first_index_coverage_through.slice(0, 7) };
 const inRange = new Set(monthRange(chartRange.from, chartRange.to));
 const published = all.filter(item => item.date && item.date <= catalogDate).sort(byNewest);
@@ -61,7 +85,7 @@ for (const item of all) {
   for (const id of item.topics ?? [item.topic]) add('topic', id, item);
   for (const id of item.counties) add('county', id, item);
 }
-const matrixFamilies = families.slice(0, 9);
+const matrixFamilies = stats.roots.slice(0, 9).map(([id]) => id);
 const topicShares = Object.keys(topics).map(id => {
   const list = (groups.topic.get(id) ?? []).filter(item => item.counties.length);
   return { id, share: list.filter(item => item.counties.length > 1).length / (list.length || 1) };
@@ -92,7 +116,7 @@ const site = {
 };
 const connections = {
   families: matrixFamilies,
-  matrix: [...familyPairs(all, institutions, matrixFamilies)],
+  matrix: [...familyPairs(publications, institutions, matrixFamilies)],
   topicShares,
   bridging: published.filter(item => item.counties.length === 3).slice(0, 10).map(card),
 };
@@ -173,18 +197,20 @@ async function statement(text) {
 // D1 caps a single statement at 100 KB, so rows are inserted in small batches.
 async function insertRows(table, columns, rows) {
   const head = `INSERT INTO ${table} (${columns.join(', ')}) VALUES `;
+  const headSize = Buffer.byteLength(head);
   let batch = [];
-  let size = head.length;
+  let size = headSize;
   for (const row of rows) {
     const tuple = `(${row.map(sql).join(',')})`;
-    if (tuple.length + head.length > 99_000) throw new Error(`Row too large for one D1 statement in ${table}`);
-    if (batch.length && size + tuple.length > 90_000) {
+    const tupleSize = Buffer.byteLength(tuple);
+    if (tupleSize + headSize > 99_000) throw new Error(`Row too large for one D1 statement in ${table}`);
+    if (batch.length && size + tupleSize > 90_000) {
       await statement(`${head}${batch.join(',')};`);
       batch = [];
-      size = head.length;
+      size = headSize;
     }
     batch.push(tuple);
-    size += tuple.length + 1;
+    size += tupleSize + 1;
   }
   if (batch.length) await statement(`${head}${batch.join(',')};`);
 }
@@ -226,9 +252,9 @@ await insertRows('work_terms', ['term', 'work_id'], all.flatMap(item => [...new 
 await insertRows('works_fts', ['rowid', 'title', 'terms', 'venue', 'people', 'places'], all.map(item => [
   rowId.get(item),
   item.title,
-  item.terms.join(' · '),
+  [item.identifier, ...item.terms, ...(item.study?.conditions ?? [])].filter(Boolean).join(' · '),
   item.venue ?? item.publisher ?? '',
-  (item.authors ?? []).map(author => author.name).join(' · '),
+  [...(item.authors ?? []).map(author => author.name), item.study?.reportedLeadSponsor].filter(Boolean).join(' · '),
   [...item.institutions.flatMap(id => [institutions[id].name, institutions[id].short]), ...item.counties.flatMap(id => [`${counties[id].name} County`, counties[id].city])].join(' · '),
 ]));
 // Summaries can exceed one statement, so each is stored in ordered parts.
@@ -241,15 +267,3 @@ await insertRows('summaries', ['key', 'json'], [...summaries].flatMap(([key, val
 await flushFile();
 await writeFile(join(sqlDir, 'manifest.json'), JSON.stringify({ edition: catalogDate, works: all.length, files }, null, 2) + '\n');
 log(`Wrote ${files.length} D1 load files to build/d1/`);
-
-// Static assets ------------------------------------------------------------------------
-
-await rm(dist, { recursive: true, force: true });
-await mkdir(join(dist, 'api'), { recursive: true });
-await cp(join(project, 'src', 'assets'), join(dist, 'assets'), { recursive: true });
-await Promise.all([
-  ...Object.entries(horizonLayers()).map(([name, svg]) => writeFile(join(dist, 'assets', `horizon-${name}.svg`), svg)),
-  ...['publications.jsonl.gz', 'publications.schema.json', 'publication-institutions.json', 'publications-manifest.json'].map(file =>
-    copyFile(join(project, 'data', file), join(dist, 'api', file))),
-]);
-log('Wrote static assets to dist/');

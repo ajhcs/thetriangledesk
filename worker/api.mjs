@@ -92,6 +92,14 @@ export function openApi(url) {
     },
     servers: [{ url: url.origin }],
     paths: {
+      '/api/data/v1/filings': {
+        get: {
+          summary: 'Hospital filings with source fields and reporting scope',
+          parameters: ['dataset', 'scope', 'identifier', 'county', 'type', 'period', 'q', 'page', 'limit', 'format'].map(name =>
+            ({name, in: 'query', schema: {type: ['page','limit'].includes(name) ? 'integer' : 'string'}})),
+          responses: {200: {description: 'A page of filing rows in JSON or CSV.'}, 400: {description: 'Invalid filter or dataset.'}},
+        },
+      },
       '/api/directory/works': {
         get: {
           summary: 'Search and filter works',
@@ -156,7 +164,7 @@ export async function sitemap(env, url) {
   if (name === 'pages') {
     const ctx = await context(env);
     const paths = ['/', '/discover/works/', '/discover/new/', '/discover/publications/', '/discover/institutions/', '/discover/connections/',
-      '/discover/data/', '/discover/methodology/', ...Object.values(kinds).map(kind => kind.path),
+      '/discover/data/', '/discover/data/commons/', '/discover/methodology/', ...Object.values(kinds).map(kind => kind.path),
       ...Object.keys(topics).map(id => facetPath('topic', id)), ...Object.keys(counties).map(id => facetPath('county', id)),
       ...Object.keys(ctx.institutions).map(id => facetPath('institution', id))];
     return xml(`<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">${[...new Set(paths)].map(path => `<url><loc>${origin}${path}</loc><lastmod>${ctx.edition}</lastmod></url>`).join('')}</urlset>`);
@@ -202,6 +210,7 @@ Each publication page names the Triangle institutions on the source record and l
 
 - [Institutions](${origin}/discover/institutions/)
 - [Connections across the three counties](${origin}/discover/connections/)
+- [Regional Data Commons](${origin}/discover/data/commons/): measures, service sites and hospital finances.
 - [Topics](${origin}/discover/topic/clinical-care/), [counties](${origin}/discover/county/durham/)
 - [Methodology](${origin}/discover/methodology/): what is included, and what Verified and Listed mean.
 `);

@@ -1,0 +1,3639 @@
+[
+  {
+    "identifier": "abhatia08/data-density",
+    "title": "data-density",
+    "source": "https://github.com/abhatia08/data-density",
+    "institutions": [
+      "unc"
+    ],
+    "evidence": "https://www.medrxiv.org/content/10.64898/2026.08.03.26359595v1.full",
+    "coverage": [
+      "orange"
+    ],
+    "topics": [
+      "clinical-care"
+    ],
+    "publisher": "GitHub",
+    "id": "software-abhatia08-data-density",
+    "kind": "project"
+  },
+  {
+    "identifier": "ahzhu/eharmonize",
+    "title": "eharmonize",
+    "source": "https://github.com/ahzhu/eharmonize",
+    "institutions": [
+      "durham-va-health-care-system"
+    ],
+    "evidence": "https://www.nature.com/articles/s41597-025-05028-2",
+    "coverage": [
+      "durham"
+    ],
+    "topics": [
+      "medical-imaging"
+    ],
+    "publisher": "GitHub",
+    "id": "software-ahzhu-eharmonize",
+    "kind": "project"
+  },
+  {
+    "identifier": "aiwonglab/ENCoDE_tutorial",
+    "title": "ENCoDE_tutorial",
+    "source": "https://github.com/aiwonglab/ENCoDE_tutorial",
+    "institutions": [
+      "durham-va-medical-center"
+    ],
+    "evidence": "https://www.nature.com/articles/s41597-025-06457-9",
+    "coverage": [
+      "durham"
+    ],
+    "topics": [
+      "research-data"
+    ],
+    "publisher": "GitHub",
+    "id": "software-aiwonglab-encode-tutorial",
+    "kind": "project"
+  },
+  {
+    "source": "https://github.com/almost-matching-exactly/Adaptive-Binning",
+    "identifier": "almost-matching-exactly/Adaptive-Binning",
+    "title": "Adaptive-Binning",
+    "institutions": [
+      "duke"
+    ],
+    "evidence": "https://almost-matching-exactly.github.io/",
+    "topics": [
+      "research-data"
+    ],
+    "publisher": "GitHub",
+    "id": "software-almost-matching-exactly-adaptive-binning",
+    "kind": "project"
+  },
+  {
+    "source": "https://github.com/almost-matching-exactly/AHB-R-package",
+    "identifier": "almost-matching-exactly/AHB-R-package",
+    "title": "AHB-R-package",
+    "institutions": [
+      "duke"
+    ],
+    "evidence": "https://almost-matching-exactly.github.io/",
+    "topics": [
+      "research-data"
+    ],
+    "publisher": "GitHub",
+    "id": "software-almost-matching-exactly-ahb-r-package",
+    "kind": "project"
+  },
+  {
+    "source": "https://github.com/almost-matching-exactly/AME-Networks",
+    "identifier": "almost-matching-exactly/AME-Networks",
+    "title": "AME-Networks",
+    "institutions": [
+      "duke"
+    ],
+    "evidence": "https://almost-matching-exactly.github.io/",
+    "topics": [
+      "research-data"
+    ],
+    "publisher": "GitHub",
+    "id": "software-almost-matching-exactly-ame-networks",
+    "kind": "project"
+  },
+  {
+    "source": "https://github.com/almost-matching-exactly/FLAME_IV",
+    "identifier": "almost-matching-exactly/FLAME_IV",
+    "title": "FLAME_IV",
+    "institutions": [
+      "duke"
+    ],
+    "evidence": "https://almost-matching-exactly.github.io/",
+    "topics": [
+      "research-data"
+    ],
+    "publisher": "GitHub",
+    "id": "software-almost-matching-exactly-flame-iv",
+    "kind": "project"
+  },
+  {
+    "source": "https://github.com/almost-matching-exactly/opt_tx_regime_matching",
+    "identifier": "almost-matching-exactly/opt_tx_regime_matching",
+    "title": "opt_tx_regime_matching",
+    "institutions": [
+      "duke"
+    ],
+    "evidence": "https://almost-matching-exactly.github.io/",
+    "topics": [
+      "research-data"
+    ],
+    "publisher": "GitHub",
+    "id": "software-almost-matching-exactly-opt-tx-regime-matching",
+    "kind": "project"
+  },
+  {
+    "source": "https://github.com/almost-matching-exactly/R-FLAME",
+    "identifier": "almost-matching-exactly/R-FLAME",
+    "title": "R-FLAME",
+    "institutions": [
+      "duke"
+    ],
+    "evidence": "https://almost-matching-exactly.github.io/",
+    "topics": [
+      "research-data"
+    ],
+    "publisher": "GitHub",
+    "id": "software-almost-matching-exactly-r-flame",
+    "kind": "project"
+  },
+  {
+    "source": "https://github.com/auerbachs/BMDExpress-3",
+    "identifier": "auerbachs/BMDExpress-3",
+    "title": "BMDExpress-3",
+    "institutions": [
+      "niehs"
+    ],
+    "evidence": "https://www.niehs.nih.gov/research/atniehs/dtt/tools",
+    "topics": [
+      "public-health"
+    ],
+    "publisher": "GitHub",
+    "id": "software-auerbachs-bmdexpress-3",
+    "kind": "project"
+  },
+  {
+    "source": "https://github.com/benjjneb/dada2",
+    "identifier": "benjjneb/dada2",
+    "title": "dada2",
+    "institutions": [
+      "nc-state-cvm"
+    ],
+    "evidence": "https://callahanlab.cvm.ncsu.edu/software/",
+    "topics": [
+      "biomedical-sciences"
+    ],
+    "publisher": "GitHub",
+    "id": "software-benjjneb-dada2",
+    "kind": "project"
+  },
+  {
+    "source": "https://github.com/benjjneb/decontam",
+    "identifier": "benjjneb/decontam",
+    "title": "decontam",
+    "institutions": [
+      "nc-state-cvm"
+    ],
+    "evidence": "https://callahanlab.cvm.ncsu.edu/software/",
+    "topics": [
+      "biomedical-sciences"
+    ],
+    "publisher": "GitHub",
+    "id": "software-benjjneb-decontam",
+    "kind": "project"
+  },
+  {
+    "identifier": "Big-Ideas-Lab/bil-dhl-survey-analysis",
+    "title": "bil-dhl-survey-analysis",
+    "source": "https://github.com/Big-Ideas-Lab/bil-dhl-survey-analysis",
+    "institutions": [
+      "duke-university-health-system"
+    ],
+    "evidence": "https://www.nature.com/articles/s41746-024-01030-x",
+    "coverage": [
+      "durham"
+    ],
+    "topics": [
+      "research-data"
+    ],
+    "publisher": "GitHub",
+    "id": "software-big-ideas-lab-bil-dhl-survey-analysis",
+    "kind": "project"
+  },
+  {
+    "source": "https://github.com/Big-Ideas-Lab/DBDP_Compression_Toolbox",
+    "identifier": "Big-Ideas-Lab/DBDP_Compression_Toolbox",
+    "title": "DBDP_Compression_Toolbox",
+    "institutions": [
+      "duke"
+    ],
+    "evidence": "https://dunn.pratt.duke.edu/",
+    "topics": [
+      "research-data"
+    ],
+    "publisher": "GitHub",
+    "id": "software-big-ideas-lab-dbdp-compression-toolbox",
+    "kind": "project"
+  },
+  {
+    "identifier": "Big-Ideas-Lab/ecg-glycemic-classification",
+    "title": "ecg-glycemic-classification",
+    "source": "https://github.com/Big-Ideas-Lab/ecg-glycemic-classification",
+    "institutions": [
+      "duke"
+    ],
+    "evidence": "https://github.com/Big-Ideas-Lab/ecg-glycemic-classification",
+    "coverage": [
+      "durham"
+    ],
+    "topics": [
+      "disease-research"
+    ],
+    "publisher": "GitHub",
+    "id": "software-big-ideas-lab-ecg-glycemic-classification",
+    "kind": "project"
+  },
+  {
+    "source": "https://github.com/Big-Ideas-Lab/food2vec",
+    "identifier": "Big-Ideas-Lab/food2vec",
+    "title": "food2vec",
+    "institutions": [
+      "duke"
+    ],
+    "evidence": "https://dunn.pratt.duke.edu/",
+    "topics": [
+      "public-health"
+    ],
+    "publisher": "GitHub",
+    "id": "software-big-ideas-lab-food2vec",
+    "kind": "project"
+  },
+  {
+    "identifier": "Big-Ideas-Lab/glucose-prediction",
+    "title": "glucose-prediction",
+    "source": "https://github.com/Big-Ideas-Lab/glucose-prediction",
+    "institutions": [
+      "duke"
+    ],
+    "evidence": "https://dunn.pratt.duke.edu/news/new-data-release-and-machine-learning-pipeline-for-predicting-glucose-levels/",
+    "coverage": [
+      "durham"
+    ],
+    "topics": [
+      "disease-research"
+    ],
+    "publisher": "GitHub",
+    "id": "software-big-ideas-lab-glucose-prediction",
+    "kind": "project"
+  },
+  {
+    "identifier": "Big-Ideas-Lab/HRV_Features_Extraction_from_BVP_IBI",
+    "title": "HRV_Features_Extraction_from_BVP_IBI",
+    "source": "https://github.com/Big-Ideas-Lab/HRV_Features_Extraction_from_BVP_IBI",
+    "institutions": [
+      "duke"
+    ],
+    "evidence": "https://github.com/Big-Ideas-Lab/HRV_Features_Extraction_from_BVP_IBI",
+    "coverage": [
+      "durham"
+    ],
+    "topics": [
+      "clinical-care"
+    ],
+    "publisher": "GitHub",
+    "id": "software-big-ideas-lab-hrv-features-extraction-from-bvp-ibi",
+    "kind": "project"
+  },
+  {
+    "identifier": "Big-Ideas-Lab/iBeat_Project",
+    "title": "iBeat_Project",
+    "source": "https://github.com/Big-Ideas-Lab/iBeat_Project",
+    "institutions": [
+      "duke"
+    ],
+    "evidence": "https://github.com/Big-Ideas-Lab/iBeat_Project",
+    "coverage": [
+      "durham"
+    ],
+    "topics": [
+      "research-data"
+    ],
+    "publisher": "GitHub",
+    "id": "software-big-ideas-lab-ibeat-project",
+    "kind": "project"
+  },
+  {
+    "identifier": "Big-Ideas-Lab/strongd",
+    "title": "strongd",
+    "source": "https://github.com/Big-Ideas-Lab/strongd",
+    "institutions": [
+      "duke"
+    ],
+    "evidence": "https://github.com/Big-Ideas-Lab/strongd",
+    "coverage": [
+      "durham"
+    ],
+    "topics": [
+      "research-data"
+    ],
+    "publisher": "GitHub",
+    "id": "software-big-ideas-lab-strongd",
+    "kind": "project"
+  },
+  {
+    "identifier": "biomechatronics001/Cardiac-endovascular-robot-data",
+    "title": "Cardiac-endovascular-robot-data",
+    "source": "https://github.com/biomechatronics001/Cardiac-endovascular-robot-data",
+    "institutions": [
+      "lampe-joint-bme"
+    ],
+    "evidence": "https://pubmed.ncbi.nlm.nih.gov/41267909/",
+    "coverage": [
+      "wake"
+    ],
+    "topics": [
+      "research-data"
+    ],
+    "publisher": "GitHub",
+    "id": "software-biomechatronics001-cardiac-endovascular-robot-data",
+    "kind": "project"
+  },
+  {
+    "identifier": "BRAIN-Lab-UNC/Spherical-Transformer",
+    "title": "Spherical-Transformer",
+    "source": "https://github.com/BRAIN-Lab-UNC/Spherical-Transformer",
+    "institutions": [
+      "unc"
+    ],
+    "evidence": "https://doi.org/10.1016/j.neuroimage.2025.121370",
+    "coverage": [
+      "orange"
+    ],
+    "topics": [
+      "medical-imaging"
+    ],
+    "publisher": "GitHub",
+    "id": "software-brain-lab-unc-spherical-transformer",
+    "kind": "project"
+  },
+  {
+    "source": "https://github.com/Brunk-Lab/ecdna-bench",
+    "identifier": "Brunk-Lab/ecdna-bench",
+    "title": "ecdna-bench",
+    "institutions": [
+      "unc"
+    ],
+    "evidence": "https://brunklab.org/publications/",
+    "topics": [
+      "disease-research"
+    ],
+    "publisher": "GitHub",
+    "id": "software-brunk-lab-ecdna-bench",
+    "kind": "project"
+  },
+  {
+    "source": "https://github.com/Brunk-Lab/ecEnhance",
+    "identifier": "Brunk-Lab/ecEnhance",
+    "title": "ecEnhance",
+    "institutions": [
+      "unc"
+    ],
+    "evidence": "https://brunklab.org/publications/",
+    "topics": [
+      "medical-imaging"
+    ],
+    "publisher": "GitHub",
+    "id": "software-brunk-lab-ecenhance",
+    "kind": "project"
+  },
+  {
+    "source": "https://github.com/Brunk-Lab/ecIMAGE",
+    "identifier": "Brunk-Lab/ecIMAGE",
+    "title": "ecIMAGE",
+    "institutions": [
+      "unc"
+    ],
+    "evidence": "https://brunklab.org/publications/",
+    "topics": [
+      "medical-imaging"
+    ],
+    "publisher": "GitHub",
+    "id": "software-brunk-lab-ecimage",
+    "kind": "project"
+  },
+  {
+    "source": "https://github.com/Brunk-Lab/Label-Engine",
+    "identifier": "Brunk-Lab/Label-Engine",
+    "title": "Label-Engine",
+    "institutions": [
+      "unc"
+    ],
+    "evidence": "https://brunklab.org/publications/",
+    "topics": [
+      "medical-imaging"
+    ],
+    "publisher": "GitHub",
+    "id": "software-brunk-lab-label-engine",
+    "kind": "project"
+  },
+  {
+    "identifier": "CIRL-UNC/Bayesian-g-formula",
+    "title": "Bayesian-g-formula",
+    "source": "https://github.com/CIRL-UNC/Bayesian-g-formula",
+    "institutions": [
+      "unc"
+    ],
+    "evidence": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5790647/",
+    "coverage": [
+      "orange"
+    ],
+    "topics": [
+      "research-data"
+    ],
+    "publisher": "GitHub",
+    "id": "software-cirl-unc-bayesian-g-formula",
+    "kind": "project"
+  },
+  {
+    "identifier": "CIRL-UNC/SuperLearnerMacro",
+    "title": "SuperLearnerMacro",
+    "source": "https://github.com/CIRL-UNC/SuperLearnerMacro",
+    "institutions": [
+      "unc"
+    ],
+    "evidence": "https://cirl-unc.github.io/SuperLearnerMacro/",
+    "coverage": [
+      "orange"
+    ],
+    "topics": [
+      "research-data"
+    ],
+    "publisher": "GitHub",
+    "id": "software-cirl-unc-superlearnermacro",
+    "kind": "project"
+  },
+  {
+    "identifier": "DavidKLim/dlglm",
+    "title": "dlglm",
+    "source": "https://github.com/DavidKLim/dlglm",
+    "institutions": [
+      "unc"
+    ],
+    "evidence": "https://naimurashid.github.io/software/",
+    "coverage": [
+      "orange"
+    ],
+    "topics": [
+      "research-data"
+    ],
+    "publisher": "GitHub",
+    "id": "software-davidklim-dlglm",
+    "kind": "project"
+  },
+  {
+    "source": "https://github.com/DavidKLim/FSCseq",
+    "identifier": "DavidKLim/FSCseq",
+    "title": "FSCseq",
+    "institutions": [
+      "unc-gillings"
+    ],
+    "evidence": "https://naimurashid.github.io/software/",
+    "topics": [
+      "biomedical-sciences"
+    ],
+    "publisher": "GitHub",
+    "id": "software-davidklim-fscseq",
+    "kind": "project"
+  },
+  {
+    "identifier": "DavidKLim/NIMIWAE",
+    "title": "NIMIWAE",
+    "source": "https://github.com/DavidKLim/NIMIWAE",
+    "institutions": [
+      "unc"
+    ],
+    "evidence": "https://naimurashid.github.io/software/",
+    "coverage": [
+      "orange"
+    ],
+    "topics": [
+      "research-data"
+    ],
+    "publisher": "GitHub",
+    "id": "software-davidklim-nimiwae",
+    "kind": "project"
+  },
+  {
+    "identifier": "DigitalBiomarkerDiscoveryPipeline/DBDP-Autonomic",
+    "title": "DBDP-Autonomic",
+    "source": "https://github.com/DigitalBiomarkerDiscoveryPipeline/DBDP-Autonomic",
+    "institutions": [
+      "duke"
+    ],
+    "evidence": "https://www.frontiersin.org/journals/digital-health/articles/10.3389/fdgth.2024.1467424/full",
+    "coverage": [
+      "durham"
+    ],
+    "topics": [
+      "biomedical-sciences"
+    ],
+    "publisher": "GitHub",
+    "id": "software-digitalbiomarkerdiscoverypipeline-dbdp-autonomic",
+    "kind": "project"
+  },
+  {
+    "identifier": "DigitalBiomarkerDiscoveryPipeline/Resting-Heart-Rate",
+    "title": "Resting-Heart-Rate",
+    "source": "https://github.com/DigitalBiomarkerDiscoveryPipeline/Resting-Heart-Rate",
+    "institutions": [
+      "duke"
+    ],
+    "evidence": "https://github.com/DigitalBiomarkerDiscoveryPipeline/Resting-Heart-Rate",
+    "coverage": [
+      "durham"
+    ],
+    "topics": [
+      "clinical-care"
+    ],
+    "publisher": "GitHub",
+    "id": "software-digitalbiomarkerdiscoverypipeline-resting-heart-rate",
+    "kind": "project"
+  },
+  {
+    "identifier": "dihi/clinical-ts-metrics",
+    "title": "clinical-ts-metrics",
+    "source": "https://github.com/dihi/clinical-ts-metrics",
+    "institutions": [
+      "duke"
+    ],
+    "evidence": "https://github.com/dihi/clinical-ts-metrics",
+    "coverage": [
+      "durham"
+    ],
+    "topics": [
+      "clinical-care"
+    ],
+    "publisher": "GitHub",
+    "id": "software-dihi-clinical-ts-metrics",
+    "kind": "project"
+  },
+  {
+    "identifier": "dihi/icd_feature_engineering",
+    "title": "icd_feature_engineering",
+    "source": "https://github.com/dihi/icd_feature_engineering",
+    "institutions": [
+      "duke"
+    ],
+    "evidence": "https://github.com/dihi/icd_feature_engineering",
+    "coverage": [
+      "durham"
+    ],
+    "topics": [
+      "research-data"
+    ],
+    "publisher": "GitHub",
+    "id": "software-dihi-icd-feature-engineering",
+    "kind": "project"
+  },
+  {
+    "id": "software-doi-10-17615-9yrd-cr03",
+    "kind": "project",
+    "title": "Literal Text Analysis for Overdose Deaths",
+    "identifier": "10.17615/9yrd-cr03",
+    "source": "https://cdr.lib.unc.edu/concern/multimeds/x346dc69n",
+    "publisher": "The University of North Carolina at Chapel Hill University Libraries",
+    "institutions": [
+      "unc"
+    ],
+    "topics": [
+      "public-health"
+    ],
+    "evidence": "https://api.datacite.org/dois/10.17615/9yrd-cr03?affiliation=true"
+  },
+  {
+    "id": "software-doi-10-17615-pwtd-f009",
+    "kind": "project",
+    "title": "Days’ Supply Assignment for Opioid Analgesics - Code and Jupyter Notebook",
+    "identifier": "10.17615/pwtd-f009",
+    "source": "https://cdr.lib.unc.edu/concern/multimeds/k0698k124",
+    "publisher": "The University of North Carolina at Chapel Hill University Libraries",
+    "institutions": [
+      "unc"
+    ],
+    "topics": [
+      "research-data"
+    ],
+    "evidence": "https://api.datacite.org/dois/10.17615/pwtd-f009?affiliation=true"
+  },
+  {
+    "id": "software-doi-10-5281-zenodo-10425437",
+    "kind": "project",
+    "title": "Source code of gpsFISH for \"Gene panel selection for targeted spatial transcriptomics\"",
+    "identifier": "10.5281/zenodo.10425437",
+    "source": "https://zenodo.org/doi/10.5281/zenodo.10425437",
+    "publisher": "Zenodo",
+    "institutions": [
+      "duke"
+    ],
+    "topics": [
+      "biomedical-sciences"
+    ],
+    "evidence": "https://api.datacite.org/dois/10.5281/zenodo.10425437?affiliation=true"
+  },
+  {
+    "id": "software-doi-10-5281-zenodo-10932907",
+    "kind": "project",
+    "title": "Code for \"Gut Microbial Beta-Glucuronidases Influence Endobiotic Homeostasis and Are Modulated by Diverse Therapeutics\"",
+    "identifier": "10.5281/zenodo.10932907",
+    "source": "https://zenodo.org/doi/10.5281/zenodo.10932907",
+    "publisher": "Zenodo",
+    "institutions": [
+      "unc"
+    ],
+    "topics": [
+      "biomedical-sciences"
+    ],
+    "evidence": "https://api.datacite.org/dois/10.5281/zenodo.10932907?affiliation=true"
+  },
+  {
+    "id": "software-doi-10-5281-zenodo-14225948",
+    "kind": "project",
+    "title": "Code supporting reproducible preprocessing and analysis of \"Genomic alterations are associated with response to aromatase inhibitor therapy for ER-positive postmenopausal ductal carcinoma in situ: (CALGB 40903, Alliance)\"",
+    "identifier": "10.5281/zenodo.14225948",
+    "source": "https://zenodo.org/doi/10.5281/zenodo.14225948",
+    "publisher": "Zenodo",
+    "institutions": [
+      "duke-cancer-institute"
+    ],
+    "topics": [
+      "disease-research"
+    ],
+    "evidence": "https://api.datacite.org/dois/10.5281/zenodo.14225948?affiliation=true"
+  },
+  {
+    "id": "software-doi-10-5281-zenodo-15258365",
+    "kind": "project",
+    "title": "Code for the paper \"cytoGPNet: Enhancing Clinical Outcome Prediction Accuracy Using Longitudinal Cytometry Data in Small Cohort Studies\"",
+    "identifier": "10.5281/zenodo.15258365",
+    "source": "https://zenodo.org/doi/10.5281/zenodo.15258365",
+    "publisher": "Zenodo",
+    "institutions": [
+      "duke"
+    ],
+    "topics": [
+      "clinical-care"
+    ],
+    "evidence": "https://api.datacite.org/dois/10.5281/zenodo.15258365?affiliation=true"
+  },
+  {
+    "id": "software-doi-10-5281-zenodo-16267242",
+    "kind": "project",
+    "title": "Microbes on the Mind: Multi-modal Neuroimaging reveals Gut-Brain Axes in Infants",
+    "identifier": "10.5281/zenodo.16267242",
+    "source": "https://zenodo.org/doi/10.5281/zenodo.16267242",
+    "publisher": "Zenodo",
+    "institutions": [
+      "unc"
+    ],
+    "topics": [
+      "neuroscience"
+    ],
+    "evidence": "https://api.datacite.org/dois/10.5281/zenodo.16267242?affiliation=true"
+  },
+  {
+    "id": "software-doi-10-5281-zenodo-17008806",
+    "kind": "project",
+    "title": "Mechanosensitive genomic enhancers potentiate the cellular response to matrix stiffness",
+    "identifier": "10.5281/zenodo.17008806",
+    "source": "https://zenodo.org/doi/10.5281/zenodo.17008806",
+    "publisher": "Zenodo",
+    "institutions": [
+      "duke"
+    ],
+    "topics": [
+      "biomedical-sciences"
+    ],
+    "evidence": "https://api.datacite.org/dois/10.5281/zenodo.17008806?affiliation=true"
+  },
+  {
+    "id": "software-doi-10-5281-zenodo-21684227",
+    "kind": "project",
+    "title": "Plotgardener App: a graphical interface for publication-ready genomic visualization",
+    "identifier": "10.5281/zenodo.21684227",
+    "source": "https://zenodo.org/doi/10.5281/zenodo.21684227",
+    "publisher": "Zenodo",
+    "institutions": [
+      "unc"
+    ],
+    "topics": [
+      "biomedical-sciences"
+    ],
+    "evidence": "https://api.datacite.org/dois/10.5281/zenodo.21684227?affiliation=true"
+  },
+  {
+    "id": "software-doi-10-5281-zenodo-22261128",
+    "kind": "project",
+    "title": "Multidimensional Account of Autism Heterogeneity Revealed by Clinical and Digital Phenotyping",
+    "identifier": "10.5281/zenodo.22261128",
+    "source": "https://zenodo.org/doi/10.5281/zenodo.22261128",
+    "publisher": "Zenodo",
+    "institutions": [
+      "duke"
+    ],
+    "topics": [
+      "neuroscience"
+    ],
+    "evidence": "https://api.datacite.org/dois/10.5281/zenodo.22261128?affiliation=true"
+  },
+  {
+    "identifier": "duke-crucible/surveyjs-fhir",
+    "title": "surveyjs-fhir",
+    "source": "https://github.com/duke-crucible/surveyjs-fhir",
+    "institutions": [
+      "duke"
+    ],
+    "evidence": "https://github.com/duke-crucible/surveyjs-fhir",
+    "coverage": [
+      "durham"
+    ],
+    "topics": [
+      "clinical-care"
+    ],
+    "publisher": "GitHub",
+    "id": "software-duke-crucible-surveyjs-fhir",
+    "kind": "project"
+  },
+  {
+    "source": "https://github.com/Duke-GCB/calrissian",
+    "identifier": "Duke-GCB/calrissian",
+    "title": "calrissian",
+    "institutions": [
+      "duke"
+    ],
+    "evidence": "https://github.com/Duke-GCB",
+    "topics": [
+      "research-data"
+    ],
+    "publisher": "GitHub",
+    "id": "software-duke-gcb-calrissian",
+    "kind": "project"
+  },
+  {
+    "source": "https://github.com/Duke-GCB/DukeDSClient",
+    "identifier": "Duke-GCB/DukeDSClient",
+    "title": "DukeDSClient",
+    "institutions": [
+      "duke"
+    ],
+    "evidence": "https://github.com/Duke-GCB",
+    "topics": [
+      "research-data"
+    ],
+    "publisher": "GitHub",
+    "id": "software-duke-gcb-dukedsclient",
+    "kind": "project"
+  },
+  {
+    "identifier": "Duke-Translational-Bioinformatics/duke-data-service",
+    "title": "duke-data-service",
+    "source": "https://github.com/Duke-Translational-Bioinformatics/duke-data-service",
+    "institutions": [
+      "duke"
+    ],
+    "evidence": "https://www.nature.com/articles/s41746-020-0235-5",
+    "coverage": [
+      "durham"
+    ],
+    "topics": [
+      "research-data"
+    ],
+    "publisher": "GitHub",
+    "id": "software-duke-translational-bioinformatics-duke-data-service",
+    "kind": "project"
+  },
+  {
+    "identifier": "ExposuresProvider/FHIR-PIT",
+    "title": "FHIR-PIT",
+    "source": "https://github.com/ExposuresProvider/FHIR-PIT",
+    "institutions": [
+      "unc-health"
+    ],
+    "evidence": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11734467/",
+    "coverage": [
+      "orange"
+    ],
+    "topics": [
+      "public-health"
+    ],
+    "publisher": "GitHub",
+    "id": "software-exposuresprovider-fhir-pit",
+    "kind": "project"
+  },
+  {
+    "identifier": "flatironinstitute/CaImAn",
+    "title": "CaImAn",
+    "source": "https://github.com/flatironinstitute/CaImAn",
+    "institutions": [
+      "lampe-joint-bme"
+    ],
+    "evidence": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8075204/",
+    "coverage": [
+      "orange"
+    ],
+    "topics": [
+      "research-data"
+    ],
+    "publisher": "GitHub",
+    "id": "software-flatironinstitute-caiman",
+    "kind": "project"
+  },
+  {
+    "identifier": "HastingsGreer/InverseConsistency",
+    "title": "InverseConsistency",
+    "source": "https://github.com/HastingsGreer/InverseConsistency",
+    "institutions": [
+      "unc"
+    ],
+    "evidence": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8963462/",
+    "coverage": [
+      "orange"
+    ],
+    "topics": [
+      "research-data"
+    ],
+    "publisher": "GitHub",
+    "id": "software-hastingsgreer-inverseconsistency",
+    "kind": "project"
+  },
+  {
+    "identifier": "hheiling/glmmPen",
+    "title": "glmmPen",
+    "source": "https://github.com/hheiling/glmmPen",
+    "institutions": [
+      "unc"
+    ],
+    "evidence": "https://naimurashid.github.io/software/",
+    "coverage": [
+      "orange"
+    ],
+    "topics": [
+      "research-data"
+    ],
+    "publisher": "GitHub",
+    "id": "software-hheiling-glmmpen",
+    "kind": "project"
+  },
+  {
+    "identifier": "j-merenstein/high-res_DWI_AD",
+    "title": "high-res_DWI_AD",
+    "source": "https://github.com/j-merenstein/high-res_DWI_AD",
+    "institutions": [
+      "duke",
+      "durham-va-health-care-system"
+    ],
+    "evidence": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12779751/",
+    "coverage": [
+      "durham"
+    ],
+    "topics": [
+      "medical-imaging"
+    ],
+    "publisher": "GitHub",
+    "id": "software-j-merenstein-high-res-dwi-ad",
+    "kind": "project"
+  },
+  {
+    "identifier": "jennprk/diffsig",
+    "title": "diffsig",
+    "source": "https://github.com/jennprk/diffsig",
+    "institutions": [
+      "unc"
+    ],
+    "evidence": "https://mikelove.github.io/pages/software.html",
+    "coverage": [
+      "orange"
+    ],
+    "topics": [
+      "research-data"
+    ],
+    "publisher": "GitHub",
+    "id": "software-jennprk-diffsig",
+    "kind": "project"
+  },
+  {
+    "source": "https://github.com/jiang18/bfmap",
+    "identifier": "jiang18/bfmap",
+    "title": "bfmap",
+    "institutions": [
+      "nc-state"
+    ],
+    "evidence": "https://compquantgen.github.io/index.html",
+    "topics": [
+      "biomedical-sciences"
+    ],
+    "publisher": "GitHub",
+    "id": "software-jiang18-bfmap",
+    "kind": "project"
+  },
+  {
+    "source": "https://github.com/jiang18/gemrich",
+    "identifier": "jiang18/gemrich",
+    "title": "gemrich",
+    "institutions": [
+      "nc-state"
+    ],
+    "evidence": "https://compquantgen.github.io/index.html",
+    "topics": [
+      "biomedical-sciences"
+    ],
+    "publisher": "GitHub",
+    "id": "software-jiang18-gemrich",
+    "kind": "project"
+  },
+  {
+    "source": "https://github.com/jiang18/ld_adjuster",
+    "identifier": "jiang18/ld_adjuster",
+    "title": "ld_adjuster",
+    "institutions": [
+      "nc-state"
+    ],
+    "evidence": "https://compquantgen.github.io/index.html",
+    "topics": [
+      "biomedical-sciences"
+    ],
+    "publisher": "GitHub",
+    "id": "software-jiang18-ld-adjuster",
+    "kind": "project"
+  },
+  {
+    "source": "https://github.com/jiang18/mph",
+    "identifier": "jiang18/mph",
+    "title": "mph",
+    "institutions": [
+      "nc-state"
+    ],
+    "evidence": "https://compquantgen.github.io/index.html",
+    "topics": [
+      "biomedical-sciences"
+    ],
+    "publisher": "GitHub",
+    "id": "software-jiang18-mph",
+    "kind": "project"
+  },
+  {
+    "source": "https://github.com/jiang18/slemm",
+    "identifier": "jiang18/slemm",
+    "title": "slemm",
+    "institutions": [
+      "nc-state"
+    ],
+    "evidence": "https://compquantgen.github.io/index.html",
+    "topics": [
+      "biomedical-sciences"
+    ],
+    "publisher": "GitHub",
+    "id": "software-jiang18-slemm",
+    "kind": "project"
+  },
+  {
+    "identifier": "JikaiZ/CSpineSeg",
+    "title": "CSpineSeg",
+    "source": "https://github.com/JikaiZ/CSpineSeg",
+    "institutions": [
+      "duke"
+    ],
+    "evidence": "https://www.nature.com/articles/s41597-025-05975-w",
+    "coverage": [
+      "durham"
+    ],
+    "topics": [
+      "research-data"
+    ],
+    "publisher": "GitHub",
+    "id": "software-jikaiz-cspineseg",
+    "kind": "project"
+  },
+  {
+    "source": "https://github.com/jtlandis/plyxp",
+    "identifier": "jtlandis/plyxp",
+    "title": "plyxp",
+    "institutions": [
+      "unc-gillings"
+    ],
+    "evidence": "https://mikelove.github.io/",
+    "topics": [
+      "biomedical-sciences"
+    ],
+    "publisher": "GitHub",
+    "id": "software-jtlandis-plyxp",
+    "kind": "project"
+  },
+  {
+    "identifier": "kcnguyen3191/Modeling-Tumor-Spheroids",
+    "title": "Modeling-Tumor-Spheroids",
+    "source": "https://github.com/kcnguyen3191/Modeling-Tumor-Spheroids",
+    "institutions": [
+      "nc-state"
+    ],
+    "evidence": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11830081/",
+    "coverage": [
+      "wake"
+    ],
+    "topics": [
+      "disease-research"
+    ],
+    "publisher": "GitHub",
+    "id": "software-kcnguyen3191-modeling-tumor-spheroids",
+    "kind": "project"
+  },
+  {
+    "identifier": "KitwareMedicalPublications/2023-Eval-POCUS-ONSD",
+    "title": "2023-Eval-POCUS-ONSD",
+    "source": "https://github.com/KitwareMedicalPublications/2023-Eval-POCUS-ONSD",
+    "institutions": [
+      "duke-university-health-system"
+    ],
+    "evidence": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10397168/",
+    "coverage": [
+      "durham"
+    ],
+    "topics": [
+      "medical-imaging"
+    ],
+    "publisher": "GitHub",
+    "id": "software-kitwaremedicalpublications-2023-eval-pocus-onsd",
+    "kind": "project"
+  },
+  {
+    "identifier": "Krisocer/FairGen",
+    "title": "FairGen",
+    "source": "https://github.com/Krisocer/FairGen",
+    "institutions": [
+      "unc"
+    ],
+    "evidence": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13627665/",
+    "coverage": [
+      "orange"
+    ],
+    "topics": [
+      "research-data"
+    ],
+    "publisher": "GitHub",
+    "id": "software-krisocer-fairgen",
+    "kind": "project"
+  },
+  {
+    "identifier": "LRabiei/AD-modeling-and-treatment",
+    "title": "AD-modeling-and-treatment",
+    "source": "https://github.com/LRabiei/AD-modeling-and-treatment",
+    "institutions": [
+      "duke-university-health-system"
+    ],
+    "evidence": "https://www.nature.com/articles/s41540-025-00610-1",
+    "coverage": [
+      "durham"
+    ],
+    "topics": [
+      "research-data"
+    ],
+    "publisher": "GitHub",
+    "id": "software-lrabiei-ad-modeling-and-treatment",
+    "kind": "project"
+  },
+  {
+    "source": "https://github.com/machado-lab/pigspread",
+    "identifier": "machado-lab/pigspread",
+    "title": "pigspread",
+    "institutions": [
+      "nc-state-cvm"
+    ],
+    "evidence": "https://machado-lab.github.io/",
+    "topics": [
+      "public-health"
+    ],
+    "publisher": "GitHub",
+    "id": "software-machado-lab-pigspread",
+    "kind": "project"
+  },
+  {
+    "source": "https://github.com/machado-lab/vehicle_rerouting_system",
+    "identifier": "machado-lab/vehicle_rerouting_system",
+    "title": "vehicle_rerouting_system",
+    "institutions": [
+      "nc-state-cvm"
+    ],
+    "evidence": "https://machado-lab.github.io/",
+    "topics": [
+      "public-health"
+    ],
+    "publisher": "GitHub",
+    "id": "software-machado-lab-vehicle-rerouting-system",
+    "kind": "project"
+  },
+  {
+    "identifier": "mazurowski-lab/ContourDiff",
+    "title": "ContourDiff",
+    "source": "https://github.com/mazurowski-lab/ContourDiff",
+    "institutions": [
+      "duke"
+    ],
+    "evidence": "https://spark.duke.edu/resources/",
+    "coverage": [
+      "durham"
+    ],
+    "topics": [
+      "research-data"
+    ],
+    "publisher": "GitHub",
+    "id": "software-mazurowski-lab-contourdiff",
+    "kind": "project"
+  },
+  {
+    "identifier": "mazurowski-lab/CT-Muscle-and-Fat-Segmentation",
+    "title": "CT-Muscle-and-Fat-Segmentation",
+    "source": "https://github.com/mazurowski-lab/CT-Muscle-and-Fat-Segmentation",
+    "institutions": [
+      "duke"
+    ],
+    "evidence": "https://spark.duke.edu/resources/",
+    "coverage": [
+      "durham"
+    ],
+    "topics": [
+      "medical-imaging"
+    ],
+    "publisher": "GitHub",
+    "id": "software-mazurowski-lab-ct-muscle-and-fat-segmentation",
+    "kind": "project"
+  },
+  {
+    "identifier": "mazurowski-lab/finetune-SAM",
+    "title": "finetune-SAM",
+    "source": "https://github.com/mazurowski-lab/finetune-SAM",
+    "institutions": [
+      "duke"
+    ],
+    "evidence": "https://spark.duke.edu/resources/",
+    "coverage": [
+      "durham"
+    ],
+    "topics": [
+      "medical-imaging"
+    ],
+    "publisher": "GitHub",
+    "id": "software-mazurowski-lab-finetune-sam",
+    "kind": "project"
+  },
+  {
+    "identifier": "mazurowski-lab/Foundation-based-reg",
+    "title": "Foundation-based-reg",
+    "source": "https://github.com/mazurowski-lab/Foundation-based-reg",
+    "institutions": [
+      "duke"
+    ],
+    "evidence": "https://github.com/mazurowski-lab/Foundation-based-reg",
+    "coverage": [
+      "durham"
+    ],
+    "topics": [
+      "medical-imaging"
+    ],
+    "publisher": "GitHub",
+    "id": "software-mazurowski-lab-foundation-based-reg",
+    "kind": "project"
+  },
+  {
+    "identifier": "mazurowski-lab/GuidedMorph",
+    "title": "GuidedMorph",
+    "source": "https://github.com/mazurowski-lab/GuidedMorph",
+    "institutions": [
+      "duke"
+    ],
+    "evidence": "https://spark.duke.edu/resources/",
+    "coverage": [
+      "durham"
+    ],
+    "topics": [
+      "research-data"
+    ],
+    "publisher": "GitHub",
+    "id": "software-mazurowski-lab-guidedmorph",
+    "kind": "project"
+  },
+  {
+    "identifier": "mazurowski-lab/medical-image-similarity-metrics",
+    "title": "medical-image-similarity-metrics",
+    "source": "https://github.com/mazurowski-lab/medical-image-similarity-metrics",
+    "institutions": [
+      "duke"
+    ],
+    "evidence": "https://spark.duke.edu/resources/",
+    "coverage": [
+      "durham"
+    ],
+    "topics": [
+      "research-data"
+    ],
+    "publisher": "GitHub",
+    "id": "software-mazurowski-lab-medical-image-similarity-metrics",
+    "kind": "project"
+  },
+  {
+    "identifier": "mazurowski-lab/MRI-parameter-prediction",
+    "title": "MRI-parameter-prediction",
+    "source": "https://github.com/mazurowski-lab/MRI-parameter-prediction",
+    "institutions": [
+      "duke"
+    ],
+    "evidence": "https://github.com/mazurowski-lab/MRI-parameter-prediction",
+    "coverage": [
+      "durham"
+    ],
+    "topics": [
+      "research-data"
+    ],
+    "publisher": "GitHub",
+    "id": "software-mazurowski-lab-mri-parameter-prediction",
+    "kind": "project"
+  },
+  {
+    "identifier": "mazurowski-lab/PulmonaryEmbolismSegmentation",
+    "title": "PulmonaryEmbolismSegmentation",
+    "source": "https://github.com/mazurowski-lab/PulmonaryEmbolismSegmentation",
+    "institutions": [
+      "duke"
+    ],
+    "evidence": "https://github.com/mazurowski-lab/PulmonaryEmbolismSegmentation",
+    "coverage": [
+      "durham"
+    ],
+    "topics": [
+      "medical-imaging"
+    ],
+    "publisher": "GitHub",
+    "id": "software-mazurowski-lab-pulmonaryembolismsegmentation",
+    "kind": "project"
+  },
+  {
+    "identifier": "mazurowski-lab/radiologyintrinsicmanifolds",
+    "title": "radiologyintrinsicmanifolds",
+    "source": "https://github.com/mazurowski-lab/radiologyintrinsicmanifolds",
+    "institutions": [
+      "duke"
+    ],
+    "evidence": "https://github.com/mazurowski-lab/radiologyintrinsicmanifolds",
+    "coverage": [
+      "durham"
+    ],
+    "topics": [
+      "medical-imaging"
+    ],
+    "publisher": "GitHub",
+    "id": "software-mazurowski-lab-radiologyintrinsicmanifolds",
+    "kind": "project"
+  },
+  {
+    "identifier": "mazurowski-lab/Scoliosis_project",
+    "title": "Scoliosis_project",
+    "source": "https://github.com/mazurowski-lab/Scoliosis_project",
+    "institutions": [
+      "duke"
+    ],
+    "evidence": "https://github.com/mazurowski-lab/Scoliosis_project",
+    "coverage": [
+      "durham"
+    ],
+    "topics": [
+      "research-data"
+    ],
+    "publisher": "GitHub",
+    "id": "software-mazurowski-lab-scoliosis-project",
+    "kind": "project"
+  },
+  {
+    "identifier": "mazurowski-lab/segment-anything-medical-evaluation",
+    "title": "segment-anything-medical-evaluation",
+    "source": "https://github.com/mazurowski-lab/segment-anything-medical-evaluation",
+    "institutions": [
+      "duke"
+    ],
+    "evidence": "https://github.com/mazurowski-lab/segment-anything-medical-evaluation",
+    "coverage": [
+      "durham"
+    ],
+    "topics": [
+      "research-data"
+    ],
+    "publisher": "GitHub",
+    "id": "software-mazurowski-lab-segment-anything-medical-evaluation",
+    "kind": "project"
+  },
+  {
+    "identifier": "mazurowski-lab/SegmentAnyBone",
+    "title": "SegmentAnyBone",
+    "source": "https://github.com/mazurowski-lab/SegmentAnyBone",
+    "institutions": [
+      "duke"
+    ],
+    "evidence": "https://spark.duke.edu/resources/",
+    "coverage": [
+      "durham"
+    ],
+    "topics": [
+      "research-data"
+    ],
+    "publisher": "GitHub",
+    "id": "software-mazurowski-lab-segmentanybone",
+    "kind": "project"
+  },
+  {
+    "identifier": "mazurowski-lab/segmentation-guided-diffusion",
+    "title": "segmentation-guided-diffusion",
+    "source": "https://github.com/mazurowski-lab/segmentation-guided-diffusion",
+    "institutions": [
+      "duke"
+    ],
+    "evidence": "https://spark.duke.edu/resources/",
+    "coverage": [
+      "durham"
+    ],
+    "topics": [
+      "medical-imaging"
+    ],
+    "publisher": "GitHub",
+    "id": "software-mazurowski-lab-segmentation-guided-diffusion",
+    "kind": "project"
+  },
+  {
+    "identifier": "mazurowski-lab/SLM-SAM2",
+    "title": "SLM-SAM2",
+    "source": "https://github.com/mazurowski-lab/SLM-SAM2",
+    "institutions": [
+      "duke"
+    ],
+    "evidence": "https://spark.duke.edu/resources/",
+    "coverage": [
+      "durham"
+    ],
+    "topics": [
+      "research-data"
+    ],
+    "publisher": "GitHub",
+    "id": "software-mazurowski-lab-slm-sam2",
+    "kind": "project"
+  },
+  {
+    "identifier": "mazurowski-lab/swssl-for-anomaly-detection",
+    "title": "swssl-for-anomaly-detection",
+    "source": "https://github.com/mazurowski-lab/swssl-for-anomaly-detection",
+    "institutions": [
+      "duke"
+    ],
+    "evidence": "https://github.com/mazurowski-lab/swssl-for-anomaly-detection",
+    "coverage": [
+      "durham"
+    ],
+    "topics": [
+      "medical-imaging"
+    ],
+    "publisher": "GitHub",
+    "id": "software-mazurowski-lab-swssl-for-anomaly-detection",
+    "kind": "project"
+  },
+  {
+    "identifier": "MelOdenkirk/SCOPE",
+    "title": "SCOPE",
+    "source": "https://github.com/MelOdenkirk/SCOPE",
+    "institutions": [
+      "nc-state"
+    ],
+    "evidence": "https://bakerlab.sciences.ncsu.edu/software/",
+    "coverage": [
+      "wake"
+    ],
+    "topics": [
+      "biomedical-sciences"
+    ],
+    "publisher": "GitHub",
+    "id": "software-melodenkirk-scope",
+    "kind": "project"
+  },
+  {
+    "identifier": "mlp6/fem",
+    "title": "fem",
+    "source": "https://github.com/mlp6/fem",
+    "institutions": [
+      "duke"
+    ],
+    "evidence": "https://bme.duke.edu/people/mark-palmeri/",
+    "coverage": [
+      "durham"
+    ],
+    "topics": [
+      "medical-imaging"
+    ],
+    "publisher": "GitHub",
+    "id": "software-mlp6-fem",
+    "kind": "project"
+  },
+  {
+    "identifier": "mlp6/ultratrack",
+    "title": "ultratrack",
+    "source": "https://github.com/mlp6/ultratrack",
+    "institutions": [
+      "duke"
+    ],
+    "evidence": "https://bme.duke.edu/people/mark-palmeri/",
+    "coverage": [
+      "durham"
+    ],
+    "topics": [
+      "research-data"
+    ],
+    "publisher": "GitHub",
+    "id": "software-mlp6-ultratrack",
+    "kind": "project"
+  },
+  {
+    "identifier": "msabanluc/stroketriage-paper",
+    "title": "stroketriage-paper",
+    "source": "https://github.com/msabanluc/stroketriage-paper",
+    "institutions": [
+      "duke-university-health-system"
+    ],
+    "evidence": "https://www.nature.com/articles/s41598-026-37069-x",
+    "coverage": [
+      "durham"
+    ],
+    "topics": [
+      "clinical-care"
+    ],
+    "publisher": "GitHub",
+    "id": "software-msabanluc-stroketriage-paper",
+    "kind": "project"
+  },
+  {
+    "identifier": "msolufse/BaroreflexPOTSmodel",
+    "title": "BaroreflexPOTSmodel",
+    "source": "https://github.com/msolufse/BaroreflexPOTSmodel",
+    "institutions": [
+      "nc-state"
+    ],
+    "evidence": "https://cdg.wordpress.ncsu.edu/supplemental-material/",
+    "coverage": [
+      "wake"
+    ],
+    "topics": [
+      "research-data"
+    ],
+    "publisher": "GitHub",
+    "id": "software-msolufse-baroreflexpotsmodel",
+    "kind": "project"
+  },
+  {
+    "identifier": "msolufse/Cardiovascular-Systems-Model",
+    "title": "Cardiovascular-Systems-Model",
+    "source": "https://github.com/msolufse/Cardiovascular-Systems-Model",
+    "institutions": [
+      "nc-state"
+    ],
+    "evidence": "https://cdg.wordpress.ncsu.edu/supplemental-material/",
+    "coverage": [
+      "wake"
+    ],
+    "topics": [
+      "clinical-care"
+    ],
+    "publisher": "GitHub",
+    "id": "software-msolufse-cardiovascular-systems-model",
+    "kind": "project"
+  },
+  {
+    "identifier": "msolufse/CDG_NCSU",
+    "title": "CDG_NCSU",
+    "source": "https://github.com/msolufse/CDG_NCSU",
+    "institutions": [
+      "nc-state"
+    ],
+    "evidence": "https://cdg.wordpress.ncsu.edu/supplemental-material/",
+    "coverage": [
+      "wake"
+    ],
+    "topics": [
+      "clinical-care"
+    ],
+    "publisher": "GitHub",
+    "id": "software-msolufse-cdg-ncsu",
+    "kind": "project"
+  },
+  {
+    "identifier": "msolufse/ValsalvaAnalyzer",
+    "title": "ValsalvaAnalyzer",
+    "source": "https://github.com/msolufse/ValsalvaAnalyzer",
+    "institutions": [
+      "nc-state"
+    ],
+    "evidence": "https://cdg.wordpress.ncsu.edu/supplemental-material/",
+    "coverage": [
+      "wake"
+    ],
+    "topics": [
+      "rehabilitation"
+    ],
+    "publisher": "GitHub",
+    "id": "software-msolufse-valsalvaanalyzer",
+    "kind": "project"
+  },
+  {
+    "identifier": "msolufse/VascularVVI-model",
+    "title": "VascularVVI-model",
+    "source": "https://github.com/msolufse/VascularVVI-model",
+    "institutions": [
+      "nc-state"
+    ],
+    "evidence": "https://cdg.wordpress.ncsu.edu/supplemental-material/",
+    "coverage": [
+      "wake"
+    ],
+    "topics": [
+      "research-data"
+    ],
+    "publisher": "GitHub",
+    "id": "software-msolufse-vascularvvi-model",
+    "kind": "project"
+  },
+  {
+    "identifier": "mx41-m/Lesion-Identification-and-Malignant-Prediction",
+    "title": "Lesion-Identification-and-Malignant-Prediction",
+    "source": "https://github.com/mx41-m/Lesion-Identification-and-Malignant-Prediction",
+    "institutions": [
+      "duke"
+    ],
+    "evidence": "https://www.nature.com/articles/s41598-022-20168-w",
+    "coverage": [
+      "durham"
+    ],
+    "topics": [
+      "disease-research"
+    ],
+    "publisher": "GitHub",
+    "id": "software-mx41-m-lesion-identification-and-malignant-prediction",
+    "kind": "project"
+  },
+  {
+    "identifier": "naimurashid/evolveTrial",
+    "title": "evolveTrial",
+    "source": "https://github.com/naimurashid/evolveTrial",
+    "institutions": [
+      "unc"
+    ],
+    "evidence": "https://naimurashid.github.io/software/",
+    "coverage": [
+      "orange"
+    ],
+    "topics": [
+      "research-data"
+    ],
+    "publisher": "GitHub",
+    "id": "software-naimurashid-evolvetrial",
+    "kind": "project"
+  },
+  {
+    "identifier": "naimurashid/PurIST",
+    "title": "PurIST",
+    "source": "https://github.com/naimurashid/PurIST",
+    "institutions": [
+      "unc"
+    ],
+    "evidence": "https://naimurashid.github.io/software/",
+    "coverage": [
+      "orange"
+    ],
+    "topics": [
+      "research-data"
+    ],
+    "publisher": "GitHub",
+    "id": "software-naimurashid-purist",
+    "kind": "project"
+  },
+  {
+    "identifier": "naimurashid/runPURIST",
+    "title": "runPURIST",
+    "source": "https://github.com/naimurashid/runPURIST",
+    "institutions": [
+      "unc"
+    ],
+    "evidence": "https://naimurashid.github.io/software/",
+    "coverage": [
+      "orange"
+    ],
+    "topics": [
+      "research-data"
+    ],
+    "publisher": "GitHub",
+    "id": "software-naimurashid-runpurist",
+    "kind": "project"
+  },
+  {
+    "source": "https://github.com/NCATS-Gamma/robokop",
+    "identifier": "NCATS-Gamma/robokop",
+    "title": "robokop",
+    "institutions": [
+      "unc-renci"
+    ],
+    "evidence": "https://renci.org/project/robokop/",
+    "topics": [
+      "research-data"
+    ],
+    "publisher": "GitHub",
+    "id": "software-ncats-gamma-robokop",
+    "kind": "project"
+  },
+  {
+    "source": "https://github.com/NCATS-Gamma/robokop-build",
+    "identifier": "NCATS-Gamma/robokop-build",
+    "title": "robokop-build",
+    "institutions": [
+      "unc-renci"
+    ],
+    "evidence": "https://robokop.renci.org/developer-tools",
+    "topics": [
+      "research-data"
+    ],
+    "publisher": "GitHub",
+    "id": "software-ncats-gamma-robokop-build",
+    "kind": "project"
+  },
+  {
+    "source": "https://github.com/NCATS-Gamma/robokop-neo4j-plugin",
+    "identifier": "NCATS-Gamma/robokop-neo4j-plugin",
+    "title": "robokop-neo4j-plugin",
+    "institutions": [
+      "unc-renci"
+    ],
+    "evidence": "https://robokop.renci.org/developer-tools",
+    "topics": [
+      "research-data"
+    ],
+    "publisher": "GitHub",
+    "id": "software-ncats-gamma-robokop-neo4j-plugin",
+    "kind": "project"
+  },
+  {
+    "source": "https://github.com/NCATS-Gamma/robokop-rank",
+    "identifier": "NCATS-Gamma/robokop-rank",
+    "title": "robokop-rank",
+    "institutions": [
+      "unc-renci"
+    ],
+    "evidence": "https://robokop.renci.org/developer-tools",
+    "topics": [
+      "research-data"
+    ],
+    "publisher": "GitHub",
+    "id": "software-ncats-gamma-robokop-rank",
+    "kind": "project"
+  },
+  {
+    "identifier": "NCTraCSIDSci/camp-fhir",
+    "title": "camp-fhir",
+    "source": "https://github.com/NCTraCSIDSci/camp-fhir",
+    "institutions": [
+      "unc",
+      "unc-tracs"
+    ],
+    "evidence": "https://github.com/NCTraCSIDSci/camp-fhir",
+    "coverage": [
+      "orange"
+    ],
+    "topics": [
+      "clinical-care"
+    ],
+    "publisher": "GitHub",
+    "id": "software-nctracsidsci-camp-fhir",
+    "kind": "project"
+  },
+  {
+    "identifier": "NCTraCSIDSci/caring_for_communities",
+    "title": "caring_for_communities",
+    "source": "https://github.com/NCTraCSIDSci/caring_for_communities",
+    "institutions": [
+      "unc-health"
+    ],
+    "evidence": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12894526/",
+    "coverage": [
+      "orange"
+    ],
+    "topics": [
+      "research-data"
+    ],
+    "publisher": "GitHub",
+    "id": "software-nctracsidsci-caring-for-communities",
+    "kind": "project"
+  },
+  {
+    "identifier": "NCTraCSIDSci/clark",
+    "title": "clark",
+    "source": "https://github.com/NCTraCSIDSci/clark",
+    "institutions": [
+      "unc",
+      "unc-tracs"
+    ],
+    "evidence": "https://medinform.jmir.org/2020/1/e16042/",
+    "coverage": [
+      "orange"
+    ],
+    "topics": [
+      "clinical-care"
+    ],
+    "publisher": "GitHub",
+    "id": "software-nctracsidsci-clark",
+    "kind": "project"
+  },
+  {
+    "identifier": "NCTraCSIDSci/macrovisits",
+    "title": "macrovisits",
+    "source": "https://github.com/NCTraCSIDSci/macrovisits",
+    "institutions": [
+      "unc"
+    ],
+    "evidence": "https://github.com/NCTraCSIDSci/macrovisits",
+    "coverage": [
+      "orange"
+    ],
+    "topics": [
+      "research-data"
+    ],
+    "publisher": "GitHub",
+    "id": "software-nctracsidsci-macrovisits",
+    "kind": "project"
+  },
+  {
+    "identifier": "NCTraCSIDSci/nctracs_vascular_foundation",
+    "title": "nctracs_vascular_foundation",
+    "source": "https://github.com/NCTraCSIDSci/nctracs_vascular_foundation",
+    "institutions": [
+      "unc-tracs"
+    ],
+    "evidence": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13647325/",
+    "coverage": [
+      "orange"
+    ],
+    "topics": [
+      "research-data"
+    ],
+    "publisher": "GitHub",
+    "id": "software-nctracsidsci-nctracs-vascular-foundation",
+    "kind": "project"
+  },
+  {
+    "identifier": "NCTraCSIDSci/OMOP_charlson_comorbidity",
+    "title": "OMOP_charlson_comorbidity",
+    "source": "https://github.com/NCTraCSIDSci/OMOP_charlson_comorbidity",
+    "institutions": [
+      "unc",
+      "unc-tracs"
+    ],
+    "evidence": "https://github.com/NCTraCSIDSci/OMOP_charlson_comorbidity",
+    "coverage": [
+      "orange"
+    ],
+    "topics": [
+      "clinical-care"
+    ],
+    "publisher": "GitHub",
+    "id": "software-nctracsidsci-omop-charlson-comorbidity",
+    "kind": "project"
+  },
+  {
+    "identifier": "NCTraCSIDSci/OMOP-elixhauser-index",
+    "title": "OMOP-elixhauser-index",
+    "source": "https://github.com/NCTraCSIDSci/OMOP-elixhauser-index",
+    "institutions": [
+      "unc",
+      "unc-tracs"
+    ],
+    "evidence": "https://github.com/NCTraCSIDSci/OMOP-elixhauser-index",
+    "coverage": [
+      "orange"
+    ],
+    "topics": [
+      "research-data"
+    ],
+    "publisher": "GitHub",
+    "id": "software-nctracsidsci-omop-elixhauser-index",
+    "kind": "project"
+  },
+  {
+    "identifier": "NCTraCSIDSci/OMOP_LACE_Index",
+    "title": "OMOP_LACE_Index",
+    "source": "https://github.com/NCTraCSIDSci/OMOP_LACE_Index",
+    "institutions": [
+      "unc",
+      "unc-tracs"
+    ],
+    "evidence": "https://github.com/NCTraCSIDSci/OMOP_LACE_Index",
+    "coverage": [
+      "orange"
+    ],
+    "topics": [
+      "research-data"
+    ],
+    "publisher": "GitHub",
+    "id": "software-nctracsidsci-omop-lace-index",
+    "kind": "project"
+  },
+  {
+    "identifier": "NCTraCSIDSci/OMOP_library",
+    "title": "OMOP_library",
+    "source": "https://github.com/NCTraCSIDSci/OMOP_library",
+    "institutions": [
+      "unc",
+      "unc-tracs"
+    ],
+    "evidence": "https://github.com/NCTraCSIDSci/OMOP_library",
+    "coverage": [
+      "orange"
+    ],
+    "topics": [
+      "research-data"
+    ],
+    "publisher": "GitHub",
+    "id": "software-nctracsidsci-omop-library",
+    "kind": "project"
+  },
+  {
+    "identifier": "NCTraCSIDSci/state_death_data_linkage",
+    "title": "state_death_data_linkage",
+    "source": "https://github.com/NCTraCSIDSci/state_death_data_linkage",
+    "institutions": [
+      "unc-tracs"
+    ],
+    "evidence": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12089760/",
+    "coverage": [
+      "orange"
+    ],
+    "topics": [
+      "research-data"
+    ],
+    "publisher": "GitHub",
+    "id": "software-nctracsidsci-state-death-data-linkage",
+    "kind": "project"
+  },
+  {
+    "identifier": "NIEHS/amadeus",
+    "title": "amadeus",
+    "source": "https://github.com/NIEHS/amadeus",
+    "institutions": [
+      "niehs"
+    ],
+    "evidence": "https://www.niehs.nih.gov/research/programs/chords/software",
+    "coverage": [
+      "durham"
+    ],
+    "topics": [
+      "research-data"
+    ],
+    "publisher": "GitHub",
+    "id": "software-niehs-amadeus",
+    "kind": "project"
+  },
+  {
+    "identifier": "NIEHS/beethoven",
+    "title": "beethoven",
+    "source": "https://github.com/NIEHS/beethoven",
+    "institutions": [
+      "niehs"
+    ],
+    "evidence": "https://www.niehs.nih.gov/research/programs/chords/software",
+    "coverage": [
+      "durham"
+    ],
+    "topics": [
+      "research-data"
+    ],
+    "publisher": "GitHub",
+    "id": "software-niehs-beethoven",
+    "kind": "project"
+  },
+  {
+    "identifier": "NIEHS/brassens",
+    "title": "brassens",
+    "source": "https://github.com/NIEHS/brassens",
+    "institutions": [
+      "niehs"
+    ],
+    "evidence": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12415529/",
+    "coverage": [
+      "durham"
+    ],
+    "topics": [
+      "research-data"
+    ],
+    "publisher": "GitHub",
+    "id": "software-niehs-brassens",
+    "kind": "project"
+  },
+  {
+    "source": "https://github.com/NIEHS/Chemical-grouping-workflow",
+    "identifier": "NIEHS/Chemical-grouping-workflow",
+    "title": "Chemical-grouping-workflow",
+    "institutions": [
+      "niehs"
+    ],
+    "evidence": "https://www.niehs.nih.gov/research/atniehs/dtt/tools",
+    "topics": [
+      "public-health"
+    ],
+    "publisher": "GitHub",
+    "id": "software-niehs-chemical-grouping-workflow",
+    "kind": "project"
+  },
+  {
+    "source": "https://github.com/NIEHS/EMIX",
+    "identifier": "NIEHS/EMIX",
+    "title": "EMIX",
+    "institutions": [
+      "niehs"
+    ],
+    "evidence": "https://www.niehs.nih.gov/research/resources/software/biostatistics",
+    "topics": [
+      "public-health"
+    ],
+    "publisher": "GitHub",
+    "id": "software-niehs-emix",
+    "kind": "project"
+  },
+  {
+    "identifier": "NIEHS/flood-risk-health-effects",
+    "title": "flood-risk-health-effects",
+    "source": "https://github.com/NIEHS/flood-risk-health-effects",
+    "institutions": [
+      "niehs"
+    ],
+    "evidence": "https://doi.org/10.1093/aje/kwae093",
+    "coverage": [
+      "durham"
+    ],
+    "topics": [
+      "public-health"
+    ],
+    "publisher": "GitHub",
+    "id": "software-niehs-flood-risk-health-effects",
+    "kind": "project"
+  },
+  {
+    "source": "https://github.com/NIEHS/GeoTox",
+    "identifier": "NIEHS/GeoTox",
+    "title": "GeoTox",
+    "institutions": [
+      "niehs"
+    ],
+    "evidence": "https://niehs.github.io/SET/software.html",
+    "topics": [
+      "public-health"
+    ],
+    "publisher": "GitHub",
+    "id": "software-niehs-geotox",
+    "kind": "project"
+  },
+  {
+    "source": "https://github.com/NIEHS/HAPSGP",
+    "identifier": "NIEHS/HAPSGP",
+    "title": "HAPSGP",
+    "institutions": [
+      "niehs"
+    ],
+    "evidence": "https://github.com/NIEHS",
+    "topics": [
+      "public-health"
+    ],
+    "publisher": "GitHub",
+    "id": "software-niehs-hapsgp",
+    "kind": "project"
+  },
+  {
+    "source": "https://github.com/NIEHS/LURK-Vecchia",
+    "identifier": "NIEHS/LURK-Vecchia",
+    "title": "LURK-Vecchia",
+    "institutions": [
+      "niehs"
+    ],
+    "evidence": "https://github.com/NIEHS",
+    "topics": [
+      "public-health"
+    ],
+    "publisher": "GitHub",
+    "id": "software-niehs-lurk-vecchia",
+    "kind": "project"
+  },
+  {
+    "identifier": "NIEHS/mercury",
+    "title": "mercury",
+    "source": "https://github.com/NIEHS/mercury",
+    "institutions": [
+      "niehs"
+    ],
+    "evidence": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12415529/",
+    "coverage": [
+      "durham"
+    ],
+    "topics": [
+      "research-data"
+    ],
+    "publisher": "GitHub",
+    "id": "software-niehs-mercury",
+    "kind": "project"
+  },
+  {
+    "source": "https://github.com/NIEHS/OcularToxicityQSAR",
+    "identifier": "NIEHS/OcularToxicityQSAR",
+    "title": "OcularToxicityQSAR",
+    "institutions": [
+      "niehs"
+    ],
+    "evidence": "https://github.com/NIEHS",
+    "topics": [
+      "public-health"
+    ],
+    "publisher": "GitHub",
+    "id": "software-niehs-oculartoxicityqsar",
+    "kind": "project"
+  },
+  {
+    "source": "https://github.com/NIEHS/orio-web",
+    "identifier": "NIEHS/orio-web",
+    "title": "orio-web",
+    "institutions": [
+      "niehs"
+    ],
+    "evidence": "https://github.com/NIEHS",
+    "topics": [
+      "biomedical-sciences"
+    ],
+    "publisher": "GitHub",
+    "id": "software-niehs-orio-web",
+    "kind": "project"
+  },
+  {
+    "source": "https://github.com/NIEHS/orso",
+    "identifier": "NIEHS/orso",
+    "title": "orso",
+    "institutions": [
+      "niehs"
+    ],
+    "evidence": "https://github.com/NIEHS",
+    "topics": [
+      "biomedical-sciences"
+    ],
+    "publisher": "GitHub",
+    "id": "software-niehs-orso",
+    "kind": "project"
+  },
+  {
+    "identifier": "NIEHS/PrestoGP",
+    "title": "PrestoGP",
+    "source": "https://github.com/NIEHS/PrestoGP",
+    "institutions": [
+      "niehs"
+    ],
+    "evidence": "https://www.niehs.nih.gov/research/programs/chords/software",
+    "coverage": [
+      "durham"
+    ],
+    "topics": [
+      "research-data"
+    ],
+    "publisher": "GitHub",
+    "id": "software-niehs-prestogp",
+    "kind": "project"
+  },
+  {
+    "source": "https://github.com/NIEHS/RGCA",
+    "identifier": "NIEHS/RGCA",
+    "title": "RGCA",
+    "institutions": [
+      "niehs"
+    ],
+    "evidence": "https://www.niehs.nih.gov/research/atniehs/dtt/tools",
+    "topics": [
+      "public-health"
+    ],
+    "publisher": "GitHub",
+    "id": "software-niehs-rgca",
+    "kind": "project"
+  },
+  {
+    "identifier": "NIEHS/samba",
+    "title": "samba",
+    "source": "https://github.com/NIEHS/samba",
+    "institutions": [
+      "niehs"
+    ],
+    "evidence": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12415529/",
+    "coverage": [
+      "durham"
+    ],
+    "topics": [
+      "research-data"
+    ],
+    "publisher": "GitHub",
+    "id": "software-niehs-samba",
+    "kind": "project"
+  },
+  {
+    "source": "https://github.com/NIEHS/superfund_hazards",
+    "identifier": "NIEHS/superfund_hazards",
+    "title": "superfund_hazards",
+    "institutions": [
+      "niehs"
+    ],
+    "evidence": "https://github.com/NIEHS",
+    "topics": [
+      "public-health"
+    ],
+    "publisher": "GitHub",
+    "id": "software-niehs-superfund-hazards",
+    "kind": "project"
+  },
+  {
+    "source": "https://github.com/NIEHS/ToxicR",
+    "identifier": "NIEHS/ToxicR",
+    "title": "ToxicR",
+    "institutions": [
+      "niehs"
+    ],
+    "evidence": "https://www.niehs.nih.gov/research/atniehs/dtt/tools",
+    "topics": [
+      "public-health"
+    ],
+    "publisher": "GitHub",
+    "id": "software-niehs-toxicr",
+    "kind": "project"
+  },
+  {
+    "source": "https://github.com/NIEHS/urbanheat_pipeline",
+    "identifier": "NIEHS/urbanheat_pipeline",
+    "title": "urbanheat_pipeline",
+    "institutions": [
+      "niehs"
+    ],
+    "evidence": "https://github.com/NIEHS",
+    "topics": [
+      "public-health"
+    ],
+    "publisher": "GitHub",
+    "id": "software-niehs-urbanheat-pipeline",
+    "kind": "project"
+  },
+  {
+    "identifier": "NIRALUser/DTIAtlasBuilder",
+    "title": "DTIAtlasBuilder",
+    "source": "https://github.com/NIRALUser/DTIAtlasBuilder",
+    "institutions": [
+      "unc"
+    ],
+    "evidence": "https://www.nitrc.org/projects/dtiatlasbuilder/",
+    "coverage": [
+      "orange"
+    ],
+    "topics": [
+      "medical-imaging"
+    ],
+    "publisher": "GitHub",
+    "id": "software-niraluser-dtiatlasbuilder",
+    "kind": "project"
+  },
+  {
+    "identifier": "NIRALUser/DTIPlayground",
+    "title": "DTIPlayground",
+    "source": "https://github.com/NIRALUser/DTIPlayground",
+    "institutions": [
+      "unc"
+    ],
+    "evidence": "https://github.com/NIRALUser",
+    "coverage": [
+      "orange"
+    ],
+    "topics": [
+      "medical-imaging"
+    ],
+    "publisher": "GitHub",
+    "id": "software-niraluser-dtiplayground",
+    "kind": "project"
+  },
+  {
+    "identifier": "NIRALUser/DTIPlaygroundLab",
+    "title": "DTIPlaygroundLab",
+    "source": "https://github.com/NIRALUser/DTIPlaygroundLab",
+    "institutions": [
+      "unc"
+    ],
+    "evidence": "https://github.com/NIRALUser/DTIPlayground",
+    "coverage": [
+      "orange"
+    ],
+    "topics": [
+      "medical-imaging"
+    ],
+    "publisher": "GitHub",
+    "id": "software-niraluser-dtiplaygroundlab",
+    "kind": "project"
+  },
+  {
+    "identifier": "NIRALUser/DTIProcessToolkit",
+    "title": "DTIProcessToolkit",
+    "source": "https://github.com/NIRALUser/DTIProcessToolkit",
+    "institutions": [
+      "unc"
+    ],
+    "evidence": "https://github.com/NIRALUser/DTIProcessToolkit",
+    "coverage": [
+      "orange"
+    ],
+    "topics": [
+      "medical-imaging"
+    ],
+    "publisher": "GitHub",
+    "id": "software-niraluser-dtiprocesstoolkit",
+    "kind": "project"
+  },
+  {
+    "identifier": "NIRALUser/MeshValmet",
+    "title": "MeshValmet",
+    "source": "https://github.com/NIRALUser/MeshValmet",
+    "institutions": [
+      "unc"
+    ],
+    "evidence": "https://github.com/NIRALUser",
+    "coverage": [
+      "orange"
+    ],
+    "topics": [
+      "medical-imaging"
+    ],
+    "publisher": "GitHub",
+    "id": "software-niraluser-meshvalmet",
+    "kind": "project"
+  },
+  {
+    "identifier": "NIRALUser/ShapePopulationViewer",
+    "title": "ShapePopulationViewer",
+    "source": "https://github.com/NIRALUser/ShapePopulationViewer",
+    "institutions": [
+      "unc"
+    ],
+    "evidence": "https://www.nitrc.org/projects/shapepopviewer",
+    "coverage": [
+      "orange"
+    ],
+    "topics": [
+      "medical-imaging"
+    ],
+    "publisher": "GitHub",
+    "id": "software-niraluser-shapepopulationviewer",
+    "kind": "project"
+  },
+  {
+    "identifier": "nyuolab/llms-in-clinical-medicine-systematic-review",
+    "title": "llms-in-clinical-medicine-systematic-review",
+    "source": "https://github.com/nyuolab/llms-in-clinical-medicine-systematic-review",
+    "institutions": [
+      "duke"
+    ],
+    "evidence": "https://www.nature.com/articles/s41591-026-04229-5",
+    "coverage": [
+      "durham"
+    ],
+    "topics": [
+      "clinical-care"
+    ],
+    "publisher": "GitHub",
+    "id": "software-nyuolab-llms-in-clinical-medicine-systematic-review",
+    "kind": "project"
+  },
+  {
+    "source": "https://github.com/OchoaLab/bias-herit-paper",
+    "identifier": "OchoaLab/bias-herit-paper",
+    "title": "bias-herit-paper",
+    "institutions": [
+      "duke"
+    ],
+    "evidence": "https://ochoalab.github.io/software/",
+    "topics": [
+      "biomedical-sciences"
+    ],
+    "publisher": "GitHub",
+    "id": "software-ochoalab-bias-herit-paper",
+    "kind": "project"
+  },
+  {
+    "source": "https://github.com/OchoaLab/corsym",
+    "identifier": "OchoaLab/corsym",
+    "title": "corsym",
+    "institutions": [
+      "duke"
+    ],
+    "evidence": "https://ochoalab.github.io/software/",
+    "topics": [
+      "biomedical-sciences"
+    ],
+    "publisher": "GitHub",
+    "id": "software-ochoalab-corsym",
+    "kind": "project"
+  },
+  {
+    "source": "https://github.com/OchoaLab/domrec",
+    "identifier": "OchoaLab/domrec",
+    "title": "domrec",
+    "institutions": [
+      "duke"
+    ],
+    "evidence": "https://ochoalab.github.io/software/",
+    "topics": [
+      "biomedical-sciences"
+    ],
+    "publisher": "GitHub",
+    "id": "software-ochoalab-domrec",
+    "kind": "project"
+  },
+  {
+    "source": "https://github.com/OchoaLab/genbin",
+    "identifier": "OchoaLab/genbin",
+    "title": "genbin",
+    "institutions": [
+      "duke"
+    ],
+    "evidence": "https://ochoalab.github.io/",
+    "topics": [
+      "biomedical-sciences"
+    ],
+    "publisher": "GitHub",
+    "id": "software-ochoalab-genbin",
+    "kind": "project"
+  },
+  {
+    "source": "https://github.com/OchoaLab/genio",
+    "identifier": "OchoaLab/genio",
+    "title": "genio",
+    "institutions": [
+      "duke"
+    ],
+    "evidence": "https://ochoalab.github.io/",
+    "topics": [
+      "biomedical-sciences"
+    ],
+    "publisher": "GitHub",
+    "id": "software-ochoalab-genio",
+    "kind": "project"
+  },
+  {
+    "source": "https://github.com/OchoaLab/ligera",
+    "identifier": "OchoaLab/ligera",
+    "title": "ligera",
+    "institutions": [
+      "duke"
+    ],
+    "evidence": "https://ochoalab.github.io/",
+    "topics": [
+      "biomedical-sciences"
+    ],
+    "publisher": "GitHub",
+    "id": "software-ochoalab-ligera",
+    "kind": "project"
+  },
+  {
+    "source": "https://github.com/OchoaLab/meta-gwas-cryptic-inflation",
+    "identifier": "OchoaLab/meta-gwas-cryptic-inflation",
+    "title": "meta-gwas-cryptic-inflation",
+    "institutions": [
+      "duke"
+    ],
+    "evidence": "https://ochoalab.github.io/",
+    "topics": [
+      "biomedical-sciences"
+    ],
+    "publisher": "GitHub",
+    "id": "software-ochoalab-meta-gwas-cryptic-inflation",
+    "kind": "project"
+  },
+  {
+    "source": "https://github.com/OchoaLab/metalcor",
+    "identifier": "OchoaLab/metalcor",
+    "title": "metalcor",
+    "institutions": [
+      "duke"
+    ],
+    "evidence": "https://ochoalab.github.io/software/",
+    "topics": [
+      "biomedical-sciences"
+    ],
+    "publisher": "GitHub",
+    "id": "software-ochoalab-metalcor",
+    "kind": "project"
+  },
+  {
+    "source": "https://github.com/OchoaLab/nephrotic-syndrome",
+    "identifier": "OchoaLab/nephrotic-syndrome",
+    "title": "nephrotic-syndrome",
+    "institutions": [
+      "duke"
+    ],
+    "evidence": "https://ochoalab.github.io/software/",
+    "topics": [
+      "disease-research"
+    ],
+    "publisher": "GitHub",
+    "id": "software-ochoalab-nephrotic-syndrome",
+    "kind": "project"
+  },
+  {
+    "source": "https://github.com/OchoaLab/pca-assoc-paper",
+    "identifier": "OchoaLab/pca-assoc-paper",
+    "title": "pca-assoc-paper",
+    "institutions": [
+      "duke"
+    ],
+    "evidence": "https://ochoalab.github.io/software/",
+    "topics": [
+      "biomedical-sciences"
+    ],
+    "publisher": "GitHub",
+    "id": "software-ochoalab-pca-assoc-paper",
+    "kind": "project"
+  },
+  {
+    "source": "https://github.com/OchoaLab/platformbias",
+    "identifier": "OchoaLab/platformbias",
+    "title": "platformbias",
+    "institutions": [
+      "duke"
+    ],
+    "evidence": "https://ochoalab.github.io/",
+    "topics": [
+      "biomedical-sciences"
+    ],
+    "publisher": "GitHub",
+    "id": "software-ochoalab-platformbias",
+    "kind": "project"
+  },
+  {
+    "source": "https://github.com/OchoaLab/polygenr",
+    "identifier": "OchoaLab/polygenr",
+    "title": "polygenr",
+    "institutions": [
+      "duke"
+    ],
+    "evidence": "https://ochoalab.github.io/",
+    "topics": [
+      "biomedical-sciences"
+    ],
+    "publisher": "GitHub",
+    "id": "software-ochoalab-polygenr",
+    "kind": "project"
+  },
+  {
+    "source": "https://github.com/OchoaLab/popkin-suite",
+    "identifier": "OchoaLab/popkin-suite",
+    "title": "popkin-suite",
+    "institutions": [
+      "duke"
+    ],
+    "evidence": "https://ochoalab.github.io/",
+    "topics": [
+      "biomedical-sciences"
+    ],
+    "publisher": "GitHub",
+    "id": "software-ochoalab-popkin-suite",
+    "kind": "project"
+  },
+  {
+    "source": "https://github.com/OchoaLab/simfam",
+    "identifier": "OchoaLab/simfam",
+    "title": "simfam",
+    "institutions": [
+      "duke"
+    ],
+    "evidence": "https://ochoalab.github.io/",
+    "topics": [
+      "biomedical-sciences"
+    ],
+    "publisher": "GitHub",
+    "id": "software-ochoalab-simfam",
+    "kind": "project"
+  },
+  {
+    "source": "https://github.com/OchoaLab/simgenphen",
+    "identifier": "OchoaLab/simgenphen",
+    "title": "simgenphen",
+    "institutions": [
+      "duke"
+    ],
+    "evidence": "https://ochoalab.github.io/",
+    "topics": [
+      "biomedical-sciences"
+    ],
+    "publisher": "GitHub",
+    "id": "software-ochoalab-simgenphen",
+    "kind": "project"
+  },
+  {
+    "source": "https://github.com/OchoaLab/simtrait",
+    "identifier": "OchoaLab/simtrait",
+    "title": "simtrait",
+    "institutions": [
+      "duke"
+    ],
+    "evidence": "https://ochoalab.github.io/",
+    "topics": [
+      "biomedical-sciences"
+    ],
+    "publisher": "GitHub",
+    "id": "software-ochoalab-simtrait",
+    "kind": "project"
+  },
+  {
+    "identifier": "pinton-lab/shearwave",
+    "title": "shearwave",
+    "source": "https://github.com/pinton-lab/shearwave",
+    "institutions": [
+      "unc"
+    ],
+    "evidence": "https://tarheels.live/ultrasonc/people/",
+    "coverage": [
+      "orange"
+    ],
+    "topics": [
+      "research-data"
+    ],
+    "publisher": "GitHub",
+    "id": "software-pinton-lab-shearwave",
+    "kind": "project"
+  },
+  {
+    "identifier": "pinton-lab/us_degrade_reconstruction",
+    "title": "us_degrade_reconstruction",
+    "source": "https://github.com/pinton-lab/us_degrade_reconstruction",
+    "institutions": [
+      "nc-state"
+    ],
+    "evidence": "https://europepmc.org/articles/PMC13192475",
+    "coverage": [
+      "wake"
+    ],
+    "topics": [
+      "medical-imaging"
+    ],
+    "publisher": "GitHub",
+    "id": "software-pinton-lab-us-degrade-reconstruction",
+    "kind": "project"
+  },
+  {
+    "source": "https://github.com/pirl-unc/alcohol-immunotherapy",
+    "identifier": "pirl-unc/alcohol-immunotherapy",
+    "title": "alcohol-immunotherapy",
+    "institutions": [
+      "unc"
+    ],
+    "evidence": "https://pirl.unc.edu/",
+    "topics": [
+      "disease-research"
+    ],
+    "publisher": "GitHub",
+    "id": "software-pirl-unc-alcohol-immunotherapy",
+    "kind": "project"
+  },
+  {
+    "source": "https://github.com/pirl-unc/lens",
+    "identifier": "pirl-unc/lens",
+    "title": "lens",
+    "institutions": [
+      "unc"
+    ],
+    "evidence": "https://pirl.unc.edu/",
+    "topics": [
+      "disease-research"
+    ],
+    "publisher": "GitHub",
+    "id": "software-pirl-unc-lens",
+    "kind": "project"
+  },
+  {
+    "source": "https://github.com/pirl-unc/mhcgnomes",
+    "identifier": "pirl-unc/mhcgnomes",
+    "title": "mhcgnomes",
+    "institutions": [
+      "unc"
+    ],
+    "evidence": "https://pirl.unc.edu/",
+    "topics": [
+      "disease-research"
+    ],
+    "publisher": "GitHub",
+    "id": "software-pirl-unc-mhcgnomes",
+    "kind": "project"
+  },
+  {
+    "source": "https://github.com/pirl-unc/oncoref",
+    "identifier": "pirl-unc/oncoref",
+    "title": "oncoref",
+    "institutions": [
+      "unc"
+    ],
+    "evidence": "https://pirl.unc.edu/",
+    "topics": [
+      "disease-research"
+    ],
+    "publisher": "GitHub",
+    "id": "software-pirl-unc-oncoref",
+    "kind": "project"
+  },
+  {
+    "source": "https://github.com/pirl-unc/tahp",
+    "identifier": "pirl-unc/tahp",
+    "title": "tahp",
+    "institutions": [
+      "unc"
+    ],
+    "evidence": "https://pirl.unc.edu/",
+    "topics": [
+      "disease-research"
+    ],
+    "publisher": "GitHub",
+    "id": "software-pirl-unc-tahp",
+    "kind": "project"
+  },
+  {
+    "source": "https://github.com/pirl-unc/trufflepig",
+    "identifier": "pirl-unc/trufflepig",
+    "title": "trufflepig",
+    "institutions": [
+      "unc"
+    ],
+    "evidence": "https://pirl.unc.edu/",
+    "topics": [
+      "disease-research"
+    ],
+    "publisher": "GitHub",
+    "id": "software-pirl-unc-trufflepig",
+    "kind": "project"
+  },
+  {
+    "source": "https://github.com/pirl-unc/variform",
+    "identifier": "pirl-unc/variform",
+    "title": "variform",
+    "institutions": [
+      "unc"
+    ],
+    "evidence": "https://pirl.unc.edu/",
+    "topics": [
+      "biomedical-sciences"
+    ],
+    "publisher": "GitHub",
+    "id": "software-pirl-unc-variform",
+    "kind": "project"
+  },
+  {
+    "source": "https://github.com/pirl-unc/vstol",
+    "identifier": "pirl-unc/vstol",
+    "title": "vstol",
+    "institutions": [
+      "unc"
+    ],
+    "evidence": "https://pirl.unc.edu/",
+    "topics": [
+      "biomedical-sciences"
+    ],
+    "publisher": "GitHub",
+    "id": "software-pirl-unc-vstol",
+    "kind": "project"
+  },
+  {
+    "source": "https://github.com/plbaldoni/epigraHMM",
+    "identifier": "plbaldoni/epigraHMM",
+    "title": "epigraHMM",
+    "institutions": [
+      "unc-gillings"
+    ],
+    "evidence": "https://naimurashid.github.io/software/",
+    "topics": [
+      "biomedical-sciences"
+    ],
+    "publisher": "GitHub",
+    "id": "software-plbaldoni-epigrahmm",
+    "kind": "project"
+  },
+  {
+    "source": "https://github.com/plbaldoni/ZIMHMM",
+    "identifier": "plbaldoni/ZIMHMM",
+    "title": "ZIMHMM",
+    "institutions": [
+      "unc-gillings"
+    ],
+    "evidence": "https://naimurashid.github.io/software/",
+    "topics": [
+      "biomedical-sciences"
+    ],
+    "publisher": "GitHub",
+    "id": "software-plbaldoni-zimhmm",
+    "kind": "project"
+  },
+  {
+    "source": "https://cran.r-project.org/web/packages/PSpower/index.html",
+    "identifier": "PSpower",
+    "title": "PSpower",
+    "institutions": [
+      "duke"
+    ],
+    "evidence": "https://cloud.r-project.org/web/packages/PSpower/PSpower.pdf",
+    "topics": [
+      "research-data"
+    ],
+    "publisher": "CRAN",
+    "id": "software-pspower",
+    "kind": "project"
+  },
+  {
+    "source": "https://cran.r-project.org/web/packages/PSsurvival/index.html",
+    "identifier": "PSsurvival",
+    "title": "PSsurvival",
+    "institutions": [
+      "duke"
+    ],
+    "evidence": "https://www2.stat.duke.edu/~fl35/software.html",
+    "topics": [
+      "research-data"
+    ],
+    "publisher": "CRAN",
+    "id": "software-pssurvival",
+    "kind": "project"
+  },
+  {
+    "source": "https://cran.r-project.org/web/packages/PStrata/index.html",
+    "identifier": "PStrata",
+    "title": "PStrata",
+    "institutions": [
+      "duke"
+    ],
+    "evidence": "https://www2.stat.duke.edu/~fl35/software.html",
+    "topics": [
+      "research-data"
+    ],
+    "publisher": "CRAN",
+    "id": "software-pstrata",
+    "kind": "project"
+  },
+  {
+    "source": "https://cran.r-project.org/web/packages/PSweight/index.html",
+    "identifier": "PSweight",
+    "title": "PSweight",
+    "institutions": [
+      "duke"
+    ],
+    "evidence": "https://www2.stat.duke.edu/~fl35/software.html",
+    "topics": [
+      "research-data"
+    ],
+    "publisher": "CRAN",
+    "id": "software-psweight",
+    "kind": "project"
+  },
+  {
+    "identifier": "rashidlab/BATON",
+    "title": "BATON",
+    "source": "https://github.com/rashidlab/BATON",
+    "institutions": [
+      "unc"
+    ],
+    "evidence": "https://naimurashid.github.io/software/",
+    "coverage": [
+      "orange"
+    ],
+    "topics": [
+      "research-data"
+    ],
+    "publisher": "GitHub",
+    "id": "software-rashidlab-baton",
+    "kind": "project"
+  },
+  {
+    "identifier": "rashidlab/DeSurv",
+    "title": "DeSurv",
+    "source": "https://github.com/rashidlab/DeSurv",
+    "institutions": [
+      "unc"
+    ],
+    "evidence": "https://naimurashid.github.io/software/",
+    "coverage": [
+      "orange"
+    ],
+    "topics": [
+      "research-data"
+    ],
+    "publisher": "GitHub",
+    "id": "software-rashidlab-desurv",
+    "kind": "project"
+  },
+  {
+    "identifier": "rashidlab/DeSurv-paper",
+    "title": "DeSurv-paper",
+    "source": "https://github.com/rashidlab/DeSurv-paper",
+    "institutions": [
+      "unc"
+    ],
+    "evidence": "https://naimurashid.github.io/software/",
+    "coverage": [
+      "orange"
+    ],
+    "topics": [
+      "research-data"
+    ],
+    "publisher": "GitHub",
+    "id": "software-rashidlab-desurv-paper",
+    "kind": "project"
+  },
+  {
+    "identifier": "RENCI/BDC-FHIR",
+    "title": "BDC-FHIR",
+    "source": "https://github.com/RENCI/BDC-FHIR",
+    "institutions": [
+      "unc-renci"
+    ],
+    "evidence": "https://renci.org/project/biodata-catalyst/",
+    "coverage": [
+      "orange"
+    ],
+    "topics": [
+      "clinical-care"
+    ],
+    "publisher": "GitHub",
+    "id": "software-renci-bdc-fhir",
+    "kind": "project"
+  },
+  {
+    "identifier": "RENCI/ctmd-dashboard",
+    "title": "ctmd-dashboard",
+    "source": "https://github.com/RENCI/ctmd-dashboard",
+    "institutions": [
+      "unc-renci"
+    ],
+    "evidence": "https://renci.org/project/ctmd/",
+    "coverage": [
+      "orange"
+    ],
+    "topics": [
+      "clinical-care"
+    ],
+    "publisher": "GitHub",
+    "id": "software-renci-ctmd-dashboard",
+    "kind": "project"
+  },
+  {
+    "identifier": "renlyly/LLM_ClinicalNote",
+    "title": "LLM_ClinicalNote",
+    "source": "https://github.com/renlyly/LLM_ClinicalNote",
+    "institutions": [
+      "unc"
+    ],
+    "evidence": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13142628/",
+    "coverage": [
+      "orange"
+    ],
+    "topics": [
+      "clinical-care"
+    ],
+    "publisher": "GitHub",
+    "id": "software-renlyly-llm-clinicalnote",
+    "kind": "project"
+  },
+  {
+    "identifier": "RichardObi/frd-score",
+    "title": "frd-score",
+    "source": "https://github.com/RichardObi/frd-score",
+    "institutions": [
+      "duke"
+    ],
+    "evidence": "https://spark.duke.edu/resources/",
+    "coverage": [
+      "durham"
+    ],
+    "topics": [
+      "medical-imaging"
+    ],
+    "publisher": "GitHub",
+    "id": "software-richardobi-frd-score",
+    "kind": "project"
+  },
+  {
+    "identifier": "ropensci/chopin",
+    "title": "chopin",
+    "source": "https://github.com/ropensci/chopin",
+    "institutions": [
+      "niehs"
+    ],
+    "evidence": "https://www.niehs.nih.gov/research/programs/chords/software",
+    "coverage": [
+      "durham"
+    ],
+    "topics": [
+      "research-data"
+    ],
+    "publisher": "GitHub",
+    "id": "software-ropensci-chopin",
+    "kind": "project"
+  },
+  {
+    "identifier": "RTIInternational/allofus_NIH_wear",
+    "title": "allofus_NIH_wear",
+    "source": "https://github.com/RTIInternational/allofus_NIH_wear",
+    "institutions": [
+      "rti"
+    ],
+    "evidence": "https://www.nature.com/articles/s41591-026-04352-3",
+    "coverage": [
+      "durham"
+    ],
+    "topics": [
+      "research-data"
+    ],
+    "publisher": "GitHub",
+    "id": "software-rtiinternational-allofus-nih-wear",
+    "kind": "project"
+  },
+  {
+    "source": "https://github.com/RTIInternational/biocloud-ld-regression-pipeline",
+    "identifier": "RTIInternational/biocloud-ld-regression-pipeline",
+    "title": "biocloud-ld-regression-pipeline",
+    "institutions": [
+      "rti"
+    ],
+    "evidence": "https://github.com/RTIInternational",
+    "topics": [
+      "biomedical-sciences"
+    ],
+    "publisher": "GitHub",
+    "id": "software-rtiinternational-biocloud-ld-regression-pipeline",
+    "kind": "project"
+  },
+  {
+    "source": "https://github.com/RTIInternational/biocloud-local-ancestry-workflows",
+    "identifier": "RTIInternational/biocloud-local-ancestry-workflows",
+    "title": "biocloud-local-ancestry-workflows",
+    "institutions": [
+      "rti"
+    ],
+    "evidence": "https://github.com/RTIInternational",
+    "topics": [
+      "biomedical-sciences"
+    ],
+    "publisher": "GitHub",
+    "id": "software-rtiinternational-biocloud-local-ancestry-workflows",
+    "kind": "project"
+  },
+  {
+    "source": "https://github.com/RTIInternational/biocloud-metaxcan-pipeline",
+    "identifier": "RTIInternational/biocloud-metaxcan-pipeline",
+    "title": "biocloud-metaxcan-pipeline",
+    "institutions": [
+      "rti"
+    ],
+    "evidence": "https://github.com/RTIInternational",
+    "topics": [
+      "biomedical-sciences"
+    ],
+    "publisher": "GitHub",
+    "id": "software-rtiinternational-biocloud-metaxcan-pipeline",
+    "kind": "project"
+  },
+  {
+    "source": "https://github.com/RTIInternational/biocloud_wdl_input_tools",
+    "identifier": "RTIInternational/biocloud_wdl_input_tools",
+    "title": "biocloud_wdl_input_tools",
+    "institutions": [
+      "rti"
+    ],
+    "evidence": "https://github.com/RTIInternational",
+    "topics": [
+      "biomedical-sciences"
+    ],
+    "publisher": "GitHub",
+    "id": "software-rtiinternational-biocloud-wdl-input-tools",
+    "kind": "project"
+  },
+  {
+    "identifier": "RTIInternational/childcare_lead_BNmodels",
+    "title": "childcare_lead_BNmodels",
+    "source": "https://github.com/RTIInternational/childcare_lead_BNmodels",
+    "institutions": [
+      "rti"
+    ],
+    "evidence": "https://zenodo.org/records/7703183",
+    "coverage": [
+      "durham"
+    ],
+    "topics": [
+      "public-health"
+    ],
+    "publisher": "GitHub",
+    "id": "software-rtiinternational-childcare-lead-bnmodels",
+    "kind": "project"
+  },
+  {
+    "source": "https://github.com/RTIInternational/conditional_api_trigger",
+    "identifier": "RTIInternational/conditional_api_trigger",
+    "title": "conditional_api_trigger",
+    "institutions": [
+      "rti"
+    ],
+    "evidence": "https://github.com/RTIInternational",
+    "topics": [
+      "research-data"
+    ],
+    "publisher": "GitHub",
+    "id": "software-rtiinternational-conditional-api-trigger",
+    "kind": "project"
+  },
+  {
+    "source": "https://github.com/RTIInternational/crcsim",
+    "identifier": "RTIInternational/crcsim",
+    "title": "crcsim",
+    "institutions": [
+      "rti"
+    ],
+    "evidence": "https://github.com/RTIInternational",
+    "topics": [
+      "disease-research"
+    ],
+    "publisher": "GitHub",
+    "id": "software-rtiinternational-crcsim",
+    "kind": "project"
+  },
+  {
+    "source": "https://github.com/RTIInternational/GAWMerge",
+    "identifier": "RTIInternational/GAWMerge",
+    "title": "GAWMerge",
+    "institutions": [
+      "rti"
+    ],
+    "evidence": "https://github.com/RTIInternational",
+    "topics": [
+      "biomedical-sciences"
+    ],
+    "publisher": "GitHub",
+    "id": "software-rtiinternational-gawmerge",
+    "kind": "project"
+  },
+  {
+    "source": "https://github.com/RTIInternational/hab-inla",
+    "identifier": "RTIInternational/hab-inla",
+    "title": "hab-inla",
+    "institutions": [
+      "rti"
+    ],
+    "evidence": "https://github.com/RTIInternational",
+    "topics": [
+      "public-health"
+    ],
+    "publisher": "GitHub",
+    "id": "software-rtiinternational-hab-inla",
+    "kind": "project"
+  },
+  {
+    "source": "https://github.com/RTIInternational/LISTS_REDCap_project",
+    "identifier": "RTIInternational/LISTS_REDCap_project",
+    "title": "LISTS_REDCap_project",
+    "institutions": [
+      "rti"
+    ],
+    "evidence": "https://github.com/RTIInternational",
+    "topics": [
+      "research-data"
+    ],
+    "publisher": "GitHub",
+    "id": "software-rtiinternational-lists-redcap-project",
+    "kind": "project"
+  },
+  {
+    "source": "https://github.com/RTIInternational/NHLBI-BDC-DMC-HM",
+    "identifier": "RTIInternational/NHLBI-BDC-DMC-HM",
+    "title": "NHLBI-BDC-DMC-HM",
+    "institutions": [
+      "rti"
+    ],
+    "evidence": "https://github.com/RTIInternational",
+    "topics": [
+      "research-data"
+    ],
+    "publisher": "GitHub",
+    "id": "software-rtiinternational-nhlbi-bdc-dmc-hm",
+    "kind": "project"
+  },
+  {
+    "source": "https://github.com/RTIInternational/NHLBI-DMC",
+    "identifier": "RTIInternational/NHLBI-DMC",
+    "title": "NHLBI-DMC",
+    "institutions": [
+      "rti"
+    ],
+    "evidence": "https://github.com/RTIInternational",
+    "topics": [
+      "research-data"
+    ],
+    "publisher": "GitHub",
+    "id": "software-rtiinternational-nhlbi-dmc",
+    "kind": "project"
+  },
+  {
+    "identifier": "RTIInternational/rti_synth_pop",
+    "title": "rti_synth_pop",
+    "source": "https://github.com/RTIInternational/rti_synth_pop",
+    "institutions": [
+      "rti"
+    ],
+    "evidence": "https://www.rti.org/announcements/new-rti-synthpop-dataset-groundbreaking-research",
+    "coverage": [
+      "durham"
+    ],
+    "topics": [
+      "research-data"
+    ],
+    "publisher": "GitHub",
+    "id": "software-rtiinternational-rti-synth-pop",
+    "kind": "project"
+  },
+  {
+    "identifier": "RTIInternational/SMART",
+    "title": "SMART",
+    "source": "https://github.com/RTIInternational/SMART",
+    "institutions": [
+      "rti"
+    ],
+    "evidence": "https://www.rti.org/announcements/rti-software-smart-reduces-manual-data-labelling-efforts",
+    "coverage": [
+      "durham"
+    ],
+    "topics": [
+      "research-data"
+    ],
+    "publisher": "GitHub",
+    "id": "software-rtiinternational-smart",
+    "kind": "project"
+  },
+  {
+    "source": "https://github.com/RTIInternational/virtual-opioid-user",
+    "identifier": "RTIInternational/virtual-opioid-user",
+    "title": "virtual-opioid-user",
+    "institutions": [
+      "rti"
+    ],
+    "evidence": "https://github.com/RTIInternational",
+    "topics": [
+      "disease-research"
+    ],
+    "publisher": "GitHub",
+    "id": "software-rtiinternational-virtual-opioid-user",
+    "kind": "project"
+  },
+  {
+    "identifier": "scottye009/llm-phenotyping",
+    "title": "llm-phenotyping",
+    "source": "https://github.com/scottye009/llm-phenotyping",
+    "institutions": [
+      "unc"
+    ],
+    "evidence": "https://www.medrxiv.org/content/10.64898/2026.10.27.26366654v1",
+    "coverage": [
+      "orange"
+    ],
+    "topics": [
+      "clinical-care"
+    ],
+    "publisher": "GitHub",
+    "id": "software-scottye009-llm-phenotyping",
+    "kind": "project"
+  },
+  {
+    "identifier": "sehjk/pythiacalcapp",
+    "title": "pythiacalcapp",
+    "source": "https://github.com/sehjk/pythiacalcapp",
+    "institutions": [
+      "duke"
+    ],
+    "evidence": "https://journals.plos.org/plosmedicine/article?id=10.1371/journal.pmed.1002701",
+    "coverage": [
+      "durham"
+    ],
+    "topics": [
+      "clinical-care"
+    ],
+    "publisher": "GitHub",
+    "id": "software-sehjk-pythiacalcapp",
+    "kind": "project"
+  },
+  {
+    "source": "https://github.com/skvanburen/CompDTUReg",
+    "identifier": "skvanburen/CompDTUReg",
+    "title": "CompDTUReg",
+    "institutions": [
+      "unc-gillings"
+    ],
+    "evidence": "https://naimurashid.github.io/software/",
+    "topics": [
+      "biomedical-sciences"
+    ],
+    "publisher": "GitHub",
+    "id": "software-skvanburen-compdtureg",
+    "kind": "project"
+  },
+  {
+    "identifier": "thelovelab/DESeq2",
+    "title": "DESeq2",
+    "source": "https://github.com/thelovelab/DESeq2",
+    "institutions": [
+      "unc"
+    ],
+    "evidence": "https://mikelove.github.io/pages/software.html",
+    "coverage": [
+      "orange"
+    ],
+    "topics": [
+      "biomedical-sciences"
+    ],
+    "publisher": "GitHub",
+    "id": "software-thelovelab-deseq2",
+    "kind": "project"
+  },
+  {
+    "identifier": "thelovelab/fishpond",
+    "title": "fishpond",
+    "source": "https://github.com/thelovelab/fishpond",
+    "institutions": [
+      "unc"
+    ],
+    "evidence": "https://mikelove.github.io/pages/software.html",
+    "coverage": [
+      "orange"
+    ],
+    "topics": [
+      "biomedical-sciences"
+    ],
+    "publisher": "GitHub",
+    "id": "software-thelovelab-fishpond",
+    "kind": "project"
+  },
+  {
+    "identifier": "thelovelab/mrlocus",
+    "title": "mrlocus",
+    "source": "https://github.com/thelovelab/mrlocus",
+    "institutions": [
+      "unc"
+    ],
+    "evidence": "https://mikelove.github.io/pages/software.html",
+    "coverage": [
+      "orange"
+    ],
+    "topics": [
+      "research-data"
+    ],
+    "publisher": "GitHub",
+    "id": "software-thelovelab-mrlocus",
+    "kind": "project"
+  },
+  {
+    "identifier": "thelovelab/splicelogic",
+    "title": "splicelogic",
+    "source": "https://github.com/thelovelab/splicelogic",
+    "institutions": [
+      "unc"
+    ],
+    "evidence": "https://mikelove.github.io/pages/software.html",
+    "coverage": [
+      "orange"
+    ],
+    "topics": [
+      "biomedical-sciences"
+    ],
+    "publisher": "GitHub",
+    "id": "software-thelovelab-splicelogic",
+    "kind": "project"
+  },
+  {
+    "identifier": "thelovelab/tximeta",
+    "title": "tximeta",
+    "source": "https://github.com/thelovelab/tximeta",
+    "institutions": [
+      "unc"
+    ],
+    "evidence": "https://mikelove.github.io/pages/software.html",
+    "coverage": [
+      "orange"
+    ],
+    "topics": [
+      "biomedical-sciences"
+    ],
+    "publisher": "GitHub",
+    "id": "software-thelovelab-tximeta",
+    "kind": "project"
+  },
+  {
+    "identifier": "thelovelab/tximport",
+    "title": "tximport",
+    "source": "https://github.com/thelovelab/tximport",
+    "institutions": [
+      "unc"
+    ],
+    "evidence": "https://mikelove.github.io/pages/software.html",
+    "coverage": [
+      "orange"
+    ],
+    "topics": [
+      "biomedical-sciences"
+    ],
+    "publisher": "GitHub",
+    "id": "software-thelovelab-tximport",
+    "kind": "project"
+  },
+  {
+    "identifier": "UNC-Applied-Biomechanics-Laboratory/FpBiofeedbackSelfPace",
+    "title": "FpBiofeedbackSelfPace",
+    "source": "https://github.com/UNC-Applied-Biomechanics-Laboratory/FpBiofeedbackSelfPace",
+    "institutions": [
+      "unc"
+    ],
+    "evidence": "https://abl.bme.unc.edu/",
+    "coverage": [
+      "orange"
+    ],
+    "topics": [
+      "rehabilitation"
+    ],
+    "publisher": "GitHub",
+    "id": "software-unc-applied-biomechanics-laboratory-fpbiofeedbackselfpace",
+    "kind": "project"
+  },
+  {
+    "identifier": "UNC-Applied-Biomechanics-Laboratory/SpeedFpClamp",
+    "title": "SpeedFpClamp",
+    "source": "https://github.com/UNC-Applied-Biomechanics-Laboratory/SpeedFpClamp",
+    "institutions": [
+      "unc"
+    ],
+    "evidence": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9500214/",
+    "coverage": [
+      "orange"
+    ],
+    "topics": [
+      "research-data"
+    ],
+    "publisher": "GitHub",
+    "id": "software-unc-applied-biomechanics-laboratory-speedfpclamp",
+    "kind": "project"
+  },
+  {
+    "identifier": "uncbiag/mermaid",
+    "title": "mermaid",
+    "source": "https://github.com/uncbiag/mermaid",
+    "institutions": [
+      "unc"
+    ],
+    "evidence": "https://uncbiag.netlify.app/",
+    "coverage": [
+      "orange"
+    ],
+    "topics": [
+      "research-data"
+    ],
+    "publisher": "GitHub",
+    "id": "software-uncbiag-mermaid",
+    "kind": "project"
+  },
+  {
+    "identifier": "uncbiag/OAI_analysis_2",
+    "title": "OAI_analysis_2",
+    "source": "https://github.com/uncbiag/OAI_analysis_2",
+    "institutions": [
+      "unc"
+    ],
+    "evidence": "https://github.com/uncbiag/OAI_analysis_2",
+    "coverage": [
+      "orange"
+    ],
+    "topics": [
+      "research-data"
+    ],
+    "publisher": "GitHub",
+    "id": "software-uncbiag-oai-analysis-2",
+    "kind": "project"
+  },
+  {
+    "identifier": "USEPA/Air-Sensor-Data-Unifier",
+    "title": "Air-Sensor-Data-Unifier",
+    "source": "https://github.com/USEPA/Air-Sensor-Data-Unifier",
+    "institutions": [
+      "epa"
+    ],
+    "evidence": "https://www.mdpi.com/2813-4168/3/3/21",
+    "coverage": [
+      "durham"
+    ],
+    "topics": [
+      "public-health"
+    ],
+    "publisher": "GitHub",
+    "id": "software-usepa-air-sensor-data-unifier",
+    "kind": "project"
+  },
+  {
+    "identifier": "USEPA/Air-Sensor-Network-Analysis-Tool-Public-",
+    "title": "Air-Sensor-Network-Analysis-Tool-Public-",
+    "source": "https://github.com/USEPA/Air-Sensor-Network-Analysis-Tool-Public-",
+    "institutions": [
+      "epa"
+    ],
+    "evidence": "https://www.mdpi.com/2073-4433/16/11/1270",
+    "coverage": [
+      "durham"
+    ],
+    "topics": [
+      "public-health"
+    ],
+    "publisher": "GitHub",
+    "id": "software-usepa-air-sensor-network-analysis-tool-public",
+    "kind": "project"
+  },
+  {
+    "identifier": "USEPA/AMET",
+    "title": "AMET",
+    "source": "https://github.com/USEPA/AMET",
+    "institutions": [
+      "epa"
+    ],
+    "evidence": "https://www.epa.gov/cmaq/atmospheric-model-evaluation-tool",
+    "coverage": [
+      "durham"
+    ],
+    "topics": [
+      "research-data"
+    ],
+    "publisher": "GitHub",
+    "id": "software-usepa-amet",
+    "kind": "project"
+  },
+  {
+    "identifier": "USEPA/CMAQ",
+    "title": "CMAQ",
+    "source": "https://github.com/USEPA/CMAQ",
+    "institutions": [
+      "epa"
+    ],
+    "evidence": "https://github.com/USEPA/CMAQ/blob/main/DOCS/Users_Guide/CMAQ_UG_ch01_overview.md",
+    "coverage": [
+      "durham"
+    ],
+    "topics": [
+      "public-health"
+    ],
+    "publisher": "GitHub",
+    "id": "software-usepa-cmaq",
+    "kind": "project"
+  },
+  {
+    "source": "https://github.com/USEPA/ctxR",
+    "identifier": "USEPA/ctxR",
+    "title": "ctxR",
+    "institutions": [
+      "epa"
+    ],
+    "evidence": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13289153/",
+    "topics": [
+      "public-health"
+    ],
+    "coverage": [
+      "durham"
+    ],
+    "publisher": "GitHub",
+    "id": "software-usepa-ctxr",
+    "kind": "project"
+  },
+  {
+    "identifier": "USEPA/sensortoolkit",
+    "title": "sensortoolkit",
+    "source": "https://github.com/USEPA/sensortoolkit",
+    "institutions": [
+      "epa"
+    ],
+    "evidence": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12473223/",
+    "coverage": [
+      "durham"
+    ],
+    "topics": [
+      "public-health"
+    ],
+    "publisher": "GitHub",
+    "id": "software-usepa-sensortoolkit",
+    "kind": "project"
+  },
+  {
+    "identifier": "USEPA/SENTINEL",
+    "title": "SENTINEL",
+    "source": "https://github.com/USEPA/SENTINEL",
+    "institutions": [
+      "epa"
+    ],
+    "evidence": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12180751/",
+    "coverage": [
+      "durham"
+    ],
+    "topics": [
+      "research-data"
+    ],
+    "publisher": "GitHub",
+    "id": "software-usepa-sentinel",
+    "kind": "project"
+  },
+  {
+    "source": "https://github.com/veg/hyphy",
+    "identifier": "veg/hyphy",
+    "title": "hyphy",
+    "institutions": [
+      "nc-state"
+    ],
+    "evidence": "https://muse.wordpress.ncsu.edu/research/",
+    "topics": [
+      "biomedical-sciences"
+    ],
+    "publisher": "GitHub",
+    "id": "software-veg-hyphy",
+    "kind": "project"
+  },
+  {
+    "identifier": "whao2008/AD_optimal_control",
+    "title": "AD_optimal_control",
+    "source": "https://github.com/whao2008/AD_optimal_control",
+    "institutions": [
+      "duke-university-health-system"
+    ],
+    "evidence": "https://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1010481",
+    "coverage": [
+      "durham"
+    ],
+    "topics": [
+      "neuroscience"
+    ],
+    "publisher": "GitHub",
+    "id": "software-whao2008-ad-optimal-control",
+    "kind": "project"
+  },
+  {
+    "source": "https://github.com/wumelissa/scatterBrains",
+    "identifier": "wumelissa/scatterBrains",
+    "title": "scatterBrains",
+    "institutions": [
+      "duke"
+    ],
+    "evidence": "https://horstmeyer.pratt.duke.edu/",
+    "topics": [
+      "medical-imaging"
+    ],
+    "publisher": "GitHub",
+    "id": "software-wumelissa-scatterbrains",
+    "kind": "project"
+  },
+  {
+    "source": "https://github.com/yharigaya/classifygxt",
+    "identifier": "yharigaya/classifygxt",
+    "title": "classifygxt",
+    "institutions": [
+      "unc-gillings"
+    ],
+    "evidence": "https://mikelove.github.io/",
+    "topics": [
+      "biomedical-sciences"
+    ],
+    "publisher": "GitHub",
+    "id": "software-yharigaya-classifygxt",
+    "kind": "project"
+  },
+  {
+    "identifier": "zhoujw14/Mapping-Metastasis",
+    "title": "Mapping-Metastasis",
+    "source": "https://github.com/zhoujw14/Mapping-Metastasis",
+    "institutions": [
+      "unc-hospitals"
+    ],
+    "evidence": "https://www.nature.com/articles/s41467-023-36121-y",
+    "coverage": [
+      "orange"
+    ],
+    "topics": [
+      "disease-research"
+    ],
+    "publisher": "GitHub",
+    "id": "software-zhoujw14-mapping-metastasis",
+    "kind": "project"
+  },
+  {
+    "identifier": "zhouLabNCSU/ImputEHR",
+    "title": "ImputEHR",
+    "source": "https://github.com/zhouLabNCSU/ImputEHR",
+    "institutions": [
+      "nc-state"
+    ],
+    "evidence": "https://www.frontiersin.org/journals/genetics/articles/10.3389/fgene.2021.691274/full",
+    "coverage": [
+      "wake"
+    ],
+    "topics": [
+      "research-data"
+    ],
+    "publisher": "GitHub",
+    "id": "software-zhoulabncsu-imputehr",
+    "kind": "project"
+  }
+]

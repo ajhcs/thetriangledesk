@@ -120,12 +120,16 @@ export function adaptListings(items, institutions) {
     assert(item.title && item.publisher, `Missing record metadata: ${item.id}`);
     assert(new URL(item.source).protocol === 'https:', `Invalid source: ${item.id}`);
     assert(!item.evidence || new URL(item.evidence).protocol === 'https:', `Invalid evidence: ${item.id}`);
+    assert(!item.fileEvidence || new URL(item.fileEvidence).protocol === 'https:', `Invalid file evidence: ${item.id}`);
+    assert(item.affiliations?.every(association => item.institutions.includes(association.institution) &&
+      typeof association.role === 'string' && association.role && new URL(association.evidence).protocol === 'https:') ?? true, `Invalid affiliation: ${item.id}`);
     assert(!item.date || (/^\d{4}(?:-\d{2}-\d{2})?$/.test(item.date) && !Number.isNaN(Date.parse(item.date))), `Invalid date: ${item.id}`);
     assert(item.related?.every(id => ids.has(id) && id !== item.id) ?? true, `Invalid related record: ${item.id}`);
     assert(item.institutions?.length && item.institutions.every(id => institutions[id]), `Missing institution: ${item.id}`);
     assert(item.topics?.length && item.topics.every(id => Object.hasOwn(topics, id)), `Missing topic: ${item.id}`);
     const local = item.coverage ?? item.institutions.map(id => institutions[id].county).filter(Boolean);
-    assert(local.length && local.every(id => Object.hasOwn(counties, id)), `Missing county: ${item.id}`);
+    const documentedWithoutCounty = item.kind === 'dataset' && item.coverage?.length === 0 && item.evidence;
+    assert((local.length || documentedWithoutCounty) && local.every(id => Object.hasOwn(counties, id)), `Missing county: ${item.id}`);
     const format = item.kind === 'publication' ? 'article' : item.kind;
     return {
       ...item,

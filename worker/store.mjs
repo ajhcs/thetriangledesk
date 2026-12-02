@@ -73,7 +73,8 @@ export async function workBy(env, column, value) {
   return { rowId: row.id, item: JSON.parse(row.doc), related: row.related ? JSON.parse(row.related) : null };
 }
 
-export async function cardsByGroup(env, group) {
-  const { results } = await env.DB.prepare('SELECT card FROM works WHERE grp = ? ORDER BY date IS NULL, date DESC, title').bind(group).all();
+export async function cardsByGroup(env, group, page, pageSize) {
+  const { results } = await env.DB.prepare(`SELECT card FROM works WHERE grp = ?
+    ORDER BY date DESC, title, key LIMIT ? OFFSET ?`).bind(group, pageSize, (page - 1) * pageSize).all();
   return results.map(row => JSON.parse(row.card));
 }

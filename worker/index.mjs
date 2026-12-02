@@ -9,11 +9,14 @@ import {
   methodologyPage, newPage, notFoundPage, profilePage, publicationRecord, publicationsPage, searchPage, worksPath,
 } from '../src/render.mjs';
 import { directoryApi, feed, llms, openApi, robots, sitemap } from './api.mjs';
+import { routeCommons } from './commons.mjs';
 import { readState, runSearch } from './search.mjs';
 import { cardsByGroup, cardsByKey, cardsByRowId, context, profileFor, summary, workBy } from './store.mjs';
 
 const countyIds = Object.keys(counties);
-const curatedGroups = Object.fromEntries(['project', 'study', 'dataset', 'regional-data'].map(group => [kinds[group].path, group]));
+const browsePageSize = 40;
+const curatedGroups = new Map(Object.entries(kinds).filter(([group]) => group !== 'publication')
+  .map(([group, kind]) => [kind.path, group]));
 
 // Pages that moved when the archive replaced the seed catalog.
 const moved = {
@@ -44,6 +47,8 @@ const html = (body, status = 200) => new Response(body, {
 
 async function route(request, env, url) {
   const path = url.pathname;
+  const commons = await routeCommons(request, env, url);
+  if (commons) return commons;
 
   if (path === '/robots.txt') return robots(url);
   if (path === '/llms.txt') return llms(env, url);
@@ -78,7 +83,16 @@ async function route(request, env, url) {
     const data = await summary(env, 'connections');
     return html(connectionsPage(ctx, { ...data, matrix: new Map(data.matrix) }));
   }
-  if (curatedGroups[path]) return html(curatedKindPage(ctx, curatedGroups[path], await cardsByGroup(env, curatedGroups[path])));
+  const browseGroup = curatedGroups.get(path);
+  if (browseGroup) {
+    const total = ctx.curatedCounts[browseGroup] ?? 0;
+    const pages = Math.max(1, Math.ceil(total / browsePageSize));
+    const requested = Number(url.searchParams.get('page') ?? 1);
+    const page = Number.isSafeInteger(requested) && requested > 0 ? requested : 1;
+    if (page > pages) return null;
+    const items = await cardsByGroup(env, browseGroup, page, browsePageSize);
+    return html(curatedKindPage(ctx, browseGroup, { items, total, pages, page, pageSize: browsePageSize }));
+  }
 
   const [, section, id] = /^\/discover\/([a-z-]+)\/([^/]+)\/$/.exec(path) ?? [];
   if (section === 'institution' && ctx.institutions[id]) {
@@ -98,7 +112,7 @@ async function route(request, env, url) {
     return html(profilePage(ctx, {
       path, section: 'county', crumbs: '<a href="/">Directory</a><span aria-hidden="true">/</span><span>Counties</span>',
       kicker: county.place, title: `${county.name} County`,
-      intro: `Works with an author affiliation, site, or sponsor in ${county.name} County. ${local.length} institutions on record have a site here.`,
+      intro: `Works with a sourced connection to ${county.name} County. Clinical study counts use local study sites. ${local.length} institutions on record have a site here.`,
       prof: await profileFor(env, `profile:county:${id}`), filter: { county: id }, map: countyMap(map, rows, { highlight: id }),
     }));
   }
@@ -129,7 +143,7 @@ export default {
     if (request.method !== 'GET' && request.method !== 'HEAD') {
       return new Response('Method not allowed', { status: 405, headers: { allow: 'GET, HEAD' } });
     }
-    if (request.method === 'GET' && url.hostname.startsWith('www.')) {
+    if (url.hostname.startsWith('www.')) {
       return Response.redirect(`${url.protocol}//${url.hostname.slice(4)}${url.pathname}${url.search}`, 301);
     }
     const cache = caches.default;

@@ -1,5 +1,7 @@
 import { catalogDate, counties, formats, institutionKinds, kinds, topics } from './catalog.mjs';
 import { countyGlyph, countyMap, escape, monthlyChart, number, triangleFigure } from './charts.mjs';
+import { studyEvidence, studyStatusLabel } from './study-evidence.mjs';
+import { renderRecordLinks } from './record-link-view.mjs';
 
 export { escape };
 export const worksPath = '/discover/works/';
@@ -21,6 +23,7 @@ export const card = item => ({
   openAccess: item.openAccess ? 1 : 0,
   verified: Boolean(item.verified),
   ...(item.retracted ? { retracted: true } : {}),
+  ...(item.study ? { identifier: item.identifier, registryStatus: item.study.overallStatus } : {}),
 });
 export const packProfile = prof => ({ ...prof, months: [...prof.months], years: [...prof.years], latest: prof.latest.map(card) });
 export const unpackProfile = prof => ({ ...prof, months: new Map(prof.months), years: new Map(prof.years) });
@@ -59,8 +62,10 @@ const themeIcons = {
 const nav = [
   ['publication', '/discover/publications/', 'Publications'],
   ['project', '/discover/software/', 'Software'],
+  ['lab', '/discover/labs/', 'Labs'],
   ['study', '/discover/studies/', 'Studies'],
   ['dataset', '/discover/datasets/', 'Datasets'],
+  ['data', '/discover/data/commons/', 'Commons'],
   ['about', '/discover/methodology/', 'About'],
 ];
 
@@ -101,7 +106,7 @@ export function page({ title, description, path, body, section, headerSearch = t
   <div class="footer-body">
     <div class="frame footer-inner">
       <nav class="footer-links" aria-label="Footer">
-        <a href="/discover/new/">What’s new</a><a href="${worksPath}">Search</a><a href="/discover/updates.xml">Atom feed</a><a href="/discover/data/">API and downloads</a><a href="/discover/institutions/">Institutions</a><a href="/discover/connections/">Connections</a><a href="${repository}">Source code</a>
+        <a href="/discover/new/">What’s new</a><a href="${worksPath}">Search</a><a href="/discover/updates.xml">Atom feed</a><a href="/discover/data/commons/">Data commons</a><a href="/discover/data/">API and downloads</a><a href="/discover/institutions/">Institutions</a><a href="/discover/connections/">Connections</a><a href="${repository}">Source code</a>
       </nav>
       <div class="theme-control" role="group" aria-label="Color theme" hidden>
         <button type="button" data-theme-choice="light" aria-pressed="false">${themeIcons.light}Day</button>
@@ -152,6 +157,8 @@ export function workItem(item, ctx, { level = 3, compact = false, words } = {}) 
   if (item.venue) parts.push(`<span class="venue">${escape(item.venue)}</span>`);
   else if (item.publisher) parts.push(`<span class="venue">${escape(item.publisher)}</span>`);
   if (item.date) parts.push(`<time datetime="${item.date}">${formatDate(item.date)}</time>`);
+  if (item.identifier && item.group === 'study') parts.push(`<span>${escape(item.identifier)}</span>`);
+  if (item.registryStatus) parts.push(`<span>${escape(studyStatusLabel(item.registryStatus))}</span>`);
   const names = institutionNames(item, ctx.institutions);
   if (names || item.counties.length) parts.push(`<span class="where">${countyGlyph(item.counties)}${names}</span>`);
   if (item.retracted) parts.push('<span class="flag warn">Retracted</span>');
@@ -192,7 +199,7 @@ export function home(ctx, map) {
   const formatRows = stats.formats.filter(([, count]) => count > 0).slice(0, 7).map(([id, count]) => ({
     name: formats[id].plural, count, path: searchUrl({ format: id }),
   }));
-  const curated = ['project', 'study', 'dataset', 'regional-data'].map(id => ({
+  const curated = ['project', 'lab', 'study', 'dataset', 'regional-data'].map(id => ({
     name: kinds[id].name, path: kinds[id].path, count: ctx.curatedCounts[id] ?? 0,
   }));
   const topicRows = stats.topics.map(([id, count]) => ({ name: topics[id].name, count, path: facetPath('topic', id) }));
@@ -202,13 +209,13 @@ export function home(ctx, map) {
   const year = catalogDate.slice(0, 4);
   return page({
     title: 'The Triangle Desk · Health research from the Research Triangle', path: '/', headerSearch: false,
-    description: `Search ${number(ctx.total)} health research publications, studies, software, and datasets from Raleigh, Durham, Chapel Hill, and Research Triangle Park.`,
+    description: `Search ${number(ctx.total)} health research publications, studies, software, labs, and datasets from Raleigh, Durham, Chapel Hill, and Research Triangle Park.`,
     body: `<div class="home">
       <section class="hero">
         <div class="frame hero-inner">
           <div class="hero-copy">
             <h1>The Triangle, <em>in health research.</em></h1>
-            <p class="lede">A source-linked directory of ${number(ctx.total)} publications, studies, software projects, and datasets from Orange, Durham, and Wake counties.</p>
+            <p class="lede">A source-linked directory of ${number(ctx.total)} publications, studies, software projects, labs, and datasets from Orange, Durham, and Wake counties.</p>
             ${searchForm('home-search', { placeholder: 'Search titles, subjects, authors, institutions' })}
             <p class="examples">Try <a href="${searchUrl({ q: 'opioid use disorder' })}">opioid use disorder</a> <a href="${searchUrl({ q: 'PFAS' })}">PFAS</a> <a href="${searchUrl({ q: 'machine learning', topic: 'medical-imaging' })}">imaging AI</a> <a href="/discover/new/">what’s new</a></p>
           </div>
@@ -242,6 +249,7 @@ export function home(ctx, map) {
             ${bars(formatRows)}
             <h3 class="minor-head">Beyond publications</h3>
             ${bars(curated, { className: 'curated' })}
+            <p class="chart-note"><a href="/discover/data/commons/">Explore the regional Data Commons ${arrow}</a></p>
           </section>
         </div>
         <section class="home-institutions">
@@ -370,9 +378,9 @@ function insightRow(ctx, state, facets) {
   </div>`;
 }
 
-function pagination(state, page, pages) {
+function pagination(page, pages, urlFor) {
   if (pages <= 1) return '';
-  const link = (number, label = number, rel = '') => `<a href="${escape(stateUrl(state, { page: number }))}"${number === page ? ' aria-current="page"' : ''}${rel ? ` rel="${rel}"` : ''}>${label}</a>`;
+  const link = (number, label = number, rel = '') => `<a href="${escape(urlFor(number))}"${number === page ? ' aria-current="page"' : ''}${rel ? ` rel="${rel}"` : ''}>${label}</a>`;
   const shown = [...new Set([1, page - 2, page - 1, page, page + 1, page + 2, pages])].filter(value => value >= 1 && value <= pages).sort((a, b) => a - b);
   const parts = [];
   shown.forEach((value, index) => {
@@ -420,7 +428,7 @@ export function searchPage(ctx, { state, total, items, page: current, pages, fac
           ${filtered && total > 2 ? insightRow(ctx, state, facets) : ''}
           <ol class="works" id="results">${items.map(item => workItem(item, ctx, { level: 2, words })).join('')}</ol>
           ${!items.length && !error ? '<p class="empty">No works match. Try fewer words or remove a filter.</p>' : ''}
-          ${pagination(state, current, pages)}
+          ${pagination(current, pages, value => stateUrl(state, { page: value }))}
         </section>
       </div>
       <script type="module" src="/assets/search.js"></script>
@@ -523,6 +531,7 @@ export function publicationRecord(item, ctx, similar, more) {
           <p class="fine">Added ${formatDate(item.added)} · Source checked ${formatDate(item.checked)}</p>
         </section>
       </div>
+      ${renderRecordLinks(item.links)}
       ${item.terms.length ? `<section class="subjects"><h2 class="label">Subject headings</h2><ul class="chips">${item.terms.map(term =>
         `<li><a href="${escape(searchUrl({ term }))}">${escape(term)}</a></li>`).join('')}</ul></section>` : ''}
       ${similar.length ? `<section class="related">${sectionHead('Similar research in the Triangle')}<p class="section-note">Works that share subject headings or title words with this one.</p>${workList(similar, ctx, { compact: true })}</section>` : ''}
@@ -537,11 +546,21 @@ export function curatedRecord(item, ctx) {
   const kind = kinds[item.group];
   const facts = [
     ['Institutions', `<ul class="plain">${institutionLinks(item.institutions, institutions)}</ul>`],
-    [item.coverage ? 'County coverage' : item.counties.length > 1 ? 'Counties' : 'County', countyLinks(item.counties)],
+    [item.geographyRole === 'institution_location' ? 'Institution counties' : item.coverage ? 'County coverage' : item.counties.length > 1 ? 'Counties' : 'County', countyLinks(item.counties)],
     ['Topics', item.topics.map(id => `<a href="${facetPath('topic', id)}">${topics[id].name}</a>`).join(', ')],
     [kind.date, formatDate(item.date)],
     ['Identifier', item.identifier ? escape(item.identifier) : ''],
+    ['Access', item.access ? escape(item.access) : ''],
+    ['License', item.license ? escape(item.license) : ''],
   ];
+  const affiliations = item.affiliations?.map(association => {
+    const institution = institutions[association.institution];
+    const role = escape(association.role.replaceAll('_', ' '));
+    const evidence = `<a href="${escape(association.evidence)}">Evidence</a>`;
+    return `<li><strong>${escape(institution.name)}</strong> · ${role} · ${evidence}</li>`;
+  }) ?? [];
+  if (affiliations.length) facts.push(['Affiliation evidence', `<ul class="plain">${affiliations.join('')}</ul>`]);
+  if (item.fileEvidence) facts.push(['Repository files', `<a href="${escape(item.fileEvidence)}">File metadata</a>`]);
   const related = (item.related ?? []).map(id => ctx.curatedById.get(id)).filter(Boolean);
   return page({
     title: item.title, path: workPath(item), section: item.group, searchCount: ctx.total,
@@ -550,14 +569,15 @@ export function curatedRecord(item, ctx) {
       <nav class="crumbs" aria-label="Breadcrumb"><a href="${kind.path}">${kind.name}</a></nav>
       <p class="kicker"><span class="fmt fmt-${item.group}">${formats[item.format].name}</span><span class="venue">${escape(item.publisher)}</span>${item.date ? `<time datetime="${item.date}">${formatDate(item.date)}</time>` : ''}</p>
       <h1>${escape(item.title)}</h1>
-      <div class="actions"><a class="button primary" href="${escape(item.source)}">View at ${escape(item.publisher)} ${external}</a>${item.evidence ? `<a class="button quiet" href="${escape(item.evidence)}">Affiliation evidence ${external}</a>` : ''}</div>
-      <div class="record-grid single">
+      <div class="actions"><a class="button primary" href="${escape(item.source)}">View at ${escape(item.publisher)} ${external}</a>${item.evidence ? `<a class="button quiet" href="${escape(item.evidence)}">${item.study ? 'Registry record' : 'Source evidence'} ${external}</a>` : ''}</div>
+      ${item.study ? `<div class="record-grid single">${studyEvidence(item, ctx)}</div>` : `<div class="record-grid single">
         <section class="panel connection">
           <h2 class="label">Triangle connection</h2>
           <div class="connection-head">${countyGlyph(item.counties, 46)}<div><span class="badge verified">Curated</span><p>Selected by the editors from the source record${item.evidence ? ' and its affiliation evidence' : ''}.</p></div></div>
           <dl class="facts">${facts.filter(([, value]) => value).map(([label, value]) => `<div><dt>${label}</dt><dd>${value}</dd></div>`).join('')}</dl>
         </section>
-      </div>
+      </div>`}
+      ${renderRecordLinks(item.links)}
       ${related.length ? `<section class="related">${sectionHead('Related research')}${workList(related, ctx)}</section>` : ''}
       <p class="record-foot"><a href="${repository}/issues/new?title=${encodeURIComponent(`Correction: ${item.id}`)}">Suggest a correction</a></p>
     </article>`,
@@ -660,7 +680,7 @@ export function institutionsIndex(ctx) {
     description: `${ctx.familyCount} Triangle institutions and their schools, centers, and sites, with counts of catalogued research.`,
     body: `<div class="frame directory">
       <header class="page-head"><nav class="crumbs" aria-label="Breadcrumb"><a href="${worksPath}">Directory</a></nav><h1>Institutions</h1>
-      <p class="lede">${number(ctx.familyCount)} organizations and ${number(ctx.unitCount)} of their schools, centers, hospitals, and sites. Counts are works with at least one author affiliation naming the institution or one of its units.</p></header>
+      <p class="lede">${number(ctx.familyCount)} organizations and ${number(ctx.unitCount)} of their schools, centers, hospitals, and sites. Counts include records linked to each institution or its units.</p></header>
       <div class="families">${families}</div>
     </div>`,
   });
@@ -680,7 +700,7 @@ export function connectionsPage(ctx, { matrix, families, bridging, topicShares }
     if (row === column) return '<td class="self" aria-label="Same institution"></td>';
     const count = matrix.get([row, column].sort().join('|')) ?? 0;
     const level = count ? Math.max(0.06, Math.log(count + 1) / Math.log(maximum + 1)) : 0;
-    return `<td style="--level:${(level * 100).toFixed(1)}%"${level > 0.62 ? ' class="hi"' : ''}>${count ? `<a href="${escape(searchUrl({ institution: [row, column] }))}" aria-label="${number(count)} works by ${escape(institutions[row].short)} and ${escape(institutions[column].short)}">${number(count)}</a>` : '<span aria-label="None">·</span>'}</td>`;
+    return `<td style="--level:${(level * 100).toFixed(1)}%"${level > 0.62 ? ' class="hi"' : ''}>${count ? `<a href="${escape(searchUrl({ group: 'publication', institution: [row, column] }))}" aria-label="${number(count)} works by ${escape(institutions[row].short)} and ${escape(institutions[column].short)}">${number(count)}</a>` : '<span aria-label="None">·</span>'}</td>`;
   }).join('')}</tr>`).join('');
   return page({
     title: 'Connections across the Triangle', path: '/discover/connections/', section: 'connections', searchCount: ctx.total,
@@ -721,21 +741,32 @@ export function publicationsPage(ctx, prof) {
   });
 }
 
-export function curatedKindPage(ctx, group, items) {
+export function curatedKindPage(ctx, group, { items, total, page: current, pages, pageSize }) {
   const kind = kinds[group];
   const intros = {
-    project: 'Open-source research software with a Triangle institutional connection. Each project links to its code.',
-    study: 'Clinical studies registered on ClinicalTrials.gov with a local sponsor or participating site.',
-    dataset: 'Research datasets from Triangle groups, linked to the repository that holds them.',
+    project: 'Research software with a Triangle institutional connection, linked to its code or archived deposit.',
+    lab: 'Research laboratories and centers at Triangle institutions, linked to their official pages.',
+    study: 'ClinicalTrials.gov studies with a Triangle site or lead sponsor. Each record shows site and sponsorship evidence separately.',
+    dataset: 'Research data packages with a documented Triangle connection. Access terms vary by repository.',
     'regional-data': 'Public health data from agencies and organizations covering Orange, Durham, and Wake counties.',
   };
+  const first = (current - 1) * pageSize + 1;
+  const range = items.length ? `Showing ${number(first)}–${number(first + items.length - 1)} of ${number(total)}` : 'No listings yet';
+  const pageUrl = value => value === 1 ? kind.path : `${kind.path}?page=${value}`;
+  // Research and regional datasets share one Datasets section, as on The Valley Desk.
+  const data = group === 'dataset' || group === 'regional-data';
+  const heading = data ? 'Datasets' : kind.name;
+  const tally = id => `<a href="${kinds[id].path}"${id === group ? ' aria-current="page"' : ''}><b>${number(ctx.curatedCounts[id] ?? 0)}</b> ${kinds[id].name.toLowerCase()}</a>`;
+  const ledger = data ? `<p class="ledger">${tally('dataset')} and ${tally('regional-data')}</p>` : '';
+  const commons = data ? `<p class="page-note">Explore the <a href="/discover/data/commons/">regional data commons</a> · <a href="/discover/data/commons/?view=observations">Health measures</a> · <a href="/discover/data/commons/?view=places">Service sites</a> · <a href="/discover/data/commons/?view=finances">Hospital finance</a></p>` : '';
   return page({
-    title: kind.name, path: kind.path, section: group, searchCount: ctx.total,
+    title: current === 1 ? kind.name : `${kind.name} · Page ${number(current)}`, path: kind.path, section: data ? 'dataset' : group, searchCount: ctx.total,
     description: intros[group],
-    body: `<div class="frame directory">
-      <header class="page-head"><p class="eyebrow">Curated listings</p><h1>${kind.name}</h1><p class="lede">${intros[group]}</p>
-      <p class="page-note">${plural(items.length, 'listing')} · This collection is hand-curated and growing. <a href="${repository}/issues/new?title=${encodeURIComponent(`Suggest a ${kind.singular.toLowerCase()}`)}">Suggest one</a>.</p></header>
+    body: `<div class="frame directory listing">
+      <header class="page-head"><nav class="crumbs" aria-label="Breadcrumb"><a href="${worksPath}">Directory</a></nav><h1>${heading}</h1><p class="lede">${data ? 'Browse datasets made by Triangle researchers and public datasets about the region.' : intros[group]}</p>${commons}</header>
+      <div class="results-bar">${ledger}<p id="result-count">${range} · <a href="${escape(searchUrl({ group }))}">Search ${kind.name.toLowerCase()}</a></p></div>
       ${workList(items, ctx, { level: 2 })}
+      ${pagination(current, pages, pageUrl)}
     </div>`,
   });
 }
@@ -799,7 +830,7 @@ export function dataPage(ctx) {
   <h2>Archive manifest</h2>
   <dl class="facts">${rows.map(([label, value]) => `<div><dt>${label}</dt><dd>${value}</dd></div>`).join('')}</dl>
   <h2>Regional data</h2>
-  <p>Public datasets covering the three counties are listed under <a href="${kinds['regional-data'].path}">Regional datasets</a>.</p>`, 'data');
+  <p>Query measures, service sites, and hospital finances in the <a href="/discover/data/commons/">Data Commons</a>. Browse <a href="/discover/data/commons/?view=filings">hospital filings</a> by campus, license, Medicare provider, or system. See also the <a href="${kinds['regional-data'].path}">regional dataset directory</a>.</p>`, 'data');
 }
 
 export function methodologyPage(ctx) {
@@ -809,14 +840,14 @@ export function methodologyPage(ctx) {
   <h2>What is included</h2>
   <ul>
     <li><strong>Publications</strong> first indexed by Europe PMC from ${formatDate(manifest.first_index_coverage_from)} through ${formatDate(manifest.first_index_coverage_through)}, where an author affiliation names a Triangle institution. Each yearly cohort was audited with an independent sample of ${manifest.independent_audit_sample_per_cohort} records.</li>
-    <li><strong>Software projects</strong> link to their code and have a Triangle institutional connection.</li>
+    <li><strong>Software projects</strong> link to their code and have a Triangle institutional connection. <strong>Labs and centers</strong> link to first-party research pages.</li>
     <li><strong>Clinical studies</strong> link to ClinicalTrials.gov and have a local sponsor or participating site.</li>
     <li><strong>Datasets</strong> link to the repository that holds them. Regional datasets cover at least one of the three counties.</li>
   </ul>
   <h2 id="labels">Verified and Listed</h2>
-  <p><strong>Verified</strong> works have an author affiliation that names an institution with a sourced site in Orange, Durham, or Wake County, so they count toward that county. <strong>Listed</strong> works name a Triangle institution but no county-level site could be confirmed for that affiliation. They appear in search and on institution pages, but not in county counts.</p>
+  <p><strong>Verified</strong> publications have an author affiliation that names an institution with a sourced site in one of the three counties. <strong>Listed</strong> publications have a Triangle affiliation with county-level evidence still pending. Directory listings identify their own evidence, including software affiliation, dataset repository attribution, and study sites or sponsorship.</p>
   <h2>Counting</h2>
-  <p>A work can belong to several institutions, topics, and counties, so totals across a list add up to more than the number of works. Institution counts include works credited to their schools, centers, and sites. Cross-county works are tied to two or more counties through their authors’ affiliations.</p>
+  <p>A work can belong to several institutions, topics, and counties, so totals across a list add up to more than the number of works. Institution counts include works credited to their schools, centers, and sites. Cross-county works have evidence for at least two counties. Clinical study counts use named sites, and sponsor affiliations are shown separately on the study page.</p>
   <h2>Topics and subjects</h2>
   <p>Each publication has one topic assigned in the archive. Subject headings are the Medical Subject Headings and keywords on the Europe PMC record. Profiles leave out general headings such as age groups, sex, and study design.</p>
   <h2>Search</h2>
