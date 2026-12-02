@@ -1,128 +1,269 @@
-import { createHash } from 'node:crypto';
-import { cp, mkdir, readFile, writeFile } from 'node:fs/promises';
-import { dirname, join } from 'node:path';
+// Build The Triangle Desk for Cloudflare.
+//
+// Produces two things:
+//   dist/       static assets served by the Worker's ASSETS binding
+//   build/d1/   ordered SQL files that load the directory into D1
+//
+// Pages are rendered per request by worker/index.mjs from the D1 data.
+
+import { cp, copyFile, mkdir, readFile, rm, writeFile } from 'node:fs/promises';
+import { join } from 'node:path';
 import { fileURLToPath } from 'node:url';
-import { catalogDate, counties, institutions, kinds, topics } from '../src/catalog.mjs';
-import { escape, facetPath, home, listing, prose, record, recordPath, worksPath } from '../src/render.mjs';
+import { catalogDate, counties, kinds, topics } from '../src/catalog.mjs';
+import { horizonLayers, monthRange, number } from '../src/charts.mjs';
+import {
+  adaptListings, byNewest, countyCombinations, countyIds, familyPairs, loadInstitutions, loadPublications, monthKey, profile, similarity,
+} from '../src/data.mjs';
+import { card, packProfile, specificInstitutions, workPath } from '../src/render.mjs';
+import { loadStudies } from '../src/studies.mjs';
+import { attachRecordLinks } from '../src/record-links.mjs';
+import { buildCommons } from './build-commons.mjs';
 
+const started = Date.now();
 const project = fileURLToPath(new URL('../', import.meta.url));
-const out = join(project, 'dist');
-const readSource = async file => JSON.parse(await readFile(join(project, 'src', file), 'utf8'));
+const dist = join(project, 'dist');
+const sqlDir = join(project, 'build', 'd1');
+const readJson = async file => JSON.parse(await readFile(join(project, file), 'utf8'));
+const log = message => console.log(`${((Date.now() - started) / 1000).toFixed(1).padStart(5)}s  ${message}`);
 
-const [sourceRecords, map] = await Promise.all([readSource('records.json'), readSource('county-map.json')]);
-const counts = {
-  kind: Object.fromEntries(Object.keys(kinds).map(id => [id, 0])),
-  institution: Object.fromEntries(Object.keys(institutions).map(id => [id, 0])),
-  topic: Object.fromEntries(Object.keys(topics).map(id => [id, 0])),
-  county: Object.fromEntries(Object.keys(counties).map(id => [id, 0])),
+// Static assets ------------------------------------------------------------------------
+
+await rm(dist, { recursive: true, force: true });
+await mkdir(join(dist, 'api'), { recursive: true });
+await cp(join(project, 'src', 'assets'), join(dist, 'assets'), { recursive: true });
+await Promise.all([
+  ...Object.entries(horizonLayers()).map(([name, svg]) => writeFile(join(dist, 'assets', `horizon-${name}.svg`), svg)),
+  ...['publications.jsonl.gz', 'publications.schema.json', 'publication-institutions.json', 'publications-manifest.json'].map(file =>
+    copyFile(join(project, 'data', file), join(dist, 'api', file))),
+]);
+await buildCommons(dist);
+log('Wrote static assets and commons projections to dist/');
+
+// Load ------------------------------------------------------------------------
+
+const [manifest, map, seed, software, labs, datasets, recordLinks] = await Promise.all([
+  readJson('data/publications-manifest.json'), readJson('src/county-map.json'), readJson('src/records.json'),
+  readJson('data/software-listings.json'), readJson('data/lab-listings.json'), readJson('data/dataset-listings.json'),
+  readJson('data/record-links.json'),
+]);
+const institutions = await loadInstitutions(join(project, 'data/publication-institutions.json'));
+const publications = await loadPublications(join(project, 'data/publications.jsonl.gz'), institutions);
+if (publications.length !== manifest.records) throw new Error(`Archive has ${publications.length} records; manifest says ${manifest.records}`);
+const studies = await loadStudies(join(project, 'data/clinical-studies.jsonl.gz'), institutions, seed);
+const curated = adaptListings([...seed, ...software, ...labs, ...datasets], institutions).filter(item => item.group !== 'study');
+const listings = [...curated, ...studies];
+const all = [...publications, ...listings];
+if (new Set(all.map(item => item.id)).size !== all.length) throw new Error('Duplicate directory record ID');
+const links = attachRecordLinks(all, recordLinks);
+log(`Linked ${number(links.internal)} local pairs and ${number(links.external)} source records`);
+log(`Loaded ${number(publications.length)} publications, ${number(studies.length)} studies and ${number(curated.length)} curated listings`);
+
+// Site-wide figures -------------------------------------------------------------
+
+const stats = profile(publications, institutions, { limit: 16 });
+const allStats = profile(all, institutions);
+const familyCounts = new Map(allStats.roots);
+const unitCounts = new Map(allStats.units);
+const roots = Object.values(institutions).filter(item => !item.parent).map(item => item.id);
+const families = roots.filter(id => familyCounts.get(id)).sort((a, b) => familyCounts.get(b) - familyCounts.get(a) || a.localeCompare(b));
+const curatedCounts = Object.fromEntries(Object.keys(kinds).filter(id => id !== 'publication')
+  .map(id => [id, listings.filter(item => item.group === id).length]));
+const chartRange = { from: manifest.first_index_coverage_from.slice(0, 7), to: manifest.first_index_coverage_through.slice(0, 7) };
+const inRange = new Set(monthRange(chartRange.from, chartRange.to));
+const published = all.filter(item => item.date && item.date <= catalogDate).sort(byNewest);
+const year = catalogDate.slice(0, 4);
+const combos = countyCombinations(all);
+const countyTotals = Object.fromEntries(allStats.counties);
+
+const groups = { institution: new Map(), topic: new Map(), county: new Map() };
+const add = (facet, key, item) => {
+  if (!groups[facet].has(key)) groups[facet].set(key, []);
+  groups[facet].get(key).push(item);
+};
+for (const item of all) {
+  for (const id of item.institutions) add('institution', id, item);
+  for (const id of item.topics ?? [item.topic]) add('topic', id, item);
+  for (const id of item.counties) add('county', id, item);
+}
+const matrixFamilies = stats.roots.slice(0, 9).map(([id]) => id);
+const topicShares = Object.keys(topics).map(id => {
+  const list = (groups.topic.get(id) ?? []).filter(item => item.counties.length);
+  return { id, share: list.filter(item => item.counties.length > 1).length / (list.length || 1) };
+}).sort((a, b) => b.share - a.share);
+
+const site = {
+  edition: catalogDate,
+  total: all.length,
+  publicationCount: publications.length,
+  stats: packProfile(stats),
+  families,
+  familyCounts: [...familyCounts],
+  unitCounts: [...unitCounts],
+  familyCount: families.length,
+  unitCount: [...unitCounts.keys()].filter(id => institutions[id].parent).length,
+  venueCount: new Set(publications.map(item => item.venue).filter(Boolean)).size,
+  curatedCounts,
+  countyTotals,
+  combos: [...combos],
+  chartRange,
+  chartMonths: inRange.size,
+  outsideRange: publications.filter(item => !inRange.has(monthKey(item.date))).length,
+  coverage: chartRange,
+  latest: published.slice(0, 80).map(card),
+  yearTerms: profile(publications.filter(item => item.date?.startsWith(year)), institutions, { limit: 14 }).terms,
+  manifest,
+  mapSource: map.source,
+};
+const connections = {
+  families: matrixFamilies,
+  matrix: [...familyPairs(publications, institutions, matrixFamilies)],
+  topicShares,
+  bridging: published.filter(item => item.counties.length === 3).slice(0, 10).map(card),
 };
 
-function assert(ok, message) {
-  if (!ok) throw new Error(message);
+// Facet counts for the unfiltered search page, which would otherwise scan
+// every row on each visit.
+function tally(list, pick, limit) {
+  const counts = new Map();
+  for (const item of list) for (const value of [pick(item)].flat()) if (value !== null && value !== undefined) counts.set(value, (counts.get(value) ?? 0) + 1);
+  const rows = [...counts].sort((a, b) => b[1] - a[1] || String(a[0]).localeCompare(String(b[0])));
+  return limit ? rows.slice(0, limit) : rows;
 }
+const facetYears = ['2026', '2025', '2024', '2023'];
+const facetsAll = {
+  total: all.length,
+  formats: tally(all, item => item.format),
+  topics: tally(all, item => item.topics ?? [item.topic]),
+  counties: countyIds.map(id => [id, all.filter(item => item.counties.includes(id)).length]),
+  multi: all.filter(item => item.counties.length > 1).length,
+  years: tally(all, item => (facetYears.includes(item.date?.slice(0, 4)) ? item.date.slice(0, 4) : 'earlier')),
+  open: all.filter(item => item.openAccess).length,
+  verified: all.filter(item => item.verified).length,
+  institutions: tally(all, item => item.institutions, 40),
+  venues: tally(all, item => item.venue ?? item.publisher ?? null, 6),
+  terms: tally(all, item => item.terms, 40),
+};
 
-const ids = new Set(sourceRecords.map(item => item.id));
-assert(ids.size === sourceRecords.length, 'Record IDs must be unique');
-const records = sourceRecords.map(item => {
-  assert(/^[a-z0-9]+(?:-[a-z0-9]+)*$/.test(item.id), `Invalid record ID: ${item.id}`);
-  assert(Object.hasOwn(kinds, item.kind) && item.title && item.publisher, `Missing record metadata: ${item.id}`);
-  assert(new URL(item.source).protocol === 'https:', `Invalid source: ${item.id}`);
-  assert(!item.evidence || new URL(item.evidence).protocol === 'https:', `Invalid evidence: ${item.id}`);
-  assert(!item.date || (/^\d{4}(?:-\d{2}-\d{2})?$/.test(item.date) && !Number.isNaN(Date.parse(item.date))), `Invalid date: ${item.id}`);
-  assert(item.related?.every(id => ids.has(id) && id !== item.id) ?? true, `Invalid related record: ${item.id}`);
-  assert(item.institutions?.length && item.institutions.every(id => Object.hasOwn(institutions, id)), `Missing institution: ${item.id}`);
-  assert(item.topics?.length && item.topics.every(id => Object.hasOwn(topics, id)), `Missing topic: ${item.id}`);
-  const localCounties = item.coverage ?? item.institutions.map(id => institutions[id].county).filter(Boolean);
-  assert(localCounties.length && localCounties.every(id => Object.hasOwn(counties, id)), `Missing county: ${item.id}`);
-  const uniqueCounties = [...new Set(localCounties)];
-  const fields = { kind: [item.kind], institution: item.institutions, topic: item.topics, county: uniqueCounties };
-  for (const [field, values] of Object.entries(fields)) {
-    for (const value of new Set(values)) counts[field][value]++;
-  }
-  return { ...item, counties: uniqueCounties };
-});
-
-const snapshot = { updated: catalogDate, counts, counties, institutions, kinds, topics, records };
-const byId = new Map(records.map(item => [item.id, item]));
-const sequence = [...records].sort((a, b) => (b.date ?? '').localeCompare(a.date ?? '') || a.title.localeCompare(b.title));
-const editionLabel = new Intl.DateTimeFormat('en-US', { dateStyle: 'long', timeZone: 'UTC' }).format(new Date(catalogDate));
-const html = new Map([['/', home(snapshot, map)]]);
-html.set(worksPath, listing({ path: worksPath, title: 'Search research', records, searchable: true }));
-html.set('/discover/new/', listing({
-  path: '/discover/new/',
-  title: 'What’s new',
-  intro: `Catalog edition published ${editionLabel}. Listings are ordered by the date on their source record, when available.`,
-  records: sequence,
-}));
-
-for (const [id, kind] of Object.entries(kinds)) {
-  html.set(kind.path, listing({ path: kind.path, title: kind.name, facet: { kind: id }, records: sequence.filter(item => item.kind === id) }));
-}
-for (const [id, county] of Object.entries(counties)) {
-  const path = facetPath('county', id);
-  html.set(path, listing({ path, title: `${county.name} County`, intro: county.place, facet: { county: id }, records: sequence.filter(item => item.counties.includes(id)) }));
-}
-for (const [id, institution] of Object.entries(institutions)) {
-  const path = facetPath('institution', id);
-  html.set(path, listing({ path, title: institution.name, website: institution.url, facet: { institution: id }, records: sequence.filter(item => item.institutions.includes(id)) }));
-}
-for (const [id, name] of Object.entries(topics)) {
-  const path = facetPath('topic', id);
-  const matching = sequence.filter(item => item.topics.includes(id));
-  if (matching.length) html.set(path, listing({ path, title: name, facet: { topic: id }, records: matching }));
-}
-for (const item of records) html.set(recordPath(item.id), record(item, byId));
-
-html.set('/discover/data/', prose('/discover/data/', 'Data', 'Research datasets and public data for the Triangle.', `
-  <p>Find datasets from Triangle research groups and public health data covering Wake, Durham, and Orange counties.</p>
-  <ul class="data-links">
-    <li><a href="${kinds.dataset.path}">Research datasets</a> <span>${counts.kind.dataset} ${counts.kind.dataset === 1 ? 'listing' : 'listings'}</span></li>
-    <li><a href="${kinds['regional-data'].path}">Regional datasets</a> <span>${counts.kind['regional-data']} listings</span></li>
-  </ul>
-  <p><a href="/api/catalog.json">Download the catalog as JSON</a></p>`));
-
-const mapSource = escape(map.source);
-html.set('/discover/methodology/', prose('/discover/methodology/', 'About The Triangle Desk', 'Scope and sources for the Triangle research directory.', `
-  <p>The Triangle Desk indexes health research connected to Raleigh, Durham, Chapel Hill, and Research Triangle Park. This first catalog covers Wake, Durham, and Orange counties.</p>
-  <h2>How listings enter the catalog</h2>
-  <ul>
-    <li>Publications have a Triangle author affiliation in the publisher or PubMed record.</li>
-    <li>Software projects link to their code and have a Triangle institutional connection.</li>
-    <li>Clinical studies link to ClinicalTrials.gov and have a local sponsor or participating site.</li>
-    <li>Research datasets link to the repository. Regional datasets link to the public agency or organization responsible for the data and cover at least one of the three counties.</li>
-  </ul>
-  <p>Counts describe this curated catalog. A listing may appear under several institutions, topics, or counties. County pages group research by local institutional connections and regional datasets by coverage. The county map uses <a href="${mapSource}">U.S. Census Bureau boundaries</a>.</p>
-  <h2 id="data">Data and API</h2>
-  <p><a href="/api/catalog.json">Catalog JSON</a> contains records, source URLs, and counts by type, topic, institution, and county. The <a href="/discover/updates.xml">Atom feed</a> lists the current catalog entries. The catalog is updated when a new edition is built.</p>`));
-html.set('/404.html', prose('/404.html', 'Page not found', 'The requested page could not be found.', `
-  <p><a href="/">Return to The Triangle Desk</a> or <a href="${worksPath}">search the catalog</a>.</p>`));
-
-async function emit(path, content) {
-  const target = join(out, path.endsWith('/') ? `${path}index.html` : path);
-  await mkdir(dirname(target), { recursive: true });
-  await writeFile(target, content);
-}
-
-function entryId(id) {
-  const uuid = createHash('sha256').update(`the-triangle-desk:${id}`).digest('hex').slice(0, 32);
-  return `urn:uuid:${uuid.slice(0, 8)}-${uuid.slice(8, 12)}-8${uuid.slice(13, 16)}-8${uuid.slice(17, 20)}-${uuid.slice(20)}`;
-}
-const updated = `${catalogDate}T00:00:00Z`;
-const feed = `<?xml version="1.0" encoding="UTF-8"?>
-<feed xmlns="http://www.w3.org/2005/Atom">
-  <title>The Triangle Desk</title>
-  <id>${entryId('feed')}</id>
-  <updated>${updated}</updated>
-  <author><name>The Triangle Desk</name></author>
-  <link href="/discover/updates.xml" rel="self"/>
-  <link href="/"/>
-  ${sequence.map(item => `<entry><title>${escape(item.title)}</title><id>${entryId(item.id)}</id><updated>${updated}</updated><link href="${recordPath(item.id)}"/><category term="${item.kind}"/></entry>`).join('\n  ')}
-</feed>\n`;
-
-await Promise.all([
-  ...Array.from(html, ([path, content]) => emit(path, content)),
-  emit('/api/catalog.json', JSON.stringify(snapshot, null, 2) + '\n'),
-  emit('/discover/updates.xml', feed),
-  cp(join(project, 'src', 'assets'), join(out, 'assets'), { recursive: true }),
+const summaries = new Map([
+  ['site', site],
+  ['institutions', institutions],
+  ['connections', connections],
+  ['facets:all', facetsAll],
+  ['profile:publications', packProfile(stats)],
 ]);
-console.log(`Built ${html.size} pages with ${records.length} source-linked listings.`);
+for (const id of Object.keys(institutions)) summaries.set(`profile:institution:${id}`, packProfile(profile(groups.institution.get(id) ?? [], institutions)));
+for (const id of Object.keys(topics)) summaries.set(`profile:topic:${id}`, packProfile(profile(groups.topic.get(id) ?? [], institutions)));
+for (const id of Object.keys(counties)) summaries.set(`profile:county:${id}`, packProfile(profile(groups.county.get(id) ?? [], institutions)));
+log(`Computed ${summaries.size} summaries`);
+
+// Related research ----------------------------------------------------------------
+
+const related = similarity(publications);
+const primaryOf = item => specificInstitutions(item.institutions, institutions).sort((a, b) => (unitCounts.get(a) ?? 0) - (unitCounts.get(b) ?? 0))[0];
+const lanes = new Map();
+publications.forEach((item, index) => {
+  const key = `${primaryOf(item)}|${item.topic}`;
+  if (!lanes.has(key)) lanes.set(key, []);
+  lanes.get(key).push(index);
+});
+for (const lane of lanes.values()) lane.sort((a, b) => byNewest(publications[a], publications[b]));
+log('Computed similar research');
+
+// SQL -------------------------------------------------------------------------------
+
+const sql = value => {
+  if (value === null || value === undefined) return 'NULL';
+  if (typeof value === 'number') return String(value);
+  if (typeof value === 'boolean') return value ? '1' : '0';
+  return `'${String(value).replace(/'/g, "''")}'`;
+};
+const files = [];
+let buffer = [];
+let bufferSize = 0;
+let fileIndex = 0;
+async function flushFile() {
+  if (!buffer.length) return;
+  const name = `${String(fileIndex++).padStart(3, '0')}.sql`;
+  await writeFile(join(sqlDir, name), buffer.join('\n') + '\n');
+  files.push(name);
+  buffer = [];
+  bufferSize = 0;
+}
+async function statement(text) {
+  buffer.push(text);
+  bufferSize += text.length;
+  if (bufferSize > 30_000_000) await flushFile();
+}
+// D1 caps a single statement at 100 KB, so rows are inserted in small batches.
+async function insertRows(table, columns, rows) {
+  const head = `INSERT INTO ${table} (${columns.join(', ')}) VALUES `;
+  const headSize = Buffer.byteLength(head);
+  let batch = [];
+  let size = headSize;
+  for (const row of rows) {
+    const tuple = `(${row.map(sql).join(',')})`;
+    const tupleSize = Buffer.byteLength(tuple);
+    if (tupleSize + headSize > 99_000) throw new Error(`Row too large for one D1 statement in ${table}`);
+    if (batch.length && size + tupleSize > 90_000) {
+      await statement(`${head}${batch.join(',')};`);
+      batch = [];
+      size = headSize;
+    }
+    batch.push(tuple);
+    size += tupleSize + 1;
+  }
+  if (batch.length) await statement(`${head}${batch.join(',')};`);
+}
+
+await rm(sqlDir, { recursive: true, force: true });
+await mkdir(sqlDir, { recursive: true });
+await statement([
+  "INSERT INTO works_fts(works_fts) VALUES('delete-all');",
+  'DELETE FROM work_terms;', 'DELETE FROM work_topics;', 'DELETE FROM work_institutions;', 'DELETE FROM works;', 'DELETE FROM summaries;',
+].join('\n'));
+
+const rowId = new Map(all.map((item, index) => [item, index + 1]));
+const indexOf = new Map(publications.map((item, index) => [item, index]));
+function* workRows() {
+  for (const item of all) {
+    let relatedJson = null;
+    if (!item.curated) {
+      const index = indexOf.get(item);
+      const similar = related[index];
+      const skip = new Set([index, ...similar]);
+      const more = (lanes.get(`${primaryOf(item)}|${item.topic}`) ?? []).filter(other => !skip.has(other)).slice(0, 4);
+      relatedJson = JSON.stringify({ similar: similar.map(other => other + 1), more: more.map(other => other + 1) });
+    } else if (item.related?.length) {
+      relatedJson = JSON.stringify({ curated: item.related });
+    }
+    yield [
+      rowId.get(item), item.id, item.slug, workPath(item), item.group, item.format, item.topic, item.title, item.date ?? null, item.date?.slice(0, 4) ?? null,
+      item.venue ?? item.publisher ?? null, item.openAccess ? 1 : 0, item.verified ? 1 : 0, item.retracted ? 1 : 0,
+      item.counties.reduce((mask, county) => mask | (1 << countyIds.indexOf(county)), 0), item.counties.length,
+      item.added ?? catalogDate, item.checked ?? catalogDate, JSON.stringify(card(item)), JSON.stringify(item), relatedJson,
+    ];
+  }
+}
+await insertRows('works', ['id', 'key', 'slug', 'path', 'grp', 'format', 'topic', 'title', 'date', 'year', 'venue', 'oa', 'verified', 'retracted',
+  'county_mask', 'county_count', 'added', 'checked', 'card', 'doc', 'related'], workRows());
+await insertRows('work_institutions', ['institution', 'work_id'], all.flatMap(item => item.institutions.map(id => [id, rowId.get(item)])));
+await insertRows('work_topics', ['topic', 'work_id'], all.flatMap(item => (item.topics ?? [item.topic]).map(id => [id, rowId.get(item)])));
+await insertRows('work_terms', ['term', 'work_id'], all.flatMap(item => [...new Set(item.terms)].map(term => [term, rowId.get(item)])));
+await insertRows('works_fts', ['rowid', 'title', 'terms', 'venue', 'people', 'places'], all.map(item => [
+  rowId.get(item),
+  item.title,
+  [item.identifier, ...item.terms, ...(item.study?.conditions ?? [])].filter(Boolean).join(' · '),
+  item.venue ?? item.publisher ?? '',
+  [...(item.authors ?? []).map(author => author.name), item.study?.reportedLeadSponsor].filter(Boolean).join(' · '),
+  [...item.institutions.flatMap(id => [institutions[id].name, institutions[id].short]), ...item.counties.flatMap(id => [`${counties[id].name} County`, counties[id].city])].join(' · '),
+]));
+// Summaries can exceed one statement, so each is stored in ordered parts.
+await insertRows('summaries', ['key', 'json'], [...summaries].flatMap(([key, value]) => {
+  const text = JSON.stringify(value);
+  const parts = [];
+  for (let start = 0, part = 0; start < text.length; start += 60_000, part++) parts.push([`${key}#${String(part).padStart(3, '0')}`, text.slice(start, start + 60_000)]);
+  return parts;
+}));
+await flushFile();
+await writeFile(join(sqlDir, 'manifest.json'), JSON.stringify({ edition: catalogDate, works: all.length, files }, null, 2) + '\n');
+log(`Wrote ${files.length} D1 load files to build/d1/`);

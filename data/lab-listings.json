@@ -1,0 +1,2718 @@
+[
+  {
+    "id": "lab-abl-bme-unc-edu",
+    "kind": "lab",
+    "title": "UNC Applied Biomechanics Laboratory",
+    "institutions": [
+      "unc"
+    ],
+    "topics": [
+      "rehabilitation"
+    ],
+    "source": "https://abl.bme.unc.edu/",
+    "evidence": "https://abl.bme.unc.edu/",
+    "publisher": "The University of North Carolina at Chapel Hill"
+  },
+  {
+    "id": "lab-almost-matching-exactly-github-io",
+    "kind": "lab",
+    "title": "Almost Matching Exactly Lab",
+    "institutions": [
+      "duke"
+    ],
+    "topics": [
+      "research-data"
+    ],
+    "source": "https://almost-matching-exactly.github.io/",
+    "evidence": "https://almost-matching-exactly.github.io/",
+    "publisher": "Duke University"
+  },
+  {
+    "id": "lab-anesthesiology-duke-edu-research-acker-lab",
+    "kind": "lab",
+    "title": "Anesthesiology, Cognitive Neuroscience, and Engineering Research (ACkER) Laboratory",
+    "institutions": [
+      "duke"
+    ],
+    "topics": [
+      "neuroscience"
+    ],
+    "source": "https://anesthesiology.duke.edu/research/acker-lab",
+    "evidence": "https://www.neuro.duke.edu/research/faculty-labs",
+    "publisher": "Duke University"
+  },
+  {
+    "id": "lab-brunklab-org",
+    "kind": "lab",
+    "title": "Brunk Lab",
+    "institutions": [
+      "unc"
+    ],
+    "topics": [
+      "biomedical-sciences"
+    ],
+    "source": "https://brunklab.org/",
+    "evidence": "https://brunklab.org/publications/",
+    "publisher": "The University of North Carolina at Chapel Hill"
+  },
+  {
+    "id": "lab-callahanlab-cvm-ncsu-edu",
+    "kind": "lab",
+    "title": "The Callahan Lab",
+    "institutions": [
+      "nc-state-cvm"
+    ],
+    "topics": [
+      "biomedical-sciences"
+    ],
+    "source": "https://callahanlab.cvm.ncsu.edu/",
+    "evidence": "https://callahanlab.cvm.ncsu.edu/software/",
+    "publisher": "NC State College of Veterinary Medicine"
+  },
+  {
+    "id": "lab-cdg-wordpress-ncsu-edu",
+    "kind": "lab",
+    "title": "Cardiovascular Dynamics Group",
+    "institutions": [
+      "nc-state"
+    ],
+    "topics": [
+      "biomedical-sciences"
+    ],
+    "source": "https://cdg.wordpress.ncsu.edu/",
+    "evidence": "https://cdg.wordpress.ncsu.edu/",
+    "publisher": "NC State University"
+  },
+  {
+    "id": "lab-chorylab-com",
+    "kind": "lab",
+    "title": "The Chory Lab @ Duke University",
+    "institutions": [
+      "duke"
+    ],
+    "topics": [
+      "biomedical-sciences"
+    ],
+    "source": "https://chorylab.com/",
+    "evidence": "https://chorylab.com/",
+    "publisher": "Duke University"
+  },
+  {
+    "id": "lab-comphealth-duke-edu",
+    "kind": "lab",
+    "title": "Center for Computational and Digital Health Innovation",
+    "institutions": [
+      "duke"
+    ],
+    "topics": [
+      "clinical-care"
+    ],
+    "source": "https://comphealth.duke.edu/",
+    "evidence": "https://comphealth.duke.edu/",
+    "publisher": "Duke University"
+  },
+  {
+    "id": "lab-compquantgen-github-io-index-html",
+    "kind": "lab",
+    "title": "Computational Quantitative Genetics Lab",
+    "institutions": [
+      "nc-state"
+    ],
+    "topics": [
+      "biomedical-sciences"
+    ],
+    "source": "https://compquantgen.github.io/index.html",
+    "evidence": "https://compquantgen.github.io/index.html",
+    "publisher": "NC State University"
+  },
+  {
+    "id": "lab-cvm-ncsu-edu-research-labs-clinical-sciences-canine-spinal-cord-injury",
+    "kind": "lab",
+    "title": "Canine Spinal Cord Injury",
+    "institutions": [
+      "nc-state-cvm"
+    ],
+    "topics": [
+      "biomedical-sciences"
+    ],
+    "source": "https://cvm.ncsu.edu/research/labs/clinical-sciences/canine-spinal-cord-injury/",
+    "evidence": "https://cvm.ncsu.edu/research/labs/",
+    "publisher": "NC State College of Veterinary Medicine"
+  },
+  {
+    "id": "lab-cvm-ncsu-edu-research-labs-clinical-sciences-companion-animal-epilepsy",
+    "kind": "lab",
+    "title": "Companion Animal Epilepsy",
+    "institutions": [
+      "nc-state-cvm"
+    ],
+    "topics": [
+      "biomedical-sciences"
+    ],
+    "source": "https://cvm.ncsu.edu/research/labs/clinical-sciences/companion-animal-epilepsy/",
+    "evidence": "https://cvm.ncsu.edu/research/labs/",
+    "publisher": "NC State College of Veterinary Medicine"
+  },
+  {
+    "id": "lab-cvm-ncsu-edu-research-labs-clinical-sciences-intestinal-pathogens-research",
+    "kind": "lab",
+    "title": "Intestinal Pathogens Research",
+    "institutions": [
+      "nc-state-cvm"
+    ],
+    "topics": [
+      "biomedical-sciences"
+    ],
+    "source": "https://cvm.ncsu.edu/research/labs/clinical-sciences/intestinal-pathogens-research/",
+    "evidence": "https://cvm.ncsu.edu/research/labs/",
+    "publisher": "NC State College of Veterinary Medicine"
+  },
+  {
+    "id": "lab-cvm-ncsu-edu-research-labs-clinical-sciences-intestinal-regenerative-medicine",
+    "kind": "lab",
+    "title": "Intestinal Regenerative Medicine",
+    "institutions": [
+      "nc-state-cvm"
+    ],
+    "topics": [
+      "biomedical-sciences"
+    ],
+    "source": "https://cvm.ncsu.edu/research/labs/clinical-sciences/intestinal-regenerative-medicine/",
+    "evidence": "https://cvm.ncsu.edu/research/labs/",
+    "publisher": "NC State College of Veterinary Medicine"
+  },
+  {
+    "id": "lab-cvm-ncsu-edu-research-labs-clinical-sciences-intracellular-pathogens-research-lab",
+    "kind": "lab",
+    "title": "Intracellular Pathogens Research Laboratory (IPRL)",
+    "institutions": [
+      "nc-state-cvm"
+    ],
+    "topics": [
+      "biomedical-sciences"
+    ],
+    "source": "https://cvm.ncsu.edu/research/labs/clinical-sciences/intracellular-pathogens-research-lab/",
+    "evidence": "https://cvm.ncsu.edu/research/labs/",
+    "publisher": "NC State College of Veterinary Medicine"
+  },
+  {
+    "id": "lab-cvm-ncsu-edu-research-labs-clinical-sciences-k9feline-oncology-diagnostic",
+    "kind": "lab",
+    "title": "K9/Feline Oncology Diagnostic Lab",
+    "institutions": [
+      "nc-state-cvm"
+    ],
+    "topics": [
+      "biomedical-sciences"
+    ],
+    "source": "https://cvm.ncsu.edu/research/labs/clinical-sciences/k9feline-oncology-diagnostic/",
+    "evidence": "https://cvm.ncsu.edu/research/labs/",
+    "publisher": "NC State College of Veterinary Medicine"
+  },
+  {
+    "id": "lab-cvm-ncsu-edu-research-labs-clinical-sciences-leukocyte-biology",
+    "kind": "lab",
+    "title": "Leukocyte Biology",
+    "institutions": [
+      "nc-state-cvm"
+    ],
+    "topics": [
+      "biomedical-sciences"
+    ],
+    "source": "https://cvm.ncsu.edu/research/labs/clinical-sciences/leukocyte-biology/",
+    "evidence": "https://cvm.ncsu.edu/research/labs/",
+    "publisher": "NC State College of Veterinary Medicine"
+  },
+  {
+    "id": "lab-cvm-ncsu-edu-research-labs-clinical-sciences-pharmacology-analysis",
+    "kind": "lab",
+    "title": "Clinical Pharmacology Laboratory",
+    "institutions": [
+      "nc-state-cvm"
+    ],
+    "topics": [
+      "biomedical-sciences"
+    ],
+    "source": "https://cvm.ncsu.edu/research/labs/clinical-sciences/pharmacology-analysis/",
+    "evidence": "https://cvm.ncsu.edu/research/labs/",
+    "publisher": "NC State College of Veterinary Medicine"
+  },
+  {
+    "id": "lab-cvm-ncsu-edu-research-labs-clinical-sciences-tfoetus",
+    "kind": "lab",
+    "title": "Tritrichomonas Diagnostic Laboratory",
+    "institutions": [
+      "nc-state-cvm"
+    ],
+    "topics": [
+      "biomedical-sciences"
+    ],
+    "source": "https://cvm.ncsu.edu/research/labs/clinical-sciences/tfoetus/",
+    "evidence": "https://cvm.ncsu.edu/research/labs/",
+    "publisher": "NC State College of Veterinary Medicine"
+  },
+  {
+    "id": "lab-cvm-ncsu-edu-research-labs-clinical-sciences-vector-borne-disease",
+    "kind": "lab",
+    "title": "Vector Borne Disease Diagnostic Laboratory (VBDDL)",
+    "institutions": [
+      "nc-state-cvm"
+    ],
+    "topics": [
+      "biomedical-sciences"
+    ],
+    "source": "https://cvm.ncsu.edu/research/labs/clinical-sciences/vector-borne-disease/",
+    "evidence": "https://cvm.ncsu.edu/research/labs/",
+    "publisher": "NC State College of Veterinary Medicine"
+  },
+  {
+    "id": "lab-cvm-ncsu-edu-research-labs-clinical-sciences-zoological-oncology-and-therapeutics",
+    "kind": "lab",
+    "title": "Zoological Oncology and Therapeutics",
+    "institutions": [
+      "nc-state-cvm"
+    ],
+    "topics": [
+      "biomedical-sciences"
+    ],
+    "source": "https://cvm.ncsu.edu/research/labs/clinical-sciences/zoological-oncology-and-therapeutics/",
+    "evidence": "https://cvm.ncsu.edu/research/labs/",
+    "publisher": "NC State College of Veterinary Medicine"
+  },
+  {
+    "id": "lab-cvm-ncsu-edu-research-labs-population-health-and-pathobiology-clinical-pathology",
+    "kind": "lab",
+    "title": "Clinical Pathology",
+    "institutions": [
+      "nc-state-cvm"
+    ],
+    "topics": [
+      "biomedical-sciences"
+    ],
+    "source": "https://cvm.ncsu.edu/research/labs/population-health-and-pathobiology/clinical-pathology/",
+    "evidence": "https://cvm.ncsu.edu/research/labs/population-health-and-pathobiology/",
+    "publisher": "NC State College of Veterinary Medicine"
+  },
+  {
+    "id": "lab-cvm-ncsu-edu-research-labs-population-health-and-pathobiology-gastrointestinal-biology",
+    "kind": "lab",
+    "title": "Gnotobiotic Animal Core of the Center for Gastrointestinal Biology and Disease",
+    "institutions": [
+      "nc-state-cvm"
+    ],
+    "topics": [
+      "biomedical-sciences"
+    ],
+    "source": "https://cvm.ncsu.edu/research/labs/population-health-and-pathobiology/gastrointestinal-biology/",
+    "evidence": "https://cvm.ncsu.edu/research/labs/population-health-and-pathobiology/",
+    "publisher": "NC State College of Veterinary Medicine"
+  },
+  {
+    "id": "lab-cvm-ncsu-edu-research-labs-population-health-and-pathobiology-histology",
+    "kind": "lab",
+    "title": "Histology",
+    "institutions": [
+      "nc-state-cvm"
+    ],
+    "topics": [
+      "biomedical-sciences"
+    ],
+    "source": "https://cvm.ncsu.edu/research/labs/population-health-and-pathobiology/histology/",
+    "evidence": "https://cvm.ncsu.edu/research/labs/population-health-and-pathobiology/",
+    "publisher": "NC State College of Veterinary Medicine"
+  },
+  {
+    "id": "lab-cvm-ncsu-edu-research-labs-population-health-and-pathobiology-microbiology",
+    "kind": "lab",
+    "title": "Clinical Microbiology and Molecular Diagnostics",
+    "institutions": [
+      "nc-state-cvm"
+    ],
+    "topics": [
+      "biomedical-sciences"
+    ],
+    "source": "https://cvm.ncsu.edu/research/labs/population-health-and-pathobiology/microbiology/",
+    "evidence": "https://cvm.ncsu.edu/research/labs/population-health-and-pathobiology/",
+    "publisher": "NC State College of Veterinary Medicine"
+  },
+  {
+    "id": "lab-cvm-ncsu-edu-research-labs-population-health-and-pathobiology-poultry-tumor-diseases",
+    "kind": "lab",
+    "title": "Poultry Tumor Diseases",
+    "institutions": [
+      "nc-state-cvm"
+    ],
+    "topics": [
+      "biomedical-sciences"
+    ],
+    "source": "https://cvm.ncsu.edu/research/labs/population-health-and-pathobiology/poultry-tumor-diseases/",
+    "evidence": "https://cvm.ncsu.edu/research/labs/population-health-and-pathobiology/",
+    "publisher": "NC State College of Veterinary Medicine"
+  },
+  {
+    "id": "lab-dunn-pratt-duke-edu",
+    "kind": "lab",
+    "title": "BIG IDEAs Lab",
+    "institutions": [
+      "duke"
+    ],
+    "topics": [
+      "clinical-care"
+    ],
+    "source": "https://dunn.pratt.duke.edu/",
+    "evidence": "https://bme.duke.edu/impact/research/biomedical-computation/",
+    "publisher": "Duke University"
+  },
+  {
+    "id": "lab-haosu-robotics-github-io",
+    "kind": "lab",
+    "title": "Biomechatronics and Intelligent Robotics (BIRO) Lab",
+    "institutions": [
+      "nc-state"
+    ],
+    "topics": [
+      "rehabilitation"
+    ],
+    "source": "https://haosu-robotics.github.io/",
+    "evidence": "https://haosu-robotics.github.io/",
+    "publisher": "NC State University"
+  },
+  {
+    "id": "lab-hiphilab-org",
+    "kind": "lab",
+    "title": "High-Performance Human Interfacing Lab",
+    "institutions": [
+      "nc-state"
+    ],
+    "topics": [
+      "rehabilitation"
+    ],
+    "source": "https://hiphilab.org/",
+    "evidence": "https://hiphilab.org/",
+    "publisher": "NC State University"
+  },
+  {
+    "id": "lab-horstmeyer-pratt-duke-edu",
+    "kind": "lab",
+    "title": "Computational Optics Lab",
+    "institutions": [
+      "duke"
+    ],
+    "topics": [
+      "medical-imaging"
+    ],
+    "source": "https://horstmeyer.pratt.duke.edu/",
+    "evidence": "https://horstmeyer.pratt.duke.edu/",
+    "publisher": "Duke University"
+  },
+  {
+    "id": "lab-machado-lab-github-io",
+    "kind": "lab",
+    "title": "The Machado Lab",
+    "institutions": [
+      "nc-state-cvm"
+    ],
+    "topics": [
+      "public-health"
+    ],
+    "source": "https://machado-lab.github.io/",
+    "evidence": "https://machado-lab.github.io/",
+    "publisher": "NC State College of Veterinary Medicine"
+  },
+  {
+    "id": "lab-mattinglylab-wordpress-ncsu-edu",
+    "kind": "lab",
+    "title": "Mattingly Lab",
+    "institutions": [
+      "nc-state"
+    ],
+    "topics": [
+      "public-health"
+    ],
+    "source": "https://mattinglylab.wordpress.ncsu.edu/",
+    "evidence": "https://mattinglylab.wordpress.ncsu.edu/",
+    "publisher": "NC State University"
+  },
+  {
+    "id": "lab-medicine-duke-edu-coffman-lab",
+    "kind": "lab",
+    "title": "Coffman Lab",
+    "institutions": [
+      "duke-school-of-medicine"
+    ],
+    "topics": [
+      "biomedical-sciences"
+    ],
+    "source": "https://medicine.duke.edu/coffman-lab",
+    "evidence": "https://medicine.duke.edu/research/research-laboratories",
+    "publisher": "Duke University School of Medicine"
+  },
+  {
+    "id": "lab-medicine-duke-edu-crowley-lab",
+    "kind": "lab",
+    "title": "Crowley Lab",
+    "institutions": [
+      "duke-school-of-medicine"
+    ],
+    "topics": [
+      "biomedical-sciences"
+    ],
+    "source": "https://medicine.duke.edu/crowley-lab",
+    "evidence": "https://medicine.duke.edu/research/research-laboratories",
+    "publisher": "Duke University School of Medicine"
+  },
+  {
+    "id": "lab-medicine-duke-edu-divisions-cardiology-research-clinical-research-frederick-r-cobb-non-invasive-vascular-research-laboratory",
+    "kind": "lab",
+    "title": "Frederick R. Cobb Non-Invasive Vascular Research Laboratory",
+    "institutions": [
+      "duke-school-of-medicine"
+    ],
+    "topics": [
+      "biomedical-sciences"
+    ],
+    "source": "https://medicine.duke.edu/divisions/cardiology/research/clinical-research/frederick-r-cobb-non-invasive-vascular-research-laboratory",
+    "evidence": "https://medicine.duke.edu/research/research-laboratories",
+    "publisher": "Duke University School of Medicine"
+  },
+  {
+    "id": "lab-medicine-duke-edu-divisions-cardiology-research-institutes-and-labs-rajagopal-lab",
+    "kind": "lab",
+    "title": "Rajagopal Lab",
+    "institutions": [
+      "duke-school-of-medicine"
+    ],
+    "topics": [
+      "biomedical-sciences"
+    ],
+    "source": "https://medicine.duke.edu/divisions/cardiology/research/institutes-and-labs/rajagopal-lab",
+    "evidence": "https://medicine.duke.edu/research/research-laboratories",
+    "publisher": "Duke University School of Medicine"
+  },
+  {
+    "id": "lab-medicine-duke-edu-divisions-gastroenterology-research-clinical-research-duke-non-alcoholic-fatty-liver-disease-program-basic-research-lab",
+    "kind": "lab",
+    "title": "MASLD/NAFLD Research",
+    "institutions": [
+      "duke-school-of-medicine"
+    ],
+    "topics": [
+      "biomedical-sciences"
+    ],
+    "source": "https://medicine.duke.edu/divisions/gastroenterology/research/clinical-research/duke-non-alcoholic-fatty-liver-disease-program/basic-research-lab",
+    "evidence": "https://medicine.duke.edu/research/research-laboratories",
+    "publisher": "Duke University School of Medicine"
+  },
+  {
+    "id": "lab-medicine-duke-edu-divisions-hematologic-malignancies-and-cellular-therapy-research-institutes-and-labs-chao-lab",
+    "kind": "lab",
+    "title": "Chao Lab",
+    "institutions": [
+      "duke-school-of-medicine"
+    ],
+    "topics": [
+      "biomedical-sciences"
+    ],
+    "source": "https://medicine.duke.edu/divisions/hematologic-malignancies-and-cellular-therapy/research/institutes-and-labs/chao-lab",
+    "evidence": "https://medicine.duke.edu/research/research-laboratories",
+    "publisher": "Duke University School of Medicine"
+  },
+  {
+    "id": "lab-medicine-duke-edu-divisions-hematologic-malignancies-and-cellular-therapy-research-institutes-and-labs-chen-lab",
+    "kind": "lab",
+    "title": "Chen Lab",
+    "institutions": [
+      "duke-school-of-medicine"
+    ],
+    "topics": [
+      "biomedical-sciences"
+    ],
+    "source": "https://medicine.duke.edu/divisions/hematologic-malignancies-and-cellular-therapy/research/institutes-and-labs/chen-lab",
+    "evidence": "https://medicine.duke.edu/research/research-laboratories",
+    "publisher": "Duke University School of Medicine"
+  },
+  {
+    "id": "lab-medicine-duke-edu-divisions-hematologic-malignancies-and-cellular-therapy-research-institutes-and-labs-dave-lab",
+    "kind": "lab",
+    "title": "Dave Lab",
+    "institutions": [
+      "duke-school-of-medicine"
+    ],
+    "topics": [
+      "biomedical-sciences"
+    ],
+    "source": "https://medicine.duke.edu/divisions/hematologic-malignancies-and-cellular-therapy/research/institutes-and-labs/dave-lab",
+    "evidence": "https://medicine.duke.edu/research/research-laboratories",
+    "publisher": "Duke University School of Medicine"
+  },
+  {
+    "id": "lab-medicine-duke-edu-divisions-hematologic-malignancies-and-cellular-therapy-research-institutes-and-labs-doan-lab",
+    "kind": "lab",
+    "title": "Doan Lab",
+    "institutions": [
+      "duke-school-of-medicine"
+    ],
+    "topics": [
+      "biomedical-sciences"
+    ],
+    "source": "https://medicine.duke.edu/divisions/hematologic-malignancies-and-cellular-therapy/research/institutes-and-labs/doan-lab",
+    "evidence": "https://medicine.duke.edu/research/research-laboratories",
+    "publisher": "Duke University School of Medicine"
+  },
+  {
+    "id": "lab-medicine-duke-edu-divisions-hematologic-malignancies-and-cellular-therapy-research-institutes-and-labs-kang-lab",
+    "kind": "lab",
+    "title": "Kang Lab",
+    "institutions": [
+      "duke-school-of-medicine"
+    ],
+    "topics": [
+      "biomedical-sciences"
+    ],
+    "source": "https://medicine.duke.edu/divisions/hematologic-malignancies-and-cellular-therapy/research/institutes-and-labs/kang-lab",
+    "evidence": "https://medicine.duke.edu/research/research-laboratories",
+    "publisher": "Duke University School of Medicine"
+  },
+  {
+    "id": "lab-medicine-duke-edu-divisions-hematologic-malignancies-and-cellular-therapy-research-institutes-and-labs-racioppi-lab",
+    "kind": "lab",
+    "title": "Racioppi Lab",
+    "institutions": [
+      "duke-school-of-medicine"
+    ],
+    "topics": [
+      "biomedical-sciences"
+    ],
+    "source": "https://medicine.duke.edu/divisions/hematologic-malignancies-and-cellular-therapy/research/institutes-and-labs/racioppi-lab",
+    "evidence": "https://medicine.duke.edu/research/research-laboratories",
+    "publisher": "Duke University School of Medicine"
+  },
+  {
+    "id": "lab-medicine-duke-edu-divisions-hematologic-malignancies-and-cellular-therapy-research-institutes-and-labs-rein-lab",
+    "kind": "lab",
+    "title": "Rein Lab",
+    "institutions": [
+      "duke-school-of-medicine"
+    ],
+    "topics": [
+      "biomedical-sciences"
+    ],
+    "source": "https://medicine.duke.edu/divisions/hematologic-malignancies-and-cellular-therapy/research/institutes-and-labs/rein-lab",
+    "evidence": "https://medicine.duke.edu/research/research-laboratories?page=1",
+    "publisher": "Duke University School of Medicine"
+  },
+  {
+    "id": "lab-medicine-duke-edu-divisions-hematologic-malignancies-and-cellular-therapy-research-institutes-and-labs-sipkins-lab",
+    "kind": "lab",
+    "title": "Sipkins Lab",
+    "institutions": [
+      "duke-school-of-medicine"
+    ],
+    "topics": [
+      "biomedical-sciences"
+    ],
+    "source": "https://medicine.duke.edu/divisions/hematologic-malignancies-and-cellular-therapy/research/institutes-and-labs/sipkins-lab",
+    "evidence": "https://medicine.duke.edu/research/research-laboratories?page=1",
+    "publisher": "Duke University School of Medicine"
+  },
+  {
+    "id": "lab-medicine-duke-edu-divisions-infectious-diseases-research-institutes-and-labs-alspaugh-lab",
+    "kind": "lab",
+    "title": "Alspaugh Lab",
+    "institutions": [
+      "duke-school-of-medicine"
+    ],
+    "topics": [
+      "biomedical-sciences"
+    ],
+    "source": "https://medicine.duke.edu/divisions/infectious-diseases/research/institutes-and-labs/alspaugh-lab",
+    "evidence": "https://medicine.duke.edu/research/research-laboratories",
+    "publisher": "Duke University School of Medicine"
+  },
+  {
+    "id": "lab-medicine-duke-edu-divisions-infectious-diseases-research-institutes-and-labs-klotman-lab",
+    "kind": "lab",
+    "title": "Klotman Lab",
+    "institutions": [
+      "duke-school-of-medicine"
+    ],
+    "topics": [
+      "biomedical-sciences"
+    ],
+    "source": "https://medicine.duke.edu/divisions/infectious-diseases/research/institutes-and-labs/klotman-lab",
+    "evidence": "https://medicine.duke.edu/research/research-laboratories",
+    "publisher": "Duke University School of Medicine"
+  },
+  {
+    "id": "lab-medicine-duke-edu-divisions-nephrology-research-lin-lab",
+    "kind": "lab",
+    "title": "Lin Lab",
+    "institutions": [
+      "duke-school-of-medicine"
+    ],
+    "topics": [
+      "biomedical-sciences"
+    ],
+    "source": "https://medicine.duke.edu/divisions/nephrology/research/lin-lab",
+    "evidence": "https://medicine.duke.edu/research/research-laboratories",
+    "publisher": "Duke University School of Medicine"
+  },
+  {
+    "id": "lab-medicine-duke-edu-foster-lab",
+    "kind": "lab",
+    "title": "Foster Lab",
+    "institutions": [
+      "duke-school-of-medicine"
+    ],
+    "topics": [
+      "biomedical-sciences"
+    ],
+    "source": "https://medicine.duke.edu/foster-lab",
+    "evidence": "https://medicine.duke.edu/research/research-laboratories",
+    "publisher": "Duke University School of Medicine"
+  },
+  {
+    "id": "lab-medicine-duke-edu-garman-lab",
+    "kind": "lab",
+    "title": "Garman Lab",
+    "institutions": [
+      "duke-school-of-medicine"
+    ],
+    "topics": [
+      "biomedical-sciences"
+    ],
+    "source": "https://medicine.duke.edu/garman-lab",
+    "evidence": "https://medicine.duke.edu/research/research-laboratories",
+    "publisher": "Duke University School of Medicine"
+  },
+  {
+    "id": "lab-medicine-duke-edu-grabner-lab",
+    "kind": "lab",
+    "title": "Grabner Lab",
+    "institutions": [
+      "duke-school-of-medicine"
+    ],
+    "topics": [
+      "biomedical-sciences"
+    ],
+    "source": "https://medicine.duke.edu/grabner-lab",
+    "evidence": "https://medicine.duke.edu/research/research-laboratories",
+    "publisher": "Duke University School of Medicine"
+  },
+  {
+    "id": "lab-medicine-duke-edu-hall-lab",
+    "kind": "lab",
+    "title": "Hall Lab",
+    "institutions": [
+      "duke-school-of-medicine"
+    ],
+    "topics": [
+      "biomedical-sciences"
+    ],
+    "source": "https://medicine.duke.edu/hall-lab",
+    "evidence": "https://medicine.duke.edu/research/research-laboratories",
+    "publisher": "Duke University School of Medicine"
+  },
+  {
+    "id": "lab-medicine-duke-edu-jennifer-ingram-lab",
+    "kind": "lab",
+    "title": "Jennifer Ingram Lab",
+    "institutions": [
+      "duke-school-of-medicine"
+    ],
+    "topics": [
+      "biomedical-sciences"
+    ],
+    "source": "https://medicine.duke.edu/jennifer-ingram-lab",
+    "evidence": "https://medicine.duke.edu/research/research-laboratories",
+    "publisher": "Duke University School of Medicine"
+  },
+  {
+    "id": "lab-medicine-duke-edu-liddle-lab",
+    "kind": "lab",
+    "title": "Liddle Lab",
+    "institutions": [
+      "duke-school-of-medicine"
+    ],
+    "topics": [
+      "biomedical-sciences"
+    ],
+    "source": "https://medicine.duke.edu/liddle-lab",
+    "evidence": "https://medicine.duke.edu/research/research-laboratories",
+    "publisher": "Duke University School of Medicine"
+  },
+  {
+    "id": "lab-medicine-duke-edu-perfect-lab",
+    "kind": "lab",
+    "title": "Perfect Lab",
+    "institutions": [
+      "duke-school-of-medicine"
+    ],
+    "topics": [
+      "biomedical-sciences"
+    ],
+    "source": "https://medicine.duke.edu/perfect-lab",
+    "evidence": "https://medicine.duke.edu/research/research-laboratories",
+    "publisher": "Duke University School of Medicine"
+  },
+  {
+    "id": "lab-medicine-duke-edu-souma-lab",
+    "kind": "lab",
+    "title": "Souma Lab",
+    "institutions": [
+      "duke-school-of-medicine"
+    ],
+    "topics": [
+      "biomedical-sciences"
+    ],
+    "source": "https://medicine.duke.edu/souma-lab",
+    "evidence": "https://medicine.duke.edu/research/research-laboratories?page=1",
+    "publisher": "Duke University School of Medicine"
+  },
+  {
+    "id": "lab-medicine-duke-edu-spurney-lab",
+    "kind": "lab",
+    "title": "Spurney Lab",
+    "institutions": [
+      "duke-school-of-medicine"
+    ],
+    "topics": [
+      "biomedical-sciences"
+    ],
+    "source": "https://medicine.duke.edu/spurney-lab",
+    "evidence": "https://medicine.duke.edu/research/research-laboratories?page=1",
+    "publisher": "Duke University School of Medicine"
+  },
+  {
+    "id": "lab-medicine-duke-edu-wolf-lab",
+    "kind": "lab",
+    "title": "Wolf Lab",
+    "institutions": [
+      "duke-school-of-medicine"
+    ],
+    "topics": [
+      "biomedical-sciences"
+    ],
+    "source": "https://medicine.duke.edu/wolf-lab",
+    "evidence": "https://medicine.duke.edu/research/research-laboratories?page=1",
+    "publisher": "Duke University School of Medicine"
+  },
+  {
+    "id": "lab-medicine-duke-edu-yang-lab",
+    "kind": "lab",
+    "title": "Yang Lab",
+    "institutions": [
+      "duke-school-of-medicine"
+    ],
+    "topics": [
+      "biomedical-sciences"
+    ],
+    "source": "https://medicine.duke.edu/yang-lab",
+    "evidence": "https://medicine.duke.edu/research/research-laboratories?page=1",
+    "publisher": "Duke University School of Medicine"
+  },
+  {
+    "id": "lab-mgm-duke-edu-silver-lab",
+    "kind": "lab",
+    "title": "Silver Lab",
+    "institutions": [
+      "duke"
+    ],
+    "topics": [
+      "neuroscience"
+    ],
+    "source": "https://mgm.duke.edu/silver-lab",
+    "evidence": "https://www.neuro.duke.edu/research/faculty-labs",
+    "publisher": "Duke University"
+  },
+  {
+    "id": "lab-mikelove-github-io",
+    "kind": "lab",
+    "title": "Love Lab @ UNC-Chapel Hill",
+    "institutions": [
+      "unc-gillings"
+    ],
+    "topics": [
+      "biomedical-sciences"
+    ],
+    "source": "https://mikelove.github.io/",
+    "evidence": "https://mikelove.github.io/",
+    "publisher": "UNC Gillings School of Global Public Health"
+  },
+  {
+    "id": "lab-muse-wordpress-ncsu-edu",
+    "kind": "lab",
+    "title": "Muse Lab at NC State",
+    "institutions": [
+      "nc-state"
+    ],
+    "topics": [
+      "biomedical-sciences"
+    ],
+    "source": "https://muse.wordpress.ncsu.edu/",
+    "evidence": "https://muse.wordpress.ncsu.edu/research/",
+    "publisher": "NC State University"
+  },
+  {
+    "id": "lab-naimurashid-github-io",
+    "kind": "lab",
+    "title": "Rashid Lab",
+    "institutions": [
+      "unc-gillings"
+    ],
+    "topics": [
+      "biomedical-sciences"
+    ],
+    "source": "https://naimurashid.github.io/",
+    "evidence": "https://naimurashid.github.io/",
+    "publisher": "UNC Gillings School of Global Public Health"
+  },
+  {
+    "id": "lab-neurology-duke-edu-research-lab-and-translational-research-jeffrey-b-russ-md-phd",
+    "kind": "lab",
+    "title": "Jeffrey B. Russ, MD, PhD",
+    "institutions": [
+      "duke"
+    ],
+    "topics": [
+      "neuroscience"
+    ],
+    "source": "https://neurology.duke.edu/research/lab-and-translational-research/jeffrey-b-russ-md-phd",
+    "evidence": "https://www.neuro.duke.edu/research/faculty-labs",
+    "publisher": "Duke University"
+  },
+  {
+    "id": "lab-ochoalab-github-io",
+    "kind": "lab",
+    "title": "Ochoa Lab",
+    "institutions": [
+      "duke"
+    ],
+    "topics": [
+      "biomedical-sciences"
+    ],
+    "source": "https://ochoalab.github.io/",
+    "evidence": "https://ochoalab.github.io/",
+    "publisher": "Duke University"
+  },
+  {
+    "id": "lab-penglab-cvm-ncsu-edu",
+    "kind": "lab",
+    "title": "Peng Lab: Systems Analysis of Host-Microbiome-Pathogen Interactions",
+    "institutions": [
+      "nc-state-cvm"
+    ],
+    "topics": [
+      "biomedical-sciences"
+    ],
+    "source": "https://penglab.cvm.ncsu.edu/",
+    "evidence": "https://penglab.cvm.ncsu.edu/github/",
+    "publisher": "NC State College of Veterinary Medicine"
+  },
+  {
+    "id": "lab-pirl-unc-edu",
+    "kind": "lab",
+    "title": "Personalized Immunotherapy Research Lab",
+    "institutions": [
+      "unc"
+    ],
+    "topics": [
+      "disease-research"
+    ],
+    "source": "https://pirl.unc.edu/",
+    "evidence": "https://pirl.unc.edu/",
+    "publisher": "The University of North Carolina at Chapel Hill"
+  },
+  {
+    "id": "lab-randleslab-pratt-duke-edu",
+    "kind": "lab",
+    "title": "Randles Lab",
+    "institutions": [
+      "duke"
+    ],
+    "topics": [
+      "biomedical-sciences"
+    ],
+    "source": "https://randleslab.pratt.duke.edu/",
+    "evidence": "https://randleslab.pratt.duke.edu/research/high-performance-computing",
+    "publisher": "Duke University"
+  },
+  {
+    "id": "lab-ranzhang08-github-io",
+    "kind": "lab",
+    "title": "Ran Zhang Lab",
+    "institutions": [
+      "unc"
+    ],
+    "topics": [
+      "biomedical-sciences"
+    ],
+    "source": "https://ranzhang08.github.io/",
+    "evidence": "https://ranzhang08.github.io/",
+    "publisher": "The University of North Carolina at Chapel Hill"
+  },
+  {
+    "id": "lab-research-ece-ncsu-edu-ibionics26",
+    "kind": "lab",
+    "title": "iBionics Lab",
+    "institutions": [
+      "nc-state"
+    ],
+    "topics": [
+      "rehabilitation"
+    ],
+    "source": "https://research.ece.ncsu.edu/ibionics26/",
+    "evidence": "https://neuro.sciences.ncsu.edu/research/neuroengineering/",
+    "publisher": "NC State University"
+  },
+  {
+    "id": "lab-sites-duke-edu-calabreselab",
+    "kind": "lab",
+    "title": "Calabrese Lab",
+    "institutions": [
+      "duke"
+    ],
+    "topics": [
+      "biomedical-sciences"
+    ],
+    "source": "https://sites.duke.edu/calabreselab/",
+    "evidence": "https://sites.duke.edu/calabreselab/",
+    "publisher": "Duke University"
+  },
+  {
+    "id": "lab-smileunc-github-io",
+    "kind": "lab",
+    "title": "OmniWave Lab · UNC Chapel Hill",
+    "institutions": [
+      "unc"
+    ],
+    "topics": [
+      "medical-imaging"
+    ],
+    "source": "https://smileunc.github.io/",
+    "evidence": "https://smileunc.github.io/",
+    "publisher": "The University of North Carolina at Chapel Hill"
+  },
+  {
+    "id": "lab-tarheels-live-frylab",
+    "kind": "lab",
+    "title": "Fry Lab",
+    "institutions": [
+      "unc"
+    ],
+    "topics": [
+      "public-health"
+    ],
+    "source": "https://tarheels.live/frylab/",
+    "evidence": "https://tarheels.live/frylab/",
+    "publisher": "The University of North Carolina at Chapel Hill"
+  },
+  {
+    "id": "lab-tarheels-live-ragerlab",
+    "kind": "lab",
+    "title": "Rager Lab",
+    "institutions": [
+      "unc"
+    ],
+    "topics": [
+      "public-health"
+    ],
+    "source": "https://tarheels.live/ragerlab/",
+    "evidence": "https://tarheels.live/ragerlab/",
+    "publisher": "The University of North Carolina at Chapel Hill"
+  },
+  {
+    "id": "lab-uncbiag-netlify-app",
+    "kind": "lab",
+    "title": "UNC-biag",
+    "institutions": [
+      "unc"
+    ],
+    "topics": [
+      "medical-imaging"
+    ],
+    "source": "https://uncbiag.netlify.app/",
+    "evidence": "https://uncbiag.netlify.app/",
+    "publisher": "The University of North Carolina at Chapel Hill"
+  },
+  {
+    "id": "lab-www-acmlab-org",
+    "kind": "lab",
+    "title": "ACM Lab · UNC-Chapel Hill",
+    "institutions": [
+      "unc"
+    ],
+    "topics": [
+      "clinical-care"
+    ],
+    "source": "https://www.acmlab.org/",
+    "evidence": "https://www.acmlab.org/",
+    "publisher": "The University of North Carolina at Chapel Hill"
+  },
+  {
+    "id": "lab-www-civm-duhs-duke-edu-duke-civm-diil-overview",
+    "kind": "lab",
+    "title": "Duke Imaging Innovation Laboratory",
+    "institutions": [
+      "duke"
+    ],
+    "topics": [
+      "medical-imaging"
+    ],
+    "source": "https://www.civm.duhs.duke.edu/duke-CIVM-DIIL-overview",
+    "evidence": "https://www.civm.duhs.duke.edu/duke-CIVM-DIIL-overview",
+    "publisher": "Duke University"
+  },
+  {
+    "id": "lab-www-duketrustlab-com",
+    "kind": "lab",
+    "title": "TRUST Lab",
+    "institutions": [
+      "duke"
+    ],
+    "topics": [
+      "clinical-care"
+    ],
+    "source": "https://www.duketrustlab.com/",
+    "evidence": "https://www.duketrustlab.com/",
+    "publisher": "Duke University"
+  },
+  {
+    "id": "lab-www-icdcu-org",
+    "kind": "lab",
+    "title": "iCDCU Lab at UNC Chapel Hill",
+    "institutions": [
+      "unc"
+    ],
+    "topics": [
+      "clinical-care"
+    ],
+    "source": "https://www.icdcu.org/",
+    "evidence": "https://www.icdcu.org/",
+    "publisher": "The University of North Carolina at Chapel Hill"
+  },
+  {
+    "id": "lab-www-nccu-edu-center-data-excellence-code",
+    "kind": "lab",
+    "title": "The Center for Data Excellence (CODE)",
+    "institutions": [
+      "nccu"
+    ],
+    "topics": [
+      "public-health"
+    ],
+    "source": "https://www.nccu.edu/center-data-excellence-code",
+    "evidence": "https://www.nccu.edu/center-data-excellence-code",
+    "publisher": "North Carolina Central University"
+  },
+  {
+    "id": "lab-www-nccu-edu-rcmi-program-information",
+    "kind": "lab",
+    "title": "RCMI Program Information",
+    "institutions": [
+      "nccu-rcmi"
+    ],
+    "topics": [
+      "public-health"
+    ],
+    "source": "https://www.nccu.edu/rcmi/program-information",
+    "evidence": "https://www.nccu.edu/rcmi",
+    "publisher": "North Carolina Central University"
+  },
+  {
+    "id": "lab-www-nccu-edu-research-bbri-beita",
+    "kind": "lab",
+    "title": "The Biomedical Engineering, Imaging, and Technology Acceleration (BEITA) Program",
+    "institutions": [
+      "nccu-bbri"
+    ],
+    "topics": [
+      "medical-imaging"
+    ],
+    "source": "https://www.nccu.edu/research/bbri/beita",
+    "evidence": "https://www.nccu.edu/research/bbri/beita",
+    "publisher": "North Carolina Central University"
+  },
+  {
+    "id": "lab-www-nccu-edu-research-projects-nccu-duke-cancer-disparities-translational-research-partnership",
+    "kind": "lab",
+    "title": "NCCU-DUKE Cancer Disparities Translational Research Partnership",
+    "institutions": [
+      "nccu"
+    ],
+    "topics": [
+      "disease-research"
+    ],
+    "source": "https://www.nccu.edu/research-projects/nccu-duke-cancer-disparities-translational-research-partnership",
+    "evidence": "https://www.nccu.edu/research-projects/nccu-duke-cancer-disparities-translational-research-partnership",
+    "publisher": "North Carolina Central University"
+  },
+  {
+    "id": "lab-www-neuro-duke-edu-research-faculty-labs-adcock-lab",
+    "kind": "lab",
+    "title": "Adcock Lab",
+    "institutions": [
+      "duke"
+    ],
+    "topics": [
+      "neuroscience"
+    ],
+    "source": "https://www.neuro.duke.edu/research/faculty-labs/adcock-lab",
+    "evidence": "https://www.neuro.duke.edu/research/faculty-labs",
+    "publisher": "Duke University"
+  },
+  {
+    "id": "lab-www-neuro-duke-edu-research-faculty-labs-bilbo-lab",
+    "kind": "lab",
+    "title": "Bilbo Lab",
+    "institutions": [
+      "duke"
+    ],
+    "topics": [
+      "neuroscience"
+    ],
+    "source": "https://www.neuro.duke.edu/research/faculty-labs/bilbo-lab",
+    "evidence": "https://www.neuro.duke.edu/research/faculty-labs",
+    "publisher": "Duke University"
+  },
+  {
+    "id": "lab-www-neuro-duke-edu-research-faculty-labs-bohorquez-lab",
+    "kind": "lab",
+    "title": "Bohórquez Lab",
+    "institutions": [
+      "duke"
+    ],
+    "topics": [
+      "neuroscience"
+    ],
+    "source": "https://www.neuro.duke.edu/research/faculty-labs/bohorquez-lab",
+    "evidence": "https://www.neuro.duke.edu/research/faculty-labs",
+    "publisher": "Duke University"
+  },
+  {
+    "id": "lab-www-neuro-duke-edu-research-faculty-labs-calakos-lab",
+    "kind": "lab",
+    "title": "Calakos Lab",
+    "institutions": [
+      "duke"
+    ],
+    "topics": [
+      "neuroscience"
+    ],
+    "source": "https://www.neuro.duke.edu/research/faculty-labs/calakos-lab",
+    "evidence": "https://www.neuro.duke.edu/research/faculty-labs",
+    "publisher": "Duke University"
+  },
+  {
+    "id": "lab-www-neuro-duke-edu-research-faculty-labs-disney-lab",
+    "kind": "lab",
+    "title": "Disney Lab",
+    "institutions": [
+      "duke"
+    ],
+    "topics": [
+      "neuroscience"
+    ],
+    "source": "https://www.neuro.duke.edu/research/faculty-labs/disney-lab",
+    "evidence": "https://www.neuro.duke.edu/research/faculty-labs",
+    "publisher": "Duke University"
+  },
+  {
+    "id": "lab-www-neuro-duke-edu-research-faculty-labs-dunn-lab",
+    "kind": "lab",
+    "title": "Dunn Lab",
+    "institutions": [
+      "duke"
+    ],
+    "topics": [
+      "neuroscience"
+    ],
+    "source": "https://www.neuro.duke.edu/research/faculty-labs/dunn-lab",
+    "evidence": "https://www.neuro.duke.edu/research/faculty-labs",
+    "publisher": "Duke University"
+  },
+  {
+    "id": "lab-www-neuro-duke-edu-research-faculty-labs-dzirasa-lab",
+    "kind": "lab",
+    "title": "Dzirasa Lab",
+    "institutions": [
+      "duke"
+    ],
+    "topics": [
+      "neuroscience"
+    ],
+    "source": "https://www.neuro.duke.edu/research/faculty-labs/dzirasa-lab",
+    "evidence": "https://www.neuro.duke.edu/research/faculty-labs",
+    "publisher": "Duke University"
+  },
+  {
+    "id": "lab-www-neuro-duke-edu-research-faculty-labs-eroglu-lab",
+    "kind": "lab",
+    "title": "Eroglu Lab",
+    "institutions": [
+      "duke"
+    ],
+    "topics": [
+      "neuroscience"
+    ],
+    "source": "https://www.neuro.duke.edu/research/faculty-labs/eroglu-lab",
+    "evidence": "https://www.neuro.duke.edu/research/faculty-labs",
+    "publisher": "Duke University"
+  },
+  {
+    "id": "lab-www-neuro-duke-edu-research-faculty-labs-franks-lab",
+    "kind": "lab",
+    "title": "Franks Lab",
+    "institutions": [
+      "duke"
+    ],
+    "topics": [
+      "neuroscience"
+    ],
+    "source": "https://www.neuro.duke.edu/research/faculty-labs/franks-lab",
+    "evidence": "https://www.neuro.duke.edu/research/faculty-labs",
+    "publisher": "Duke University"
+  },
+  {
+    "id": "lab-www-neuro-duke-edu-research-faculty-labs-glickfeld-lab",
+    "kind": "lab",
+    "title": "Glickfeld Lab",
+    "institutions": [
+      "duke"
+    ],
+    "topics": [
+      "neuroscience"
+    ],
+    "source": "https://www.neuro.duke.edu/research/faculty-labs/glickfeld-lab",
+    "evidence": "https://www.neuro.duke.edu/research/faculty-labs",
+    "publisher": "Duke University"
+  },
+  {
+    "id": "lab-www-neuro-duke-edu-research-faculty-labs-goldstein-lab",
+    "kind": "lab",
+    "title": "Goldstein Lab",
+    "institutions": [
+      "duke"
+    ],
+    "topics": [
+      "neuroscience"
+    ],
+    "source": "https://www.neuro.duke.edu/research/faculty-labs/goldstein-lab",
+    "evidence": "https://www.neuro.duke.edu/research/faculty-labs",
+    "publisher": "Duke University"
+  },
+  {
+    "id": "lab-www-neuro-duke-edu-research-faculty-labs-grandl-lab",
+    "kind": "lab",
+    "title": "Grandl Lab",
+    "institutions": [
+      "duke"
+    ],
+    "topics": [
+      "neuroscience"
+    ],
+    "source": "https://www.neuro.duke.edu/research/faculty-labs/grandl-lab",
+    "evidence": "https://www.neuro.duke.edu/research/faculty-labs",
+    "publisher": "Duke University"
+  },
+  {
+    "id": "lab-www-neuro-duke-edu-research-faculty-labs-grill-lab",
+    "kind": "lab",
+    "title": "Grill Lab",
+    "institutions": [
+      "duke"
+    ],
+    "topics": [
+      "neuroscience"
+    ],
+    "source": "https://www.neuro.duke.edu/research/faculty-labs/grill-lab",
+    "evidence": "https://www.neuro.duke.edu/research/faculty-labs",
+    "publisher": "Duke University"
+  },
+  {
+    "id": "lab-www-neuro-duke-edu-research-faculty-labs-h-yang-lab",
+    "kind": "lab",
+    "title": "H. Yang Lab",
+    "institutions": [
+      "duke"
+    ],
+    "topics": [
+      "neuroscience"
+    ],
+    "source": "https://www.neuro.duke.edu/research/faculty-labs/h-yang-lab",
+    "evidence": "https://www.neuro.duke.edu/research/faculty-labs",
+    "publisher": "Duke University"
+  },
+  {
+    "id": "lab-www-neuro-duke-edu-research-faculty-labs-harward-lab",
+    "kind": "lab",
+    "title": "Harward Lab",
+    "institutions": [
+      "duke"
+    ],
+    "topics": [
+      "neuroscience"
+    ],
+    "source": "https://www.neuro.duke.edu/research/faculty-labs/harward-lab",
+    "evidence": "https://www.neuro.duke.edu/research/faculty-labs",
+    "publisher": "Duke University"
+  },
+  {
+    "id": "lab-www-neuro-duke-edu-research-faculty-labs-huang-lab",
+    "kind": "lab",
+    "title": "Huang Lab",
+    "institutions": [
+      "duke"
+    ],
+    "topics": [
+      "neuroscience"
+    ],
+    "source": "https://www.neuro.duke.edu/research/faculty-labs/huang-lab",
+    "evidence": "https://www.neuro.duke.edu/research/faculty-labs",
+    "publisher": "Duke University"
+  },
+  {
+    "id": "lab-www-neuro-duke-edu-research-faculty-labs-huettel-lab",
+    "kind": "lab",
+    "title": "Huettel Lab",
+    "institutions": [
+      "duke"
+    ],
+    "topics": [
+      "neuroscience"
+    ],
+    "source": "https://www.neuro.duke.edu/research/faculty-labs/huettel-lab",
+    "evidence": "https://www.neuro.duke.edu/research/faculty-labs",
+    "publisher": "Duke University"
+  },
+  {
+    "id": "lab-www-neuro-duke-edu-research-faculty-labs-hull-lab",
+    "kind": "lab",
+    "title": "Hull Lab",
+    "institutions": [
+      "duke"
+    ],
+    "topics": [
+      "neuroscience"
+    ],
+    "source": "https://www.neuro.duke.edu/research/faculty-labs/hull-lab",
+    "evidence": "https://www.neuro.duke.edu/research/faculty-labs",
+    "publisher": "Duke University"
+  },
+  {
+    "id": "lab-www-neuro-duke-edu-research-faculty-labs-ji-lab",
+    "kind": "lab",
+    "title": "Ji Lab",
+    "institutions": [
+      "duke"
+    ],
+    "topics": [
+      "neuroscience"
+    ],
+    "source": "https://www.neuro.duke.edu/research/faculty-labs/ji-lab",
+    "evidence": "https://www.neuro.duke.edu/research/faculty-labs",
+    "publisher": "Duke University"
+  },
+  {
+    "id": "lab-www-neuro-duke-edu-research-faculty-labs-kantor-lab",
+    "kind": "lab",
+    "title": "Kantor Lab",
+    "institutions": [
+      "duke"
+    ],
+    "topics": [
+      "neuroscience"
+    ],
+    "source": "https://www.neuro.duke.edu/research/faculty-labs/kantor-lab",
+    "evidence": "https://www.neuro.duke.edu/research/faculty-labs",
+    "publisher": "Duke University"
+  },
+  {
+    "id": "lab-www-neuro-duke-edu-research-faculty-labs-kay-lab",
+    "kind": "lab",
+    "title": "Kay Lab",
+    "institutions": [
+      "duke"
+    ],
+    "topics": [
+      "neuroscience"
+    ],
+    "source": "https://www.neuro.duke.edu/research/faculty-labs/kay-lab",
+    "evidence": "https://www.neuro.duke.edu/research/faculty-labs",
+    "publisher": "Duke University"
+  },
+  {
+    "id": "lab-www-neuro-duke-edu-research-faculty-labs-li-lab",
+    "kind": "lab",
+    "title": "Li Lab",
+    "institutions": [
+      "duke"
+    ],
+    "topics": [
+      "neuroscience"
+    ],
+    "source": "https://www.neuro.duke.edu/research/faculty-labs/li-lab",
+    "evidence": "https://www.neuro.duke.edu/research/faculty-labs",
+    "publisher": "Duke University"
+  },
+  {
+    "id": "lab-www-neuro-duke-edu-research-faculty-labs-lisberger-lab",
+    "kind": "lab",
+    "title": "Lisberger Lab",
+    "institutions": [
+      "duke"
+    ],
+    "topics": [
+      "neuroscience"
+    ],
+    "source": "https://www.neuro.duke.edu/research/faculty-labs/lisberger-lab",
+    "evidence": "https://www.neuro.duke.edu/research/faculty-labs",
+    "publisher": "Duke University"
+  },
+  {
+    "id": "lab-www-neuro-duke-edu-research-faculty-labs-matsunami-lab",
+    "kind": "lab",
+    "title": "Matsunami Lab",
+    "institutions": [
+      "duke"
+    ],
+    "topics": [
+      "neuroscience"
+    ],
+    "source": "https://www.neuro.duke.edu/research/faculty-labs/matsunami-lab",
+    "evidence": "https://www.neuro.duke.edu/research/faculty-labs",
+    "publisher": "Duke University"
+  },
+  {
+    "id": "lab-www-neuro-duke-edu-research-faculty-labs-mcnamara-lab",
+    "kind": "lab",
+    "title": "McNamara Lab",
+    "institutions": [
+      "duke"
+    ],
+    "topics": [
+      "neuroscience"
+    ],
+    "source": "https://www.neuro.duke.edu/research/faculty-labs/mcnamara-lab",
+    "evidence": "https://www.neuro.duke.edu/research/faculty-labs",
+    "publisher": "Duke University"
+  },
+  {
+    "id": "lab-www-neuro-duke-edu-research-faculty-labs-meyer-lab",
+    "kind": "lab",
+    "title": "Meyer Lab",
+    "institutions": [
+      "duke"
+    ],
+    "topics": [
+      "neuroscience"
+    ],
+    "source": "https://www.neuro.duke.edu/research/faculty-labs/meyer-lab",
+    "evidence": "https://www.neuro.duke.edu/research/faculty-labs",
+    "publisher": "Duke University"
+  },
+  {
+    "id": "lab-www-neuro-duke-edu-research-faculty-labs-mooney-lab",
+    "kind": "lab",
+    "title": "Mooney Lab",
+    "institutions": [
+      "duke"
+    ],
+    "topics": [
+      "neuroscience"
+    ],
+    "source": "https://www.neuro.duke.edu/research/faculty-labs/mooney-lab",
+    "evidence": "https://www.neuro.duke.edu/research/faculty-labs",
+    "publisher": "Duke University"
+  },
+  {
+    "id": "lab-www-neuro-duke-edu-research-faculty-labs-naumann-lab",
+    "kind": "lab",
+    "title": "Naumann Lab",
+    "institutions": [
+      "duke"
+    ],
+    "topics": [
+      "neuroscience"
+    ],
+    "source": "https://www.neuro.duke.edu/research/faculty-labs/naumann-lab",
+    "evidence": "https://www.neuro.duke.edu/research/faculty-labs",
+    "publisher": "Duke University"
+  },
+  {
+    "id": "lab-www-neuro-duke-edu-research-faculty-labs-pearson-lab",
+    "kind": "lab",
+    "title": "Pearson Lab",
+    "institutions": [
+      "duke"
+    ],
+    "topics": [
+      "neuroscience"
+    ],
+    "source": "https://www.neuro.duke.edu/research/faculty-labs/pearson-lab",
+    "evidence": "https://www.neuro.duke.edu/research/faculty-labs",
+    "publisher": "Duke University"
+  },
+  {
+    "id": "lab-www-neuro-duke-edu-research-faculty-labs-scott-hewitt-lab",
+    "kind": "lab",
+    "title": "Scott-Hewitt Lab",
+    "institutions": [
+      "duke"
+    ],
+    "topics": [
+      "neuroscience"
+    ],
+    "source": "https://www.neuro.duke.edu/research/faculty-labs/scott-hewitt-lab",
+    "evidence": "https://www.neuro.duke.edu/research/faculty-labs",
+    "publisher": "Duke University"
+  },
+  {
+    "id": "lab-www-neuro-duke-edu-research-faculty-labs-simon-lab",
+    "kind": "lab",
+    "title": "Simon Lab",
+    "institutions": [
+      "duke"
+    ],
+    "topics": [
+      "neuroscience"
+    ],
+    "source": "https://www.neuro.duke.edu/research/faculty-labs/simon-lab",
+    "evidence": "https://www.neuro.duke.edu/research/faculty-labs",
+    "publisher": "Duke University"
+  },
+  {
+    "id": "lab-www-neuro-duke-edu-research-faculty-labs-soderling-lab",
+    "kind": "lab",
+    "title": "Soderling Lab",
+    "institutions": [
+      "duke"
+    ],
+    "topics": [
+      "neuroscience"
+    ],
+    "source": "https://www.neuro.duke.edu/research/faculty-labs/soderling-lab",
+    "evidence": "https://www.neuro.duke.edu/research/faculty-labs",
+    "publisher": "Duke University"
+  },
+  {
+    "id": "lab-www-neuro-duke-edu-research-faculty-labs-sommer-lab",
+    "kind": "lab",
+    "title": "Sommer Lab",
+    "institutions": [
+      "duke"
+    ],
+    "topics": [
+      "neuroscience"
+    ],
+    "source": "https://www.neuro.duke.edu/research/faculty-labs/sommer-lab",
+    "evidence": "https://www.neuro.duke.edu/research/faculty-labs",
+    "publisher": "Duke University"
+  },
+  {
+    "id": "lab-www-neuro-duke-edu-research-faculty-labs-southwell-lab",
+    "kind": "lab",
+    "title": "Southwell Lab",
+    "institutions": [
+      "duke"
+    ],
+    "topics": [
+      "neuroscience"
+    ],
+    "source": "https://www.neuro.duke.edu/research/faculty-labs/southwell-lab",
+    "evidence": "https://www.neuro.duke.edu/research/faculty-labs",
+    "publisher": "Duke University"
+  },
+  {
+    "id": "lab-www-neuro-duke-edu-research-faculty-labs-tadross-lab",
+    "kind": "lab",
+    "title": "Tadross Lab",
+    "institutions": [
+      "duke"
+    ],
+    "topics": [
+      "neuroscience"
+    ],
+    "source": "https://www.neuro.duke.edu/research/faculty-labs/tadross-lab",
+    "evidence": "https://www.neuro.duke.edu/research/faculty-labs",
+    "publisher": "Duke University"
+  },
+  {
+    "id": "lab-www-neuro-duke-edu-research-faculty-labs-velmeshev-lab",
+    "kind": "lab",
+    "title": "Velmeshev Lab",
+    "institutions": [
+      "duke"
+    ],
+    "topics": [
+      "neuroscience"
+    ],
+    "source": "https://www.neuro.duke.edu/research/faculty-labs/velmeshev-lab",
+    "evidence": "https://www.neuro.duke.edu/research/faculty-labs",
+    "publisher": "Duke University"
+  },
+  {
+    "id": "lab-www-neuro-duke-edu-research-faculty-labs-west-lab",
+    "kind": "lab",
+    "title": "West Lab",
+    "institutions": [
+      "duke"
+    ],
+    "topics": [
+      "neuroscience"
+    ],
+    "source": "https://www.neuro.duke.edu/research/faculty-labs/west-lab",
+    "evidence": "https://www.neuro.duke.edu/research/faculty-labs",
+    "publisher": "Duke University"
+  },
+  {
+    "id": "lab-www-neuro-duke-edu-research-faculty-labs-yan-lab",
+    "kind": "lab",
+    "title": "Yan Lab",
+    "institutions": [
+      "duke"
+    ],
+    "topics": [
+      "neuroscience"
+    ],
+    "source": "https://www.neuro.duke.edu/research/faculty-labs/yan-lab",
+    "evidence": "https://www.neuro.duke.edu/research/faculty-labs",
+    "publisher": "Duke University"
+  },
+  {
+    "id": "lab-www-neuro-duke-edu-research-faculty-labs-yang-lab",
+    "kind": "lab",
+    "title": "Yang Lab",
+    "institutions": [
+      "duke"
+    ],
+    "topics": [
+      "neuroscience"
+    ],
+    "source": "https://www.neuro.duke.edu/research/faculty-labs/yang-lab",
+    "evidence": "https://www.neuro.duke.edu/research/faculty-labs",
+    "publisher": "Duke University"
+  },
+  {
+    "id": "lab-www-neuro-duke-edu-research-faculty-labs-yin-lab",
+    "kind": "lab",
+    "title": "Yin Lab",
+    "institutions": [
+      "duke"
+    ],
+    "topics": [
+      "neuroscience"
+    ],
+    "source": "https://www.neuro.duke.edu/research/faculty-labs/yin-lab",
+    "evidence": "https://www.neuro.duke.edu/research/faculty-labs",
+    "publisher": "Duke University"
+  },
+  {
+    "id": "lab-www-neuro-duke-edu-west-lab-0",
+    "kind": "lab",
+    "title": "West Lab",
+    "institutions": [
+      "duke"
+    ],
+    "topics": [
+      "neuroscience"
+    ],
+    "source": "https://www.neuro.duke.edu/west-lab-0",
+    "evidence": "https://www.neuro.duke.edu/research/faculty-labs",
+    "publisher": "Duke University"
+  },
+  {
+    "id": "lab-www-niehs-nih-gov-research-atniehs-labs-bcb-applied-statistics",
+    "kind": "lab",
+    "title": "Applied Statistics",
+    "institutions": [
+      "niehs"
+    ],
+    "topics": [
+      "public-health"
+    ],
+    "source": "https://www.niehs.nih.gov/research/atniehs/labs/bcb/applied-statistics",
+    "evidence": "https://www.niehs.nih.gov/research/scientistSearch/laboratories",
+    "publisher": "National Institute of Environmental Health Sciences"
+  },
+  {
+    "id": "lab-www-niehs-nih-gov-research-atniehs-labs-bcb-bioinformatics",
+    "kind": "lab",
+    "title": "Bioinformatics",
+    "institutions": [
+      "niehs"
+    ],
+    "topics": [
+      "public-health"
+    ],
+    "source": "https://www.niehs.nih.gov/research/atniehs/labs/bcb/bioinformatics",
+    "evidence": "https://www.niehs.nih.gov/research/scientistSearch/laboratories",
+    "publisher": "National Institute of Environmental Health Sciences"
+  },
+  {
+    "id": "lab-www-niehs-nih-gov-research-atniehs-labs-bcb-computational-systems-biology",
+    "kind": "lab",
+    "title": "Computational Systems Biology",
+    "institutions": [
+      "niehs"
+    ],
+    "topics": [
+      "public-health"
+    ],
+    "source": "https://www.niehs.nih.gov/research/atniehs/labs/bcb/computational-systems-biology",
+    "evidence": "https://www.niehs.nih.gov/research/scientistSearch/laboratories",
+    "publisher": "National Institute of Environmental Health Sciences"
+  },
+  {
+    "id": "lab-www-niehs-nih-gov-research-atniehs-labs-bcb-constrained-statistical-inference",
+    "kind": "lab",
+    "title": "Constrained Statistical Inference",
+    "institutions": [
+      "niehs"
+    ],
+    "topics": [
+      "public-health"
+    ],
+    "source": "https://www.niehs.nih.gov/research/atniehs/labs/bcb/constrained-statistical-inference",
+    "evidence": "https://www.niehs.nih.gov/research/scientistSearch/laboratories",
+    "publisher": "National Institute of Environmental Health Sciences"
+  },
+  {
+    "id": "lab-www-niehs-nih-gov-research-atniehs-labs-bcb-statistical-epidemiology",
+    "kind": "lab",
+    "title": "Statistical Methods and Applications in Epidemiology",
+    "institutions": [
+      "niehs"
+    ],
+    "topics": [
+      "public-health"
+    ],
+    "source": "https://www.niehs.nih.gov/research/atniehs/labs/bcb/statistical-epidemiology",
+    "evidence": "https://www.niehs.nih.gov/research/scientistSearch/laboratories",
+    "publisher": "National Institute of Environmental Health Sciences"
+  },
+  {
+    "id": "lab-www-niehs-nih-gov-research-atniehs-labs-bcb-statistical-omics",
+    "kind": "lab",
+    "title": "Statistical Omics",
+    "institutions": [
+      "niehs"
+    ],
+    "topics": [
+      "public-health"
+    ],
+    "source": "https://www.niehs.nih.gov/research/atniehs/labs/bcb/statistical-omics",
+    "evidence": "https://www.niehs.nih.gov/research/scientistSearch/laboratories",
+    "publisher": "National Institute of Environmental Health Sciences"
+  },
+  {
+    "id": "lab-www-niehs-nih-gov-research-atniehs-labs-cmp-clin-path",
+    "kind": "lab",
+    "title": "Clinical Pathology Group",
+    "institutions": [
+      "niehs"
+    ],
+    "topics": [
+      "public-health"
+    ],
+    "source": "https://www.niehs.nih.gov/research/atniehs/labs/cmp/clin-path",
+    "evidence": "https://www.niehs.nih.gov/research/scientistSearch/laboratories",
+    "publisher": "National Institute of Environmental Health Sciences"
+  },
+  {
+    "id": "lab-www-niehs-nih-gov-research-atniehs-labs-cmp-comp-med",
+    "kind": "lab",
+    "title": "Comparative Medicine Group",
+    "institutions": [
+      "niehs"
+    ],
+    "topics": [
+      "public-health"
+    ],
+    "source": "https://www.niehs.nih.gov/research/atniehs/labs/cmp/comp-med",
+    "evidence": "https://www.niehs.nih.gov/research/scientistSearch/laboratories",
+    "publisher": "National Institute of Environmental Health Sciences"
+  },
+  {
+    "id": "lab-www-niehs-nih-gov-research-atniehs-labs-cmp-mole-path",
+    "kind": "lab",
+    "title": "Molecular Pathology Group",
+    "institutions": [
+      "niehs"
+    ],
+    "topics": [
+      "public-health"
+    ],
+    "source": "https://www.niehs.nih.gov/research/atniehs/labs/cmp/mole-path",
+    "evidence": "https://www.niehs.nih.gov/research/scientistSearch/laboratories",
+    "publisher": "National Institute of Environmental Health Sciences"
+  },
+  {
+    "id": "lab-www-niehs-nih-gov-research-atniehs-labs-cmp-phenotyping",
+    "kind": "lab",
+    "title": "Mouse Embryo Phenotyping & Special Techniques Group",
+    "institutions": [
+      "niehs"
+    ],
+    "topics": [
+      "public-health"
+    ],
+    "source": "https://www.niehs.nih.gov/research/atniehs/labs/cmp/phenotyping",
+    "evidence": "https://www.niehs.nih.gov/research/scientistSearch/laboratories",
+    "publisher": "National Institute of Environmental Health Sciences"
+  },
+  {
+    "id": "lab-www-niehs-nih-gov-research-atniehs-labs-crb-durham",
+    "kind": "lab",
+    "title": "Clinical Research Unit, North Carolina",
+    "institutions": [
+      "niehs"
+    ],
+    "topics": [
+      "public-health"
+    ],
+    "source": "https://www.niehs.nih.gov/research/atniehs/labs/crb/durham",
+    "evidence": "https://www.niehs.nih.gov/research/scientistSearch/laboratories",
+    "publisher": "National Institute of Environmental Health Sciences"
+  },
+  {
+    "id": "lab-www-niehs-nih-gov-research-atniehs-labs-crb-ea",
+    "kind": "lab",
+    "title": "Environmental Autoimmunity Group",
+    "institutions": [
+      "niehs"
+    ],
+    "topics": [
+      "public-health"
+    ],
+    "source": "https://www.niehs.nih.gov/research/atniehs/labs/crb/ea",
+    "evidence": "https://www.niehs.nih.gov/research/scientistSearch/laboratories",
+    "publisher": "National Institute of Environmental Health Sciences"
+  },
+  {
+    "id": "lab-www-niehs-nih-gov-research-atniehs-labs-crb-pn",
+    "kind": "lab",
+    "title": "Pediatric Neuroendocrinology Group",
+    "institutions": [
+      "niehs"
+    ],
+    "topics": [
+      "public-health"
+    ],
+    "source": "https://www.niehs.nih.gov/research/atniehs/labs/crb/pn",
+    "evidence": "https://www.niehs.nih.gov/research/scientistSearch/laboratories",
+    "publisher": "National Institute of Environmental Health Sciences"
+  },
+  {
+    "id": "lab-www-niehs-nih-gov-research-atniehs-labs-crb-rpp",
+    "kind": "lab",
+    "title": "Reproductive Physiology & Pathophysiology Group",
+    "institutions": [
+      "niehs"
+    ],
+    "topics": [
+      "public-health"
+    ],
+    "source": "https://www.niehs.nih.gov/research/atniehs/labs/crb/rpp",
+    "evidence": "https://www.niehs.nih.gov/research/scientistSearch/laboratories",
+    "publisher": "National Institute of Environmental Health Sciences"
+  },
+  {
+    "id": "lab-www-niehs-nih-gov-research-atniehs-labs-epi-cancer",
+    "kind": "lab",
+    "title": "Environment & Cancer Epidemiology Group",
+    "institutions": [
+      "niehs"
+    ],
+    "topics": [
+      "public-health"
+    ],
+    "source": "https://www.niehs.nih.gov/research/atniehs/labs/epi/cancer",
+    "evidence": "https://www.niehs.nih.gov/research/scientistSearch/laboratories",
+    "publisher": "National Institute of Environmental Health Sciences"
+  },
+  {
+    "id": "lab-www-niehs-nih-gov-research-atniehs-labs-epi-chronic",
+    "kind": "lab",
+    "title": "Chronic Disease Epidemiology Group",
+    "institutions": [
+      "niehs"
+    ],
+    "topics": [
+      "public-health"
+    ],
+    "source": "https://www.niehs.nih.gov/research/atniehs/labs/epi/chronic",
+    "evidence": "https://www.niehs.nih.gov/research/scientistSearch/laboratories",
+    "publisher": "National Institute of Environmental Health Sciences"
+  },
+  {
+    "id": "lab-www-niehs-nih-gov-research-atniehs-labs-epi-esdh",
+    "kind": "lab",
+    "title": "Environmental & Social Determinants of Health Group",
+    "institutions": [
+      "niehs"
+    ],
+    "topics": [
+      "public-health"
+    ],
+    "source": "https://www.niehs.nih.gov/research/atniehs/labs/epi/esdh",
+    "evidence": "https://www.niehs.nih.gov/research/scientistSearch/laboratories",
+    "publisher": "National Institute of Environmental Health Sciences"
+  },
+  {
+    "id": "lab-www-niehs-nih-gov-research-atniehs-labs-epi-fertility",
+    "kind": "lab",
+    "title": "Fertility & Reproductive Health Group",
+    "institutions": [
+      "niehs"
+    ],
+    "topics": [
+      "public-health"
+    ],
+    "source": "https://www.niehs.nih.gov/research/atniehs/labs/epi/fertility",
+    "evidence": "https://www.niehs.nih.gov/research/scientistSearch/laboratories",
+    "publisher": "National Institute of Environmental Health Sciences"
+  },
+  {
+    "id": "lab-www-niehs-nih-gov-research-atniehs-labs-epi-perinatal",
+    "kind": "lab",
+    "title": "Perinatal & Early Life Epidemiology Group",
+    "institutions": [
+      "niehs"
+    ],
+    "topics": [
+      "public-health"
+    ],
+    "source": "https://www.niehs.nih.gov/research/atniehs/labs/epi/perinatal",
+    "evidence": "https://www.niehs.nih.gov/research/scientistSearch/laboratories",
+    "publisher": "National Institute of Environmental Health Sciences"
+  },
+  {
+    "id": "lab-www-niehs-nih-gov-research-atniehs-labs-erbl-cge",
+    "kind": "lab",
+    "title": "Chromatin & Gene Expression Group",
+    "institutions": [
+      "niehs"
+    ],
+    "topics": [
+      "public-health"
+    ],
+    "source": "https://www.niehs.nih.gov/research/atniehs/labs/erbl/cge",
+    "evidence": "https://www.niehs.nih.gov/research/scientistSearch/laboratories",
+    "publisher": "National Institute of Environmental Health Sciences"
+  },
+  {
+    "id": "lab-www-niehs-nih-gov-research-atniehs-labs-erbl-etr",
+    "kind": "lab",
+    "title": "Eukaryotic Transcriptional Regulation Group",
+    "institutions": [
+      "niehs"
+    ],
+    "topics": [
+      "public-health"
+    ],
+    "source": "https://www.niehs.nih.gov/research/atniehs/labs/erbl/etr",
+    "evidence": "https://www.niehs.nih.gov/research/scientistSearch/laboratories",
+    "publisher": "National Institute of Environmental Health Sciences"
+  },
+  {
+    "id": "lab-www-niehs-nih-gov-research-atniehs-labs-erbl-molecular",
+    "kind": "lab",
+    "title": "Molecular & Genetic Epidemiology Group",
+    "institutions": [
+      "niehs"
+    ],
+    "topics": [
+      "public-health"
+    ],
+    "source": "https://www.niehs.nih.gov/research/atniehs/labs/erbl/molecular",
+    "evidence": "https://www.niehs.nih.gov/research/scientistSearch/laboratories",
+    "publisher": "National Institute of Environmental Health Sciences"
+  },
+  {
+    "id": "lab-www-niehs-nih-gov-research-atniehs-labs-erbl-ms",
+    "kind": "lab",
+    "title": "Macromolecular Structure Group",
+    "institutions": [
+      "niehs"
+    ],
+    "topics": [
+      "public-health"
+    ],
+    "source": "https://www.niehs.nih.gov/research/atniehs/labs/erbl/ms",
+    "evidence": "https://www.niehs.nih.gov/research/scientistSearch/laboratories",
+    "publisher": "National Institute of Environmental Health Sciences"
+  },
+  {
+    "id": "lab-www-niehs-nih-gov-research-atniehs-labs-erbl-scd",
+    "kind": "lab",
+    "title": "Single Cell Dynamics Group",
+    "institutions": [
+      "niehs"
+    ],
+    "topics": [
+      "public-health"
+    ],
+    "source": "https://www.niehs.nih.gov/research/atniehs/labs/erbl/scd",
+    "evidence": "https://www.niehs.nih.gov/research/scientistSearch/laboratories",
+    "publisher": "National Institute of Environmental Health Sciences"
+  },
+  {
+    "id": "lab-www-niehs-nih-gov-research-atniehs-labs-erbl-stemcell",
+    "kind": "lab",
+    "title": "Stem Cell Biology Group",
+    "institutions": [
+      "niehs"
+    ],
+    "topics": [
+      "public-health"
+    ],
+    "source": "https://www.niehs.nih.gov/research/atniehs/labs/erbl/stemcell",
+    "evidence": "https://www.niehs.nih.gov/research/scientistSearch/laboratories",
+    "publisher": "National Institute of Environmental Health Sciences"
+  },
+  {
+    "id": "lab-www-niehs-nih-gov-research-atniehs-labs-erbl-systemsbiology",
+    "kind": "lab",
+    "title": "Systems Biology Group",
+    "institutions": [
+      "niehs"
+    ],
+    "topics": [
+      "public-health"
+    ],
+    "source": "https://www.niehs.nih.gov/research/atniehs/labs/erbl/systemsbiology",
+    "evidence": "https://www.niehs.nih.gov/research/scientistSearch/laboratories",
+    "publisher": "National Institute of Environmental Health Sciences"
+  },
+  {
+    "id": "lab-www-niehs-nih-gov-research-atniehs-labs-erbl-trd",
+    "kind": "lab",
+    "title": "Transcriptional Responses in Disease Group",
+    "institutions": [
+      "niehs"
+    ],
+    "topics": [
+      "public-health"
+    ],
+    "source": "https://www.niehs.nih.gov/research/atniehs/labs/erbl/trd",
+    "evidence": "https://www.niehs.nih.gov/research/scientistSearch/laboratories",
+    "publisher": "National Institute of Environmental Health Sciences"
+  },
+  {
+    "id": "lab-www-niehs-nih-gov-research-atniehs-labs-gisbl-cs",
+    "kind": "lab",
+    "title": "Chromosome Stability Group",
+    "institutions": [
+      "niehs"
+    ],
+    "topics": [
+      "public-health"
+    ],
+    "source": "https://www.niehs.nih.gov/research/atniehs/labs/gisbl/cs",
+    "evidence": "https://www.niehs.nih.gov/research/scientistSearch/laboratories",
+    "publisher": "National Institute of Environmental Health Sciences"
+  },
+  {
+    "id": "lab-www-niehs-nih-gov-research-atniehs-labs-gisbl-dnarf",
+    "kind": "lab",
+    "title": "DNA Replication Fidelity Group",
+    "institutions": [
+      "niehs"
+    ],
+    "topics": [
+      "public-health"
+    ],
+    "source": "https://www.niehs.nih.gov/research/atniehs/labs/gisbl/dnarf",
+    "evidence": "https://www.niehs.nih.gov/research/scientistSearch/laboratories",
+    "publisher": "National Institute of Environmental Health Sciences"
+  },
+  {
+    "id": "lab-www-niehs-nih-gov-research-atniehs-labs-gisbl-dnarna",
+    "kind": "lab",
+    "title": "DNA Repair & Nucleic Acid Enzymology Group",
+    "institutions": [
+      "niehs"
+    ],
+    "topics": [
+      "public-health"
+    ],
+    "source": "https://www.niehs.nih.gov/research/atniehs/labs/gisbl/dnarna",
+    "evidence": "https://www.niehs.nih.gov/research/scientistSearch/laboratories",
+    "publisher": "National Institute of Environmental Health Sciences"
+  },
+  {
+    "id": "lab-www-niehs-nih-gov-research-atniehs-labs-gisbl-genome",
+    "kind": "lab",
+    "title": "Structural Cell Biology Group",
+    "institutions": [
+      "niehs"
+    ],
+    "topics": [
+      "public-health"
+    ],
+    "source": "https://www.niehs.nih.gov/research/atniehs/labs/gisbl/genome",
+    "evidence": "https://www.niehs.nih.gov/research/scientistSearch/laboratories",
+    "publisher": "National Institute of Environmental Health Sciences"
+  },
+  {
+    "id": "lab-www-niehs-nih-gov-research-atniehs-labs-gisbl-mdnar",
+    "kind": "lab",
+    "title": "Mitochondrial DNA Replication Group",
+    "institutions": [
+      "niehs"
+    ],
+    "topics": [
+      "public-health"
+    ],
+    "source": "https://www.niehs.nih.gov/research/atniehs/labs/gisbl/mdnar",
+    "evidence": "https://www.niehs.nih.gov/research/scientistSearch/laboratories",
+    "publisher": "National Institute of Environmental Health Sciences"
+  },
+  {
+    "id": "lab-www-niehs-nih-gov-research-atniehs-labs-gisbl-mdrr",
+    "kind": "lab",
+    "title": "Mutagenesis & DNA Repair Regulation Group",
+    "institutions": [
+      "niehs"
+    ],
+    "topics": [
+      "public-health"
+    ],
+    "source": "https://www.niehs.nih.gov/research/atniehs/labs/gisbl/mdrr",
+    "evidence": "https://www.niehs.nih.gov/research/scientistSearch/laboratories",
+    "publisher": "National Institute of Environmental Health Sciences"
+  },
+  {
+    "id": "lab-www-niehs-nih-gov-research-atniehs-labs-gisbl-mgd",
+    "kind": "lab",
+    "title": "Mechanisms of Genome Dynamics Group",
+    "institutions": [
+      "niehs"
+    ],
+    "topics": [
+      "public-health"
+    ],
+    "source": "https://www.niehs.nih.gov/research/atniehs/labs/gisbl/mgd",
+    "evidence": "https://www.niehs.nih.gov/research/scientistSearch/laboratories",
+    "publisher": "National Institute of Environmental Health Sciences"
+  },
+  {
+    "id": "lab-www-niehs-nih-gov-research-atniehs-labs-gisbl-mm",
+    "kind": "lab",
+    "title": "Mechanisms of Mutation Group",
+    "institutions": [
+      "niehs"
+    ],
+    "topics": [
+      "public-health"
+    ],
+    "source": "https://www.niehs.nih.gov/research/atniehs/labs/gisbl/mm",
+    "evidence": "https://www.niehs.nih.gov/research/scientistSearch/laboratories",
+    "publisher": "National Institute of Environmental Health Sciences"
+  },
+  {
+    "id": "lab-www-niehs-nih-gov-research-atniehs-labs-gisbl-nmr",
+    "kind": "lab",
+    "title": "Nuclear Magnetic Resonance Group",
+    "institutions": [
+      "niehs"
+    ],
+    "topics": [
+      "public-health"
+    ],
+    "source": "https://www.niehs.nih.gov/research/atniehs/labs/gisbl/nmr",
+    "evidence": "https://www.niehs.nih.gov/research/scientistSearch/laboratories",
+    "publisher": "National Institute of Environmental Health Sciences"
+  },
+  {
+    "id": "lab-www-niehs-nih-gov-research-atniehs-labs-gisbl-sf",
+    "kind": "lab",
+    "title": "Structure Function Group",
+    "institutions": [
+      "niehs"
+    ],
+    "topics": [
+      "public-health"
+    ],
+    "source": "https://www.niehs.nih.gov/research/atniehs/labs/gisbl/sf",
+    "evidence": "https://www.niehs.nih.gov/research/scientistSearch/laboratories",
+    "publisher": "National Institute of Environmental Health Sciences"
+  },
+  {
+    "id": "lab-www-niehs-nih-gov-research-atniehs-labs-gisbl-srr",
+    "kind": "lab",
+    "title": "Stalled Replication Repair Group",
+    "institutions": [
+      "niehs"
+    ],
+    "topics": [
+      "public-health"
+    ],
+    "source": "https://www.niehs.nih.gov/research/atniehs/labs/gisbl/srr",
+    "evidence": "https://www.niehs.nih.gov/research/scientistSearch/laboratories",
+    "publisher": "National Institute of Environmental Health Sciences"
+  },
+  {
+    "id": "lab-www-niehs-nih-gov-research-atniehs-labs-iha-ohat",
+    "kind": "lab",
+    "title": "Health Assessment and Translation",
+    "institutions": [
+      "niehs"
+    ],
+    "topics": [
+      "public-health"
+    ],
+    "source": "https://www.niehs.nih.gov/research/atniehs/labs/iha/ohat",
+    "evidence": "https://www.niehs.nih.gov/research/scientistSearch/laboratories",
+    "publisher": "National Institute of Environmental Health Sciences"
+  },
+  {
+    "id": "lab-www-niehs-nih-gov-research-atniehs-labs-iha-roc",
+    "kind": "lab",
+    "title": "Report on Carcinogens",
+    "institutions": [
+      "niehs"
+    ],
+    "topics": [
+      "public-health"
+    ],
+    "source": "https://www.niehs.nih.gov/research/atniehs/labs/iha/roc",
+    "evidence": "https://www.niehs.nih.gov/research/scientistSearch/laboratories",
+    "publisher": "National Institute of Environmental Health Sciences"
+  },
+  {
+    "id": "lab-www-niehs-nih-gov-research-atniehs-labs-iidl-cell-bio",
+    "kind": "lab",
+    "title": "Cell Biology Group",
+    "institutions": [
+      "niehs"
+    ],
+    "topics": [
+      "public-health"
+    ],
+    "source": "https://www.niehs.nih.gov/research/atniehs/labs/iidl/cell-bio",
+    "evidence": "https://www.niehs.nih.gov/research/scientistSearch/laboratories",
+    "publisher": "National Institute of Environmental Health Sciences"
+  },
+  {
+    "id": "lab-www-niehs-nih-gov-research-atniehs-labs-iidl-eg",
+    "kind": "lab",
+    "title": "Environmental Epigenomics & Disease Group",
+    "institutions": [
+      "niehs"
+    ],
+    "topics": [
+      "public-health"
+    ],
+    "source": "https://www.niehs.nih.gov/research/atniehs/labs/iidl/eg",
+    "evidence": "https://www.niehs.nih.gov/research/scientistSearch/laboratories",
+    "publisher": "National Institute of Environmental Health Sciences"
+  },
+  {
+    "id": "lab-www-niehs-nih-gov-research-atniehs-labs-iidl-enviro-cardio",
+    "kind": "lab",
+    "title": "Environmental Cardiopulmonary Disease Group",
+    "institutions": [
+      "niehs"
+    ],
+    "topics": [
+      "public-health"
+    ],
+    "source": "https://www.niehs.nih.gov/research/atniehs/labs/iidl/enviro-cardio",
+    "evidence": "https://www.niehs.nih.gov/research/scientistSearch/laboratories",
+    "publisher": "National Institute of Environmental Health Sciences"
+  },
+  {
+    "id": "lab-www-niehs-nih-gov-research-atniehs-labs-iidl-gen-epi",
+    "kind": "lab",
+    "title": "Integrative Genomic Epidemiology Group",
+    "institutions": [
+      "niehs"
+    ],
+    "topics": [
+      "public-health"
+    ],
+    "source": "https://www.niehs.nih.gov/research/atniehs/labs/iidl/gen-epi",
+    "evidence": "https://www.niehs.nih.gov/research/scientistSearch/laboratories",
+    "publisher": "National Institute of Environmental Health Sciences"
+  },
+  {
+    "id": "lab-www-niehs-nih-gov-research-atniehs-labs-iidl-host-def",
+    "kind": "lab",
+    "title": "Clinical Investigation of Host Defense",
+    "institutions": [
+      "niehs"
+    ],
+    "topics": [
+      "public-health"
+    ],
+    "source": "https://www.niehs.nih.gov/research/atniehs/labs/iidl/host-def",
+    "evidence": "https://www.niehs.nih.gov/research/scientistSearch/laboratories",
+    "publisher": "National Institute of Environmental Health Sciences"
+  },
+  {
+    "id": "lab-www-niehs-nih-gov-research-atniehs-labs-iidl-immuno-gen",
+    "kind": "lab",
+    "title": "Immunogenetics Group",
+    "institutions": [
+      "niehs"
+    ],
+    "topics": [
+      "public-health"
+    ],
+    "source": "https://www.niehs.nih.gov/research/atniehs/labs/iidl/immuno-gen",
+    "evidence": "https://www.niehs.nih.gov/research/scientistSearch/laboratories",
+    "publisher": "National Institute of Environmental Health Sciences"
+  },
+  {
+    "id": "lab-www-niehs-nih-gov-research-atniehs-labs-iidl-matrixbio",
+    "kind": "lab",
+    "title": "Matrix Biology Group",
+    "institutions": [
+      "niehs"
+    ],
+    "topics": [
+      "public-health"
+    ],
+    "source": "https://www.niehs.nih.gov/research/atniehs/labs/iidl/matrixbio",
+    "evidence": "https://www.niehs.nih.gov/research/scientistSearch/laboratories",
+    "publisher": "National Institute of Environmental Health Sciences"
+  },
+  {
+    "id": "lab-www-niehs-nih-gov-research-atniehs-labs-ln-dn",
+    "kind": "lab",
+    "title": "Developmental Neurobiology Group",
+    "institutions": [
+      "niehs"
+    ],
+    "topics": [
+      "public-health"
+    ],
+    "source": "https://www.niehs.nih.gov/research/atniehs/labs/ln/dn",
+    "evidence": "https://www.niehs.nih.gov/research/scientistSearch/laboratories",
+    "publisher": "National Institute of Environmental Health Sciences"
+  },
+  {
+    "id": "lab-www-niehs-nih-gov-research-atniehs-labs-ln-icp",
+    "kind": "lab",
+    "title": "Ion Channel Physiology Group",
+    "institutions": [
+      "niehs"
+    ],
+    "topics": [
+      "public-health"
+    ],
+    "source": "https://www.niehs.nih.gov/research/atniehs/labs/ln/icp",
+    "evidence": "https://www.niehs.nih.gov/research/scientistSearch/laboratories",
+    "publisher": "National Institute of Environmental Health Sciences"
+  },
+  {
+    "id": "lab-www-niehs-nih-gov-research-atniehs-labs-ln-iv",
+    "kind": "lab",
+    "title": "In Vivo Neurobiology Group",
+    "institutions": [
+      "niehs"
+    ],
+    "topics": [
+      "public-health"
+    ],
+    "source": "https://www.niehs.nih.gov/research/atniehs/labs/ln/iv",
+    "evidence": "https://www.niehs.nih.gov/research/scientistSearch/laboratories",
+    "publisher": "National Institute of Environmental Health Sciences"
+  },
+  {
+    "id": "lab-www-niehs-nih-gov-research-atniehs-labs-ln-nc",
+    "kind": "lab",
+    "title": "Neurobehavioral Circuits Group",
+    "institutions": [
+      "niehs"
+    ],
+    "topics": [
+      "public-health"
+    ],
+    "source": "https://www.niehs.nih.gov/research/atniehs/labs/ln/nc",
+    "evidence": "https://www.niehs.nih.gov/research/scientistSearch/laboratories",
+    "publisher": "National Institute of Environmental Health Sciences"
+  },
+  {
+    "id": "lab-www-niehs-nih-gov-research-atniehs-labs-ln-ne",
+    "kind": "lab",
+    "title": "Neuroepigenomics Group",
+    "institutions": [
+      "niehs"
+    ],
+    "topics": [
+      "public-health"
+    ],
+    "source": "https://www.niehs.nih.gov/research/atniehs/labs/ln/ne",
+    "evidence": "https://www.niehs.nih.gov/research/scientistSearch/laboratories",
+    "publisher": "National Institute of Environmental Health Sciences"
+  },
+  {
+    "id": "lab-www-niehs-nih-gov-research-atniehs-labs-ln-neuropharm",
+    "kind": "lab",
+    "title": "Neuropharmacology Group",
+    "institutions": [
+      "niehs"
+    ],
+    "topics": [
+      "public-health"
+    ],
+    "source": "https://www.niehs.nih.gov/research/atniehs/labs/ln/neuropharm",
+    "evidence": "https://www.niehs.nih.gov/research/scientistSearch/laboratories",
+    "publisher": "National Institute of Environmental Health Sciences"
+  },
+  {
+    "id": "lab-www-niehs-nih-gov-research-atniehs-labs-ln-sdp",
+    "kind": "lab",
+    "title": "Synaptic & Developmental Plasticity Group",
+    "institutions": [
+      "niehs"
+    ],
+    "topics": [
+      "public-health"
+    ],
+    "source": "https://www.niehs.nih.gov/research/atniehs/labs/ln/sdp",
+    "evidence": "https://www.niehs.nih.gov/research/scientistSearch/laboratories",
+    "publisher": "National Institute of Environmental Health Sciences"
+  },
+  {
+    "id": "lab-www-niehs-nih-gov-research-atniehs-labs-mcbl-calcium-signaling",
+    "kind": "lab",
+    "title": "Calcium Signaling in Health & Disease Group",
+    "institutions": [
+      "niehs"
+    ],
+    "topics": [
+      "public-health"
+    ],
+    "source": "https://www.niehs.nih.gov/research/atniehs/labs/mcbl/calcium_signaling",
+    "evidence": "https://www.niehs.nih.gov/research/scientistSearch/laboratories",
+    "publisher": "National Institute of Environmental Health Sciences"
+  },
+  {
+    "id": "lab-www-niehs-nih-gov-research-atniehs-labs-mcbl-metabolism",
+    "kind": "lab",
+    "title": "Metabolism, Genes, and Environment Group",
+    "institutions": [
+      "niehs"
+    ],
+    "topics": [
+      "public-health"
+    ],
+    "source": "https://www.niehs.nih.gov/research/atniehs/labs/mcbl/metabolism",
+    "evidence": "https://www.niehs.nih.gov/research/scientistSearch/laboratories",
+    "publisher": "National Institute of Environmental Health Sciences"
+  },
+  {
+    "id": "lab-www-niehs-nih-gov-research-atniehs-labs-mcbl-molecular",
+    "kind": "lab",
+    "title": "Molecular Endocrinology Group",
+    "institutions": [
+      "niehs"
+    ],
+    "topics": [
+      "public-health"
+    ],
+    "source": "https://www.niehs.nih.gov/research/atniehs/labs/mcbl/molecular",
+    "evidence": "https://www.niehs.nih.gov/research/scientistSearch/laboratories",
+    "publisher": "National Institute of Environmental Health Sciences"
+  },
+  {
+    "id": "lab-www-niehs-nih-gov-research-atniehs-labs-mcbl-nucleolar",
+    "kind": "lab",
+    "title": "Nucleolar Integrity Group",
+    "institutions": [
+      "niehs"
+    ],
+    "topics": [
+      "public-health"
+    ],
+    "source": "https://www.niehs.nih.gov/research/atniehs/labs/mcbl/nucleolar",
+    "evidence": "https://www.niehs.nih.gov/research/scientistSearch/laboratories",
+    "publisher": "National Institute of Environmental Health Sciences"
+  },
+  {
+    "id": "lab-www-niehs-nih-gov-research-atniehs-labs-mcbl-polypeptide",
+    "kind": "lab",
+    "title": "Post-Transcriptional Gene Expression Group",
+    "institutions": [
+      "niehs"
+    ],
+    "topics": [
+      "public-health"
+    ],
+    "source": "https://www.niehs.nih.gov/research/atniehs/labs/mcbl/polypeptide",
+    "evidence": "https://www.niehs.nih.gov/research/scientistSearch/laboratories",
+    "publisher": "National Institute of Environmental Health Sciences"
+  },
+  {
+    "id": "lab-www-niehs-nih-gov-research-atniehs-labs-mtb-mole-path",
+    "kind": "lab",
+    "title": "Molecular Pathogenesis Group",
+    "institutions": [
+      "niehs"
+    ],
+    "topics": [
+      "public-health"
+    ],
+    "source": "https://www.niehs.nih.gov/research/atniehs/labs/mtb/mole-path",
+    "evidence": "https://www.niehs.nih.gov/research/scientistSearch/laboratories",
+    "publisher": "National Institute of Environmental Health Sciences"
+  },
+  {
+    "id": "lab-www-niehs-nih-gov-research-atniehs-labs-mtb-neurodevelopmental",
+    "kind": "lab",
+    "title": "Neurodevelopmental and Behavioral Toxicology Group",
+    "institutions": [
+      "niehs"
+    ],
+    "topics": [
+      "public-health"
+    ],
+    "source": "https://www.niehs.nih.gov/research/atniehs/labs/mtb/neurodevelopmental",
+    "evidence": "https://www.niehs.nih.gov/research/scientistSearch/laboratories",
+    "publisher": "National Institute of Environmental Health Sciences"
+  },
+  {
+    "id": "lab-www-niehs-nih-gov-research-atniehs-labs-ptb-niceatm",
+    "kind": "lab",
+    "title": "NTP Interagency Center for the Evaluation of Alternative Toxicological Methods (NICEATM)",
+    "institutions": [
+      "niehs"
+    ],
+    "topics": [
+      "public-health"
+    ],
+    "source": "https://www.niehs.nih.gov/research/atniehs/labs/ptb/niceatm",
+    "evidence": "https://www.niehs.nih.gov/research/scientistSearch/laboratories",
+    "publisher": "National Institute of Environmental Health Sciences"
+  },
+  {
+    "id": "lab-www-niehs-nih-gov-research-atniehs-labs-ptb-spatiotemporal",
+    "kind": "lab",
+    "title": "Spatiotemporal Exposures and Toxicology Group",
+    "institutions": [
+      "niehs"
+    ],
+    "topics": [
+      "public-health"
+    ],
+    "source": "https://www.niehs.nih.gov/research/atniehs/labs/ptb/spatiotemporal",
+    "evidence": "https://www.niehs.nih.gov/research/scientistSearch/laboratories",
+    "publisher": "National Institute of Environmental Health Sciences"
+  },
+  {
+    "id": "lab-www-niehs-nih-gov-research-atniehs-labs-ptb-toxico",
+    "kind": "lab",
+    "title": "Toxicoinformatics Group",
+    "institutions": [
+      "niehs"
+    ],
+    "topics": [
+      "public-health"
+    ],
+    "source": "https://www.niehs.nih.gov/research/atniehs/labs/ptb/toxico",
+    "evidence": "https://www.niehs.nih.gov/research/scientistSearch/laboratories",
+    "publisher": "National Institute of Environmental Health Sciences"
+  },
+  {
+    "id": "lab-www-niehs-nih-gov-research-atniehs-labs-rdbl-developmental",
+    "kind": "lab",
+    "title": "Reproductive Developmental Biology Group",
+    "institutions": [
+      "niehs"
+    ],
+    "topics": [
+      "public-health"
+    ],
+    "source": "https://www.niehs.nih.gov/research/atniehs/labs/rdbl/developmental",
+    "evidence": "https://www.niehs.nih.gov/research/scientistSearch/laboratories",
+    "publisher": "National Institute of Environmental Health Sciences"
+  },
+  {
+    "id": "lab-www-niehs-nih-gov-research-atniehs-labs-rdbl-male-reproduction",
+    "kind": "lab",
+    "title": "Male Reproduction & RNA Biology Group",
+    "institutions": [
+      "niehs"
+    ],
+    "topics": [
+      "public-health"
+    ],
+    "source": "https://www.niehs.nih.gov/research/atniehs/labs/rdbl/male-reproduction",
+    "evidence": "https://www.niehs.nih.gov/research/scientistSearch/laboratories",
+    "publisher": "National Institute of Environmental Health Sciences"
+  },
+  {
+    "id": "lab-www-niehs-nih-gov-research-atniehs-labs-rdbl-pharmaco",
+    "kind": "lab",
+    "title": "Pharmacogenetics Group",
+    "institutions": [
+      "niehs"
+    ],
+    "topics": [
+      "public-health"
+    ],
+    "source": "https://www.niehs.nih.gov/research/atniehs/labs/rdbl/pharmaco",
+    "evidence": "https://www.niehs.nih.gov/research/scientistSearch/laboratories",
+    "publisher": "National Institute of Environmental Health Sciences"
+  },
+  {
+    "id": "lab-www-niehs-nih-gov-research-atniehs-labs-rdbl-placental-cell",
+    "kind": "lab",
+    "title": "Placental Cell Biology Group",
+    "institutions": [
+      "niehs"
+    ],
+    "topics": [
+      "public-health"
+    ],
+    "source": "https://www.niehs.nih.gov/research/atniehs/labs/rdbl/placental-cell",
+    "evidence": "https://www.niehs.nih.gov/research/scientistSearch/laboratories",
+    "publisher": "National Institute of Environmental Health Sciences"
+  },
+  {
+    "id": "lab-www-niehs-nih-gov-research-atniehs-labs-rdbl-pregnancy",
+    "kind": "lab",
+    "title": "Pregnancy & Female Reproduction Group",
+    "institutions": [
+      "niehs"
+    ],
+    "topics": [
+      "public-health"
+    ],
+    "source": "https://www.niehs.nih.gov/research/atniehs/labs/rdbl/pregnancy",
+    "evidence": "https://www.niehs.nih.gov/research/scientistSearch/laboratories",
+    "publisher": "National Institute of Environmental Health Sciences"
+  },
+  {
+    "id": "lab-www-niehs-nih-gov-research-atniehs-labs-rdbl-reproductive",
+    "kind": "lab",
+    "title": "Reproductive Medicine Group",
+    "institutions": [
+      "niehs"
+    ],
+    "topics": [
+      "public-health"
+    ],
+    "source": "https://www.niehs.nih.gov/research/atniehs/labs/rdbl/reproductive",
+    "evidence": "https://www.niehs.nih.gov/research/scientistSearch/laboratories",
+    "publisher": "National Institute of Environmental Health Sciences"
+  },
+  {
+    "id": "lab-www-wakemed-org-about-us-education-research-and-innovation-clinical-research-institute-cri",
+    "kind": "lab",
+    "title": "Clinical Research Institute CRI",
+    "institutions": [
+      "wakemed-clinical-research-institute"
+    ],
+    "topics": [
+      "clinical-care"
+    ],
+    "source": "https://www.wakemed.org/about-us/education-research-and-innovation/clinical-research-institute-cri",
+    "evidence": "https://www.wakemed.org/about-us/education-research-and-innovation/clinical-research-institute-cri",
+    "publisher": "WakeMed"
+  }
+]

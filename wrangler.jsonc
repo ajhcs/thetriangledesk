@@ -1,0 +1,28 @@
+// Cloudflare configuration for The Triangle Desk.
+// Pages render in the Worker from D1; dist/ holds static assets only.
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "the-triangle-desk",
+  "account_id": "1e5f92087e779df50f3f3546a0eed22e",
+  "main": "worker/index.mjs",
+  "compatibility_date": "2026-08-26",
+  "workers_dev": true,
+  "routes": [
+    { "pattern": "thetriangledesk.org", "custom_domain": true },
+    { "pattern": "www.thetriangledesk.org", "custom_domain": true }
+  ],
+  "observability": { "enabled": true, "head_sampling_rate": 1 },
+  "assets": {
+    "directory": "./dist",
+    "binding": "ASSETS",
+    "not_found_handling": "none"
+  },
+  "d1_databases": [
+    {
+      "binding": "DB",
+      "database_name": "the-triangle-desk",
+      "database_id": "4569e555-6ccd-409d-b400-0dc1ede9025e",
+      "migrations_dir": "migrations"
+    }
+  ]
+}

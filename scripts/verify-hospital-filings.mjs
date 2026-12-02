@@ -1,0 +1,61 @@
+import assert from 'node:assert/strict';
+import { readFile } from 'node:fs/promises';
+import { join, resolve } from 'node:path';
+import { routeCommons } from '../worker/commons.mjs';
+
+const dist = resolve(process.argv[2] ?? 'dist');
+const assets = { fetch: async request => new Response(await readFile(join(dist, new URL(request.url).pathname))) };
+async function request(params, html = false, method = 'GET') {
+  const url = new URL(html ? 'https://local.test/discover/data/commons/?view=filings' : 'https://local.test/api/data/v1/filings');
+  for (const [key,value] of Object.entries(params)) url.searchParams.set(key,value);
+  return routeCommons(new Request(url,{method}), { ASSETS: assets }, url);
+}
+const catalogue = JSON.parse(await readFile(join(dist,'_commons/catalog.json')));
+let checked = 0, rowCount = 0;
+for (const source of catalogue.sources.filter(s => s.kind === 'filings')) {
+  const response = await request({dataset:source.id,limit:1});
+  assert.equal(response.status,200,source.id);
+  const first = await response.json();
+  assert.equal(first.total,source.rows,source.id);
+  assert.equal(first.results.length,1);
+  const last = await (await request({dataset:source.id,page:Math.ceil(source.rows/100),limit:100})).json();
+  assert.equal(last.results.length,(source.rows-1)%100+1);
+  assert.equal(last.next,null);
+  checked++;
+  rowCount+=source.rows;
+}
+const archive = await (await request({dataset:'cms-archive-2026-11-12',identifier:'34C0001017'})).json();
+assert.equal(archive.total,0,'Freestanding ASC leaked into the hospital archive');
+const conflict = await (await request({dataset:'nc-renewals-2024',scope:'Unresolved campus scope',type:'Beds and inpatient days by service'})).json();
+assert(conflict.total > 0);
+assert(conflict.results.every(row => row.county_fips === null && row.values['Published site label']));
+const dataset = 'nc-renewals-2025';
+const totals = (await (await request({dataset,type:'Facility totals',identifier:'H0238'})).json()).results;
+assert.equal(totals.length,1);
+assert.equal(totals[0].scope,'Hospital license');
+assert.equal(totals[0].values.intLicAcCareBedsAdmissions,'11984');
+const oneSite = (await (await request({dataset,scope:'Named reporting site',q:'Hillsborough',type:'Beds and inpatient days by service'})).json()).results;
+assert(oneSite.some(r => r.identifier === 'H0157' && r.name.includes('Hillsborough')));
+const allSites = (await (await request({dataset,scope:'Combined campuses under one license',identifier:'H0157',type:'Beds and inpatient days by service'})).json()).results;
+assert(allSites.length > 0);
+assert(allSites.every(r => r.scope !== oneSite[0].scope));
+const energy = await (await request({dataset:'unc-energy-water',period:'2024-2025'})).json();
+assert.equal(energy.results.find(r => r.type==='Net energy performance').values['Energy cost (USD)'],21415335);
+assert.equal(energy.results.find(r => r.type==='Water and sewer performance').values['Gallons per square foot'],43.8);
+const system = await (await request({dataset:'duke-emissions',county:'37063'})).json();
+assert.equal(system.total,0);
+const wake = await (await request({dataset:'wakemed-statistics',type:'Outpatient Surgeries',scope:'Health system'})).json();
+assert.equal(wake.results[0].values['Reported amount'],29171);
+assert.equal(wake.results[0].values['Annual PDF system total'],30882);
+assert.equal(wake.results[0].county_fips,null);
+const bonds = await (await request({dataset:'hospital-bonds',identifier:'duke-health-system',type:'Offering statement'})).json();
+assert.equal(bonds.results.reduce((n,r)=>n+r.values['Par amount (USD)'],0),488780000);
+assert(bonds.results.every(r=>r.scope==='Bond issue' && r.county_fips===null));
+const html = await (await request({dataset,identifier:'H0238',type:'Facility totals'},true)).text();
+for (const term of ['11984','Hospital license','Duke Raleigh Hospital','Apply filters','Download page (CSV)','Field labels']) assert(html.includes(term),term);
+const csv = await (await request({dataset:'hospital-bonds',format:'csv',limit:1})).text();
+assert(csv.startsWith('identifier,name,scope,county_fips'));
+assert(csv.includes('publisher_source'));
+assert.equal((await request({dataset:'unknown'})).status,400);
+assert.equal(await (await request({dataset},false,'HEAD')).text(),'');
+console.log('Verified ' + checked + ' filing datasets and ' + rowCount + ' source rows. Campus, license, provider, system, issue, pagination, HTML and CSV checks passed.');

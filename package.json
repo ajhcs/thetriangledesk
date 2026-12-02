@@ -4,6 +4,17 @@
   "type": "module",
   "scripts": {
     "build": "node scripts/build.mjs",
-    "preview": "python3 -m http.server 4173 --bind 127.0.0.1 --directory dist"
+    "db:migrate:local": "wrangler d1 migrations apply the-triangle-desk --local",
+    "db:load:local": "node scripts/load-d1.mjs --local",
+    "dev": "wrangler dev",
+    "db:migrate:remote": "wrangler d1 migrations apply the-triangle-desk --remote",
+    "db:load:remote": "node scripts/load-d1.mjs --remote",
+    "deploy": "npm run build && wrangler deploy"
+  },
+  "devDependencies": {
+    "wrangler": "4.153.0"
+  },
+  "engines": {
+    "node": ">=22"
   }
 }

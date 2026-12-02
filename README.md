@@ -1,17 +1,64 @@
 # The Triangle Desk
 
-A source-linked healthcare research directory for Raleigh, Durham, Chapel Hill, and Research Triangle Park. The initial catalog covers Wake, Durham, and Orange counties.
+A source-linked health research directory for Raleigh, Durham, Chapel Hill, and Research Triangle Park. It covers Orange, Durham, and Wake counties.
+
+## How it runs
+
+The site runs on Cloudflare the same way as The Valley Desk: a Worker renders every page per request from a D1 database, and static files (CSS, scripts, fonts, the archive download) are served from `dist/` through the Worker's assets binding.
+
+- `npm run build` reads `data/` and `src/records.json`, computes profiles and similar research, and writes `dist/` (static assets) and `build/d1/` (ordered SQL load files).
+- `migrations/` holds the D1 schema: `works`, institution and subject joins, indexed collection pagination, an FTS5 index, and precomputed summaries.
+- `worker/` holds the Worker: page routing (`index.mjs`), search (`search.mjs`), D1 access (`store.mjs`), and the JSON API, feeds, sitemaps, `robots.txt`, and `llms.txt` (`api.mjs`).
+- `src/render.mjs` and `src/charts.mjs` are the page templates, shared by the build and the Worker.
+
+Use Node.js 22 or later with the Wrangler version pinned in the lockfile.
 
 ## Run locally
 
 ```sh
+npm install
 npm run build
-npm run preview
+npm run db:migrate:local
+npm run db:load:local
+npm run dev
 ```
 
-Open http://127.0.0.1:4173/. The build uses Node.js and the preview uses Python 3. No application dependencies are required. The generated `dist/` can be served by any static host that serves directory index pages.
+Open http://127.0.0.1:8787/. Rebuild and reload after changing the data.
 
-## Publication backfill
+## Deploy to Cloudflare
+
+The Worker uses the existing `the-triangle-desk` D1 database. Its Cloudflare account, database ID, and custom domains (`thetriangledesk.org` and `www.thetriangledesk.org`) are configured in `wrangler.jsonc`. The Worker redirects directory page requests from `www` to the apex.
+
+Build the edition and verify the Worker bundle locally:
+
+```sh
+npm run build
+npx wrangler deploy --dry-run
+```
+
+For the first public launch, load the edition before attaching the domains:
+
+```sh
+npm run db:migrate:remote
+npm run db:load:remote
+npx wrangler d1 execute the-triangle-desk --remote --command "SELECT COUNT(*) AS works FROM works"
+```
+
+Compare the remote count with `works` in `build/d1/manifest.json`. After they agree, run `npx wrangler deploy` from the same build to publish the Worker and attach both domains. Check the homepage, `/api/directory/summary`, and the `www` redirect over HTTPS. On later editions, the load replaces the directory tables, so pages can be incomplete during the import. HTML responses are cached at the edge for five minutes.
+
+## Pages and endpoints
+
+- **Home** with the county triangle, a monthly publication chart, topics, formats, institutions, recent work, and this year's most-studied subjects.
+- **Search** at `/discover/works/`: full-text search with filters for format, topic, county, year, open access, evidence label, institution, journal, and subject heading, plus facet counts and numbered pages. Every search links its Atom feed and its JSON.
+- **A page for every work** at `/discover/publication/<slug>/` and `/discover/listing/<id>/`, with Triangle authors highlighted, affiliation evidence, identifiers, subject headings, similar research, and more from the same institution and topic.
+- **Profiles** for every institution, topic, and county, each with a scoped feed. An **Institutions** directory and a **Connections** page.
+- **Collections** for clinical studies, software, labs and centers, research datasets, and regional datasets. Collections show 40 records per page. Study details report registry and publisher site evidence separately from lead sponsorship.
+- **Data Commons** at `/discover/data/commons/` with regional measures, service sites, hospital finances, and a [hospital filings explorer](/discover/data/commons/?view=filings). Filings identify the reporting campus, license, Medicare provider, filer, utility footprint, or debt issue. Its bounded JSON and CSV endpoints are under `/api/data/v1/`.
+- **Record links** connect research publications to software, datasets, registered studies, and their published versions with source evidence.
+- **API:** `/api/directory/works` (search as JSON), `/api/directory/works/{id}`, `/api/directory/institutions`, `/api/directory/summary`, described in `/api/openapi.json`.
+- **Feeds and crawlers:** `/discover/updates.xml` takes any search filter. `/sitemap.xml`, `/robots.txt`, and `/llms.txt`.
+
+## Publication archive
 
 The [publication archive](data/publications.jsonl.gz) contains 67,118 bibliographic records for 67,037 distinct works. It covers Europe PMC first-index dates from January 2023 through November 30, 2026. Each annual cohort was independently audited. Publication dates and source links are retained per record.
 
@@ -19,14 +66,17 @@ The [publication archive](data/publications.jsonl.gz) contains 67,118 bibliograp
 gzip -dc data/publications.jsonl.gz > publications.jsonl
 ```
 
-The [archive manifest](data/publications-manifest.json) includes counts and SHA-256 checksums. The [institution reference](data/publication-institutions.json) resolves institution IDs. The [record schema](data/publications.schema.json) is adapted from The Valley Desk under its [MIT license](data/LICENSE.TVD).
-
-The static preview builds from the seed catalog in `src/records.json`. The full backfill is available as the separate publication archive.
+The [archive manifest](data/publications-manifest.json) includes counts and SHA-256 checksums. The [institution reference](data/publication-institutions.json) resolves institution IDs. The [record schema](data/publications.schema.json) is adapted from The Valley Desk under its [MIT license](data/LICENSE.TVD). The build checks the archive's record count against the manifest.
 
 ## Maintain the catalog
 
-Edit `src/records.json` for listings and `src/catalog.mjs` for institutions, topics, counties, and the catalog edition date. Each listing needs a source URL and Triangle institutional evidence or county coverage. Use the date supplied by the source when available. Link related records only when the relationship is source-supported.
+- `data/` holds the publication archive and institution reference.
+- `src/records.json` preserves the original listings and their URLs. `data/clinical-studies.jsonl.gz` supplies the full registry and publisher snapshot. The software, lab, and dataset listing files in `data/` supply the expanded collections.
+- `data/record-links.json` supplies reviewed typed relationships. `data/commons/` supplies redistributable regional projections and references to other source files.
+- `src/catalog.mjs` holds the counties, topics, formats, short institution names, and the catalog edition date.
+- `src/data.mjs` loads and profiles the data and computes similar research at build time.
+- `src/assets/` holds the stylesheet, scripts, brand mark, and fonts.
 
-The build generates the directory, listing pages, counts, an Atom feed, and the JSON snapshot from the same inputs. Search filters the snapshot in the browser. Source refreshes are manual.
+## Credits
 
-County geometry is from the U.S. Census Bureau's [2024 Cartographic Boundary Files](https://www.census.gov/geographies/mapping-files/2024/geo/carto-boundary-file.html), using the 1:5,000,000 county layer. The desktop layout follows [The Valley Desk](https://thevalleydesk.org/).
+County geometry is from the U.S. Census Bureau's [2024 Cartographic Boundary Files](https://www.census.gov/geographies/mapping-files/2024/geo/carto-boundary-file.html), using the 1:5,000,000 county layer. Type is set in [Source Serif 4](https://github.com/adobe-fonts/source-serif) and [Public Sans](https://github.com/uswds/public-sans) under the SIL Open Font License; license texts are in `src/assets/fonts/`. The directory model follows [The Valley Desk](https://thevalleydesk.org/).
