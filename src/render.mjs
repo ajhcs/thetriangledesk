@@ -1,4 +1,4 @@
-import { catalogDate, counties, formats, generalTerms, institutionKinds, kinds, topics } from './catalog.mjs';
+import { catalogDate, counties, formats, institutionKinds, kinds, topics } from './catalog.mjs';
 import { countyGlyph, countyMap, escape, monthlyChart, number, triangleFigure } from './charts.mjs';
 
 export { escape };
@@ -49,14 +49,18 @@ const percent = (part, whole) => (whole ? `${Math.round((part / whole) * 100)}%`
 const searchIcon = '<svg width="18" height="18" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><circle cx="8.5" cy="8.5" r="5.5"/><path d="m12.7 12.7 4.3 4.3"/></svg>';
 const arrow = '<span class="arrow" aria-hidden="true">→</span>';
 const external = '<span class="arrow" aria-hidden="true">↗</span>';
+const glyph = paths => `<svg class="glyph" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" aria-hidden="true">${paths}</svg>`;
+const themeIcons = {
+  light: glyph('<circle cx="10" cy="10" r="3.2"/><path d="M10 2.5v2M10 15.5v2M2.5 10h2M15.5 10h2M4.7 4.7l1.4 1.4M13.9 13.9l1.4 1.4M4.7 15.3l1.4-1.4M13.9 6.1l1.4-1.4"/>'),
+  dark: glyph('<path d="M15.5 12.2A6.4 6.4 0 0 1 7.8 4.5a6.4 6.4 0 1 0 7.7 7.7Z"/>'),
+  system: glyph('<circle cx="10" cy="10" r="6.2"/><path d="M10 3.8a6.2 6.2 0 0 1 0 12.4Z" fill="currentColor" stroke="none"/>'),
+};
 
 const nav = [
   ['publication', '/discover/publications/', 'Publications'],
   ['project', '/discover/software/', 'Software'],
   ['study', '/discover/studies/', 'Studies'],
   ['dataset', '/discover/datasets/', 'Datasets'],
-  ['institutions', '/discover/institutions/', 'Institutions'],
-  ['connections', '/discover/connections/', 'Connections'],
   ['about', '/discover/methodology/', 'About'],
 ];
 
@@ -65,10 +69,6 @@ const brand = `<img class="brand-mark" src="/assets/mark.svg" width="30" height=
 export function page({ title, description, path, body, section, headerSearch = true, searchCount, head = '' }) {
   const navigation = nav.map(([key, url, label]) =>
     `<a href="${url}"${section === key || path === url ? ' aria-current="page"' : ''}>${label}</a>`).join('');
-  const quickSearch = headerSearch ? `<form class="quick-search" action="${worksPath}" method="get" role="search">
-        <label class="sr-only" for="quick-q">Search the catalog</label>
-        ${searchIcon}<input id="quick-q" name="q" type="search" placeholder="Search ${searchCount ? number(searchCount) : ''} works" maxlength="200" autocomplete="off">
-      </form>` : '';
   return `<!doctype html>
 <html lang="en-US">
 <head>
@@ -90,7 +90,6 @@ export function page({ title, description, path, body, section, headerSearch = t
   <div class="frame masthead-inner">
     <a class="brand" href="/"${path === '/' ? ' aria-current="page"' : ''}>${brand}</a>
     <nav class="site-nav" aria-label="Primary">${navigation}</nav>
-    ${quickSearch}
   </div>
 </header>
 <main id="main" tabindex="-1">${body}</main>
@@ -101,19 +100,15 @@ export function page({ title, description, path, body, section, headerSearch = t
   </div>
   <div class="footer-body">
     <div class="frame footer-inner">
-      <div class="footer-brand">
-        <a class="brand" href="/">${brand}</a>
-        <p>Health research from Raleigh, Durham, Chapel Hill, and Research Triangle Park. Catalog edition ${editionLabel}.</p>
-      </div>
-      <nav class="footer-nav" aria-label="Footer">
-        <div><h2>Explore</h2><a href="/discover/new/">What’s new</a><a href="${worksPath}">Search</a><a href="/discover/institutions/">Institutions</a><a href="/discover/connections/">Connections</a></div>
-        <div><h2>Data</h2><a href="/discover/data/">Downloads and API</a><a href="/discover/updates.xml">Atom feed</a><a href="/discover/methodology/">Methodology</a><a href="${repository}">Source code</a></div>
+      <nav class="footer-links" aria-label="Footer">
+        <a href="/discover/new/">What’s new</a><a href="${worksPath}">Search</a><a href="/discover/updates.xml">Atom feed</a><a href="/discover/data/">API and downloads</a><a href="/discover/institutions/">Institutions</a><a href="/discover/connections/">Connections</a><a href="${repository}">Source code</a>
       </nav>
       <div class="theme-control" role="group" aria-label="Color theme" hidden>
-        <button type="button" data-theme-choice="light" aria-pressed="false">Day</button>
-        <button type="button" data-theme-choice="dark" aria-pressed="false">Night</button>
-        <button type="button" data-theme-choice="system" aria-pressed="true">Auto</button>
+        <button type="button" data-theme-choice="light" aria-pressed="false">${themeIcons.light}Day</button>
+        <button type="button" data-theme-choice="dark" aria-pressed="false">${themeIcons.dark}Night</button>
+        <button type="button" data-theme-choice="system" aria-pressed="true" title="Follow this device’s setting">${themeIcons.system}Auto</button>
       </div>
+      <p class="footer-copy"><a class="footer-brand" href="/">The Triangle Desk</a> · Health research from Raleigh, Durham, Chapel Hill, and Research Triangle Park · Catalog edition ${editionLabel}</p>
     </div>
   </div>
 </footer>
@@ -149,21 +144,22 @@ function institutionNames(item, institutions, limit = 3) {
 
 export function workItem(item, ctx, { level = 3, compact = false, words } = {}) {
   const format = formats[item.format];
+  const kind = `<span class="fmt fmt-${format.group}">${format.name}</span>`;
   if (compact) {
-    return `<li class="work compact"><p class="kicker"><span class="fmt fmt-${format.group}">${format.name}</span>${item.venue ? `<span class="venue">${escape(item.venue)}</span>` : ''}${item.date ? `<span>${item.date.slice(0, 4)}</span>` : ''}</p><h${level}><a href="${workPath(item)}">${escape(item.title)}</a></h${level}></li>`;
+    return `<li class="work compact"><h${level}><a href="${workPath(item)}">${escape(item.title)}</a></h${level}><p class="kicker">${kind}${item.venue ? `<span class="venue">${escape(item.venue)}</span>` : ''}${item.date ? `<span>${item.date.slice(0, 4)}</span>` : ''}</p></li>`;
   }
   const parts = [];
   if (item.venue) parts.push(`<span class="venue">${escape(item.venue)}</span>`);
   else if (item.publisher) parts.push(`<span class="venue">${escape(item.publisher)}</span>`);
   if (item.date) parts.push(`<time datetime="${item.date}">${formatDate(item.date)}</time>`);
-  const flags = [];
-  if (item.retracted) flags.push('<span class="flag warn">Retracted</span>');
-  if (item.openAccess) flags.push('<span class="flag open">Open access</span>');
-  if (!item.verified) flags.push('<span class="flag">Listed</span>');
+  const names = institutionNames(item, ctx.institutions);
+  if (names || item.counties.length) parts.push(`<span class="where">${countyGlyph(item.counties)}${names}</span>`);
+  if (item.retracted) parts.push('<span class="flag warn">Retracted</span>');
+  if (item.openAccess) parts.push('<span>Open access</span>');
+  parts.push(`<span>${item.verified ? 'Verified' : 'Listed'}</span>`);
   return `<li class="work">
-    <p class="kicker"><span class="fmt fmt-${format.group}">${format.name}</span>${parts.join('')}</p>
     <h${level}><a href="${workPath(item)}">${highlighted(item.title, words)}</a></h${level}>
-    <p class="work-meta">${countyGlyph(item.counties)}<span>${institutionNames(item, ctx.institutions)}</span>${flags.join('')}</p>
+    <p class="kicker">${kind}${parts.join('')}</p>
   </li>`;
 }
 const workList = (items, ctx, options) => `<ol class="works">${items.map(item => workItem(item, ctx, options)).join('')}</ol>`;
@@ -299,48 +295,40 @@ function highlighted(text, words) {
   return out + escape(text.slice(cursor));
 }
 
-function facetLink(label, count, href, current, { dot } = {}) {
-  return `<li><a class="facet-option" href="${escape(href)}"${current ? ' aria-current="true"' : ''}${!count && !current ? ' aria-disabled="true"' : ''}>
-    <span>${dot ? `<span class="dot county-${dot}" aria-hidden="true"></span>` : ''}${escape(label)}</span><span class="count">${number(count)}</span></a></li>`;
+// Filters sit in one row of selects above the results, as on The Valley Desk.
+// Each option carries its count under the current search. The selects belong to
+// the search form, so choosing one resubmits the whole search.
+function filterSelect(label, name, current, options, any) {
+  const items = [['', any], ...options].map(([value, text, count]) =>
+    `<option value="${escape(value)}"${value === current && value ? ' selected' : ''}>${escape(text)}${count === undefined ? '' : ` (${number(count)})`}</option>`).join('');
+  return `<label${current ? ' class="is-set"' : ''}><span class="sr-only">${label}</span><select form="catalog-search" name="${name}">${items}</select></label>`;
 }
-const facetGroup = (title, items, extra = '') => (items.length ? `<section class="facet-group"><h2>${title}</h2><ul>${items.join('')}</ul>${extra}</section>` : '');
 
-function facetPanel(ctx, state, facets) {
-  const toggle = (key, value) => stateUrl(state, { [key]: state[key] === value ? '' : value, page: 1 });
-  const toggleMany = (key, value) => stateUrl(state, {
-    [key]: state[key].includes(value) ? state[key].filter(entry => entry !== value) : [...state[key], value].slice(0, 4), page: 1,
-  });
-  const groups = [];
+function filterRow(ctx, state, facets) {
   const formatCounts = new Map(facets.formats);
-  groups.push(facetGroup('Format', Object.entries(formats).filter(([id]) => formatCounts.get(id) || state.format === id)
-    .map(([id, item]) => facetLink(item.plural, formatCounts.get(id) ?? 0, toggle('format', id), state.format === id))));
-  groups.push(facetGroup('Topic', facets.topics.filter(([id]) => topics[id])
-    .map(([id, count]) => facetLink(topics[id].name, count, toggle('topic', id), state.topic === id))));
   const countyCounts = new Map(facets.counties);
-  groups.push(facetGroup('County', [
-    ...Object.entries(counties).map(([id, county]) => facetLink(county.name, countyCounts.get(id) ?? 0, toggleMany('county', id), state.county.includes(id), { dot: id })),
-    facetLink('Two or more counties', facets.multi, toggle('span', 'multi'), Boolean(state.span)),
-  ]));
   const yearCounts = new Map(facets.years);
-  groups.push(facetGroup('Year', [...searchYears, 'earlier'].filter(year => yearCounts.get(year) || state.year === year)
-    .map(year => facetLink(year === 'earlier' ? 'Earlier or undated' : year, yearCounts.get(year) ?? 0, toggle('year', year), state.year === year))));
-  groups.push(facetGroup('Access and evidence', [
-    facetLink('Open access', facets.open, toggle('oa', '1'), Boolean(state.oa)),
-    facetLink('Verified county link', facets.verified, toggle('label', 'verified'), state.label === 'verified'),
-    facetLink('Listed only', facets.total - facets.verified, toggle('label', 'listed'), state.label === 'listed'),
-  ]));
-  const chosen = state.institution.map(id => [id, facets.institutions.find(([key]) => key === id)?.[1] ?? 0]);
-  const others = facets.institutions.filter(([id]) => !state.institution.includes(id) && ctx.institutions[id]);
-  const instLink = ([id, count]) => facetLink(ctx.institutions[id]?.name ?? id, count, toggleMany('institution', id), state.institution.includes(id));
-  groups.push(facetGroup('Institution', [...chosen, ...others.slice(0, 8)].map(instLink),
-    others.length > 8 ? `<details class="facet-more-list"><summary>${number(others.length - 8)} more</summary><ul>${others.slice(8).map(instLink).join('')}</ul></details>` : ''));
-  const venues = facets.venues.filter(([name]) => name);
-  if (state.venue && !venues.some(([name]) => name === state.venue)) venues.unshift([state.venue, 0]);
-  groups.push(facetGroup('Journal', venues.map(([name, count]) => facetLink(name, count, toggle('venue', name), state.venue === name))));
-  const terms = facets.terms.filter(([name]) => !generalTerms.has(name)).slice(0, 8);
-  if (state.term && !terms.some(([name]) => name === state.term)) terms.unshift([state.term, 0]);
-  groups.push(facetGroup('Subject', terms.map(([name, count]) => facetLink(name, count, toggle('term', name), state.term === name))));
-  return groups.join('');
+  const institutionsLeft = facets.institutions.filter(([id]) => !state.institution.includes(id) && ctx.institutions[id]);
+  const selects = [
+    filterSelect('Kind', 'group', state.group, Object.entries(kinds).map(([id, kind]) => [id, kind.name]), 'All listings'),
+    filterSelect('Format', 'format', state.format, Object.entries(formats).filter(([id]) => formatCounts.get(id) || state.format === id)
+      .map(([id, item]) => [id, item.plural, formatCounts.get(id) ?? 0]), 'All formats'),
+    filterSelect('Topic', 'topic', state.topic, facets.topics.filter(([id]) => topics[id]).map(([id, count]) => [id, topics[id].name, count]), 'All topics'),
+    // Counties and institutions can hold several values; chosen ones stay as chips and the select adds another.
+    filterSelect('County', 'county', '', Object.entries(counties).filter(([id]) => !state.county.includes(id))
+      .map(([id, county]) => [id, `${county.name} County`, countyCounts.get(id) ?? 0]), state.county.length ? 'Add a county' : 'All counties'),
+    filterSelect('Institution', 'institution', '', institutionsLeft.map(([id, count]) => [id, ctx.institutions[id].name, count]),
+      state.institution.length ? 'Add an institution' : 'All institutions'),
+    filterSelect('Year', 'year', state.year, [...searchYears, 'earlier'].filter(year => yearCounts.get(year) || state.year === year)
+      .map(year => [year, year === 'earlier' ? 'Earlier or undated' : year, yearCounts.get(year) ?? 0]), 'Any year'),
+    filterSelect('Access', 'oa', state.oa ? '1' : '', [['1', 'Open access', facets.open]], 'Any access'),
+    filterSelect('Evidence', 'label', state.label, [['verified', 'Verified county link', facets.verified], ['listed', 'Listed only', facets.total - facets.verified]], 'Any evidence'),
+    filterSelect('County span', 'span', state.span ? 'multi' : '', [['multi', 'Two or more counties', facets.multi]], 'Any county span'),
+  ];
+  return `<details class="filter-row" open>
+    <summary>Filters</summary>
+    <div class="filter-controls">${selects.join('')}<button class="button filter-submit" type="submit" form="catalog-search">Apply</button></div>
+  </details>`;
 }
 
 function activeFilters(ctx, state) {
@@ -396,7 +384,8 @@ function pagination(state, page, pages) {
 
 export function searchPage(ctx, { state, total, items, page: current, pages, facets, words, error }) {
   const filtered = Boolean(state.q) || searchKeys.single.some(key => key !== 'q' && key !== 'sort' && state[key]) || searchKeys.multiple.some(key => state[key].length);
-  const hidden = [...searchKeys.single.filter(key => key !== 'q' && key !== 'sort' && state[key]).map(key => [key, state[key]]),
+  // Journal and subject filters arrive by link; chosen counties and institutions are kept while a select adds another.
+  const hidden = [...['term', 'venue'].filter(key => state[key]).map(key => [key, state[key]]),
     ...searchKeys.multiple.flatMap(key => state[key].map(value => [key, value]))];
   const feed = stateUrl({ ...state, sort: '', page: 1 }, {}, '/discover/updates.xml');
   const api = stateUrl({ ...state, page: 1 }, {}, '/api/directory/works');
@@ -412,26 +401,17 @@ export function searchPage(ctx, { state, total, items, page: current, pages, fac
           <label class="sr-only" for="catalog-search-q">Search the catalog</label>
           <div class="search-box">${searchIcon}<input id="catalog-search-q" name="q" type="search" value="${escape(state.q)}" placeholder="Search titles, subjects, journals, authors, or institutions" maxlength="200" autocomplete="off"><button class="search-button" type="submit"><span>Search</span>${arrow}</button></div>
           ${hidden.map(([key, value]) => `<input type="hidden" name="${key}" value="${escape(value)}">`).join('')}
-          ${state.sort ? `<input type="hidden" name="sort" value="${escape(state.sort)}">` : ''}
         </form>
+        ${filterRow(ctx, state, facets)}
       </header>
       <div class="search-layout">
-        <aside class="facets" aria-label="Filters">
-          <details class="facet-drawer" open>
-            <summary>Filters</summary>
-            <div class="facet-groups">${facetPanel(ctx, state, facets)}</div>
-          </details>
-        </aside>
         <section class="search-results" aria-label="Results">
           <div class="results-bar">
             <p id="result-count" role="status">${error ? escape(error) : `<strong>${number(total)}</strong> ${total === 1 ? 'work' : 'works'}${state.q ? ` for “${escape(state.q)}”` : ''}${pages > 1 ? ` <span class="muted">· ${number(first)}–${number(Math.min(total, first + 24))}</span>` : ''}`}</p>
             <div class="results-tools">
-              <form class="sort" action="${worksPath}" method="get">
-                ${[['q', state.q], ...hidden].filter(([, value]) => value).map(([key, value]) => `<input type="hidden" name="${key}" value="${escape(value)}">`).join('')}
-                <label for="sort">Sort</label>
-                <select id="sort" name="sort">${sortOptions.map(([value, label]) => `<option value="${value}"${state.sort === value ? ' selected' : ''}>${label}</option>`).join('')}</select>
-                <button type="submit" class="sort-apply">Apply</button>
-              </form>
+              <label class="sort"><span>Sort</span>
+                <select form="catalog-search" name="sort">${sortOptions.map(([value, label]) => `<option value="${value}"${state.sort === value ? ' selected' : ''}>${label}</option>`).join('')}</select>
+              </label>
               <a class="feed-link" href="${escape(feed)}" title="Atom feed for this search">Feed</a>
               <a class="feed-link" href="${escape(api)}" title="This search as JSON">JSON</a>
             </div>
@@ -679,7 +659,7 @@ export function institutionsIndex(ctx) {
     title: 'Institutions', path: '/discover/institutions/', section: 'institutions', searchCount: ctx.total,
     description: `${ctx.familyCount} Triangle institutions and their schools, centers, and sites, with counts of catalogued research.`,
     body: `<div class="frame directory">
-      <header class="page-head"><p class="eyebrow">Directory</p><h1>Institutions</h1>
+      <header class="page-head"><nav class="crumbs" aria-label="Breadcrumb"><a href="${worksPath}">Directory</a></nav><h1>Institutions</h1>
       <p class="lede">${number(ctx.familyCount)} organizations and ${number(ctx.unitCount)} of their schools, centers, hospitals, and sites. Counts are works with at least one author affiliation naming the institution or one of its units.</p></header>
       <div class="families">${families}</div>
     </div>`,
@@ -706,7 +686,7 @@ export function connectionsPage(ctx, { matrix, families, bridging, topicShares }
     title: 'Connections across the Triangle', path: '/discover/connections/', section: 'connections', searchCount: ctx.total,
     description: 'How research in Orange, Durham, and Wake counties connects: shared works between counties and co-authorship between institutions.',
     body: `<div class="frame connections">
-      <header class="page-head"><p class="eyebrow">Connections</p><h1>How the Triangle works together</h1>
+      <header class="page-head"><nav class="crumbs" aria-label="Breadcrumb"><a href="${worksPath}">Directory</a></nav><h1>How the Triangle works together</h1>
       <p class="lede">Most research here is tied to a single county. These are the works that bridge them, and the institutions that write together most often.</p></header>
       <div class="connections-top">
         <figure class="connections-figure">${ctx.triangle}<figcaption>Circle size follows each county’s total. Line weight follows works shared between two counties; the center counts works tied to all three. Select any part to see those works.</figcaption></figure>
@@ -771,7 +751,7 @@ export function newPage(ctx, items) {
     title: 'What’s new', path: '/discover/new/', section: 'new', searchCount: ctx.total,
     description: 'The most recently published research in The Triangle Desk catalog.',
     body: `<div class="frame directory">
-      <header class="page-head"><p class="eyebrow">Catalog edition ${editionLabel}</p><h1>What’s new</h1>
+      <header class="page-head"><nav class="crumbs" aria-label="Breadcrumb"><a href="${worksPath}">Directory</a></nav><h1>What’s new</h1>
       <p class="lede">The ${number(items.length)} most recent works by publication date. Subscribe with the <a href="/discover/updates.xml">Atom feed</a> or <a href="${escape(searchUrl({ sort: 'newest' }))}">search everything by date</a>.</p></header>
       ${[...groups].map(([key, list]) => `<section class="month-group"><h2 class="month-label">${key === 'undated' ? 'Undated' : formatDate(key)}</h2>${workList(list, ctx)}</section>`).join('')}
     </div>`,
