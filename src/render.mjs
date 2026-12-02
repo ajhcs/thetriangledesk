@@ -108,6 +108,7 @@ export function page({ title, description, path, body, section, headerSearch = t
       <nav class="footer-nav" aria-label="Footer">
         <div><h2>Explore</h2><a href="/discover/new/">What’s new</a><a href="${worksPath}">Search</a><a href="/discover/institutions/">Institutions</a><a href="/discover/connections/">Connections</a></div>
         <div><h2>Data</h2><a href="/discover/data/">Downloads and API</a><a href="/discover/updates.xml">Atom feed</a><a href="/discover/methodology/">Methodology</a><a href="${repository}">Source code</a></div>
+        <div><h2>Contribute</h2><a href="/discover/suggest/#suggest">Suggest research</a><a href="/discover/suggest/#correction">Corrections</a><a href="/discover/suggest/#feedback">Feedback</a></div>
       </nav>
       <div class="theme-control" role="group" aria-label="Color theme" hidden>
         <button type="button" data-theme-choice="light" aria-pressed="false">Day</button>
@@ -551,7 +552,7 @@ export function publicationRecord(item, ctx, similar, more) {
         `<li><a href="${escape(searchUrl({ term }))}">${escape(term)}</a></li>`).join('')}</ul></section>` : ''}
       ${similar.length ? `<section class="related">${sectionHead('Similar research in the Triangle')}<p class="section-note">Works that share subject headings or title words with this one.</p>${workList(similar, ctx, { compact: true })}</section>` : ''}
       ${more.length ? `<section class="related">${sectionHead(`More ${topic.name.toLowerCase()} from ${escape(institutions[primary].name)}`, `<a href="${escape(searchUrl({ institution: primary, topic: item.topic, sort: 'newest' }))}">See all ${arrow}</a>`)}${workList(more, ctx, { compact: true })}</section>` : ''}
-      <p class="record-foot"><a href="${repository}/issues/new?title=${encodeURIComponent(`Correction: ${item.id}`)}">Suggest a correction</a></p>
+      ${feedbackBlock(workPath(item))}
     </article>`,
   });
 }
@@ -583,7 +584,7 @@ export function curatedRecord(item, ctx) {
         </section>
       </div>
       ${related.length ? `<section class="related">${sectionHead('Related research')}${workList(related, ctx)}</section>` : ''}
-      <p class="record-foot"><a href="${repository}/issues/new?title=${encodeURIComponent(`Correction: ${item.id}`)}">Suggest a correction</a></p>
+      ${feedbackBlock(workPath(item))}
     </article>`,
   });
 }
@@ -638,6 +639,7 @@ export function profilePage(ctx, { path, section, crumbs, kicker, title, intro, 
         ${sectionHead('Latest work', `<span class="head-links"><a href="${escape(feedUrl)}">Feed</a><a class="button" href="${escape(search({ sort: 'newest' }))}">Search all ${number(prof.count)} ${arrow}</a></span>`)}
         ${workList(prof.latest, ctx)}
       </section>
+      ${feedbackBlock(path)}
     </div>`,
   });
 }
@@ -758,7 +760,7 @@ export function curatedKindPage(ctx, group, items) {
     description: intros[group],
     body: `<div class="frame directory">
       <header class="page-head"><p class="eyebrow">Curated listings</p><h1>${kind.name}</h1><p class="lede">${intros[group]}</p>
-      <p class="page-note">${plural(items.length, 'listing')} · This collection is hand-curated and growing. <a href="${repository}/issues/new?title=${encodeURIComponent(`Suggest a ${kind.singular.toLowerCase()}`)}">Suggest one</a>.</p></header>
+      <p class="page-note">${plural(items.length, 'listing')} · This collection is hand-curated and growing. <a href="/discover/suggest/#suggest">Suggest one</a>.</p></header>
       ${workList(items, ctx, { level: 2 })}
     </div>`,
   });
@@ -849,11 +851,105 @@ export function methodologyPage(ctx) {
   <p>Publication dates keep their original precision: a day, a month, or a year. Monthly charts use works with at least a month. Some journal issues carry dates later than the catalog edition.</p>
   <h2>Sources and credits</h2>
   <p>Bibliographic data comes from <a href="https://europepmc.org/">Europe PMC</a>. County boundaries are from the U.S. Census Bureau’s <a href="${escape(ctx.mapSource)}">2024 cartographic boundary files</a>. The record schema is adapted from <a href="https://thevalleydesk.org/">The Valley Desk</a> under its MIT license. Type is set in Source Serif 4 and Public Sans under the SIL Open Font License.</p>
-  <p>See something wrong? <a href="${repository}/issues/new">Open an issue</a>.</p>`);
+  <p>See something wrong or missing? <a href="/discover/suggest/">Suggest research or a correction</a>.</p>`);
 }
 
 export function notFoundPage(ctx) {
   return prose(ctx, '/404', 'Page not found', 'The requested page could not be found.', `
   <p class="lede">The link may be old or mistyped.</p>
   <p><a class="button primary" href="${worksPath}">Search the catalog</a></p>`);
+}
+
+// Reader feedback --------------------------------------------------------------
+
+export const inboxKinds = ['useful', 'suggestion', 'correction', 'removal', 'feedback'];
+export const suggestionCategories = [
+  ['publication', 'Publication'], ['software', 'Software'], ['study', 'Clinical study'], ['dataset', 'Dataset'],
+  ['regional-data', 'Regional data'], ['other', 'Something else'],
+];
+const trap = '<div class="trap" aria-hidden="true"><label>Leave this empty <input name="website" tabindex="-1" autocomplete="off"></label></div>';
+
+// Shown at the foot of record and profile pages.
+export function feedbackBlock(path) {
+  const page = encodeURIComponent(path);
+  return `<section class="feedback" aria-labelledby="useful-heading">
+    <form class="useful" method="post" action="/discover/feedback">
+      <input type="hidden" name="kind" value="useful"><input type="hidden" name="page" value="${escape(path)}">${trap}
+      <p id="useful-heading">Was this page useful?</p>
+      <button type="submit" name="helpful" value="yes">Yes</button><button type="submit" name="helpful" value="no">No</button>
+    </form>
+    <p class="feedback-links"><a href="/discover/suggest/?page=${page}#correction">Suggest a correction</a><a href="/discover/suggest/?page=${page}#removal">Request removal</a></p>
+  </section>`;
+}
+
+const field = (name, label, control, hint = '') => `<div class="field"><label for="${name}">${label}</label>${hint ? `<p class="hint" id="${name}-hint">${hint}</p>` : ''}${control}</div>`;
+const textarea = (name, value, { required = false, rows = 5, hint = false } = {}) =>
+  `<textarea id="${name}" name="message" rows="${rows}" maxlength="4000"${required ? ' required' : ''}${hint ? ` aria-describedby="${name}-hint"` : ''}>${escape(value ?? '')}</textarea>`;
+const contactField = (id, value, label = 'Your email (optional)') => field(id, label,
+  `<input id="${id}" name="contact" type="email" maxlength="200" autocomplete="email" value="${escape(value ?? '')}" aria-describedby="${id}-hint">`,
+  'Only used to reply about this message.');
+
+function inboxForm(kind, heading, intro, fields, error, submit) {
+  return `<section class="inbox-form" id="${kind === 'suggestion' ? 'suggest' : kind}" aria-labelledby="${kind}-heading">
+    <h2 id="${kind}-heading">${heading}</h2>
+    <p class="section-note">${intro}</p>
+    ${error?.kind === kind ? `<p class="notice warn" role="alert">${escape(error.text)}</p>` : ''}
+    <form method="post" action="/discover/feedback">
+      <input type="hidden" name="kind" value="${kind}">${trap}
+      ${fields}
+      <button class="button primary" type="submit">${submit}</button>
+    </form>
+  </section>`;
+}
+
+export function suggestPage(ctx, { page = '', error, values = {} } = {}) {
+  const v = kind => (error?.kind === kind ? values : {});
+  const pageField = (kind, id) => field(id, 'Page', `<input id="${id}" name="page" type="text" maxlength="300" value="${escape(v(kind).page ?? page)}" placeholder="/discover/publication/…" aria-describedby="${id}-hint">`,
+    'The address of the page on this site, starting with /discover/.');
+  const sv = v('suggestion');
+  const suggestion = inboxForm('suggestion', 'Suggest research',
+    'Know of a publication, software project, study, or dataset with a Triangle connection that isn’t listed? Send the link and we’ll review it against the <a href="/discover/methodology/">inclusion rules</a>.',
+    `${field('suggest-link', 'Link', `<input id="suggest-link" name="link" type="url" required maxlength="500" placeholder="https://" value="${escape(sv.link ?? '')}">`)}
+     ${field('suggest-category', 'What is it?', `<select id="suggest-category" name="category">${suggestionCategories.map(([id, label]) => `<option value="${id}"${sv.category === id ? ' selected' : ''}>${label}</option>`).join('')}</select>`)}
+     ${field('suggest-message', 'Triangle connection (optional)', textarea('suggest-message', sv.message, { rows: 3, hint: true }), 'Which institution, lab, or author connects it to Orange, Durham, or Wake County?')}
+     ${contactField('suggest-contact', sv.contact)}`, error, 'Send suggestion');
+  const correction = inboxForm('correction', 'Suggest a correction',
+    'Spotted a wrong affiliation, title, date, or link? Tell us what to fix. Corrections are checked against the source record before they’re made.',
+    `${pageField('correction', 'correction-page')}
+     ${field('correction-message', 'What should change?', textarea('correction-message', v('correction').message, { required: true }))}
+     ${contactField('correction-contact', v('correction').contact)}`, error, 'Send correction');
+  const removal = inboxForm('removal', 'Request removal',
+    'If you’re an author or represent an institution and want a listing removed or a Triangle connection withdrawn, tell us which page and why. Listings link only to public records, but we review every request.',
+    `${pageField('removal', 'removal-page')}
+     ${field('removal-message', 'Reason', textarea('removal-message', v('removal').message, { required: true, rows: 4 }))}
+     ${contactField('removal-contact', v('removal').contact, 'Your email (recommended)')}`, error, 'Send request');
+  const feedback = inboxForm('feedback', 'Other feedback',
+    'Ideas, problems with the site, or anything else.',
+    `${field('feedback-message', 'Message', textarea('feedback-message', v('feedback').message, { required: true }))}
+     ${contactField('feedback-contact', v('feedback').contact)}`, error, 'Send feedback');
+  return prose(ctx, '/discover/suggest/', 'Suggest research and send feedback', 'Suggest research for The Triangle Desk, report a correction, request a removal, or send feedback.', `
+  <p class="lede">The Triangle Desk is built from public sources and reviewed by hand. Your suggestions and corrections go to a private inbox that only the editors read.</p>
+  <nav class="jump" aria-label="Forms on this page"><a href="#suggest">Suggest research</a><a href="#correction">Correction</a><a href="#removal">Removal</a><a href="#feedback">Feedback</a></nav>
+  ${suggestion}${correction}${removal}${feedback}
+  <p class="fine">Please don’t include health information about yourself or anyone else. We keep messages until they’re handled and delete contact details after replying.</p>`, 'contribute');
+}
+
+export function sentPage(ctx, { kind, page }) {
+  const messages = {
+    useful: 'Thanks for telling us. Answers help decide what to improve first.',
+    suggestion: 'Thanks for the suggestion. We’ll check it against the inclusion rules and add it in a future edition if it fits.',
+    correction: 'Thanks. We’ll check the correction against the source record.',
+    removal: 'Thanks. We’ll review the request and reply if you left an email.',
+    feedback: 'Thanks for the feedback.',
+  };
+  const back = page ? `<a class="button primary" href="${escape(page)}">Back to the page</a>` : `<a class="button primary" href="/">Back to the directory</a>`;
+  return prose(ctx, '/discover/suggest/sent/', 'Message received', 'Your message was received.', `
+  <p class="lede">${messages[kind] ?? messages.feedback}</p>
+  <p class="actions">${back}<a class="button quiet" href="/discover/suggest/">Send something else</a></p>`, 'contribute');
+}
+
+export function rateLimitedPage(ctx) {
+  return prose(ctx, '/discover/suggest/', 'Please wait a moment', 'Too many messages were sent at once.', `
+  <p class="lede">We received several messages from you in the last minute. Please wait a moment and try again.</p>
+  <p><a class="button primary" href="/discover/suggest/">Back to the forms</a></p>`, 'contribute');
 }

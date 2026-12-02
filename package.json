@@ -9,7 +9,8 @@
     "dev": "wrangler dev",
     "db:migrate:remote": "wrangler d1 migrations apply the-triangle-desk --remote",
     "db:load:remote": "node scripts/load-d1.mjs --remote",
-    "deploy": "npm run build && wrangler deploy"
+    "deploy": "npm run build && wrangler deploy",
+    "inbox": "wrangler d1 execute the-triangle-desk --remote --command \"SELECT id, created, kind, page, helpful, category, link, substr(message, 1, 300) AS message, contact FROM reader_inbox WHERE status = 'new' ORDER BY id DESC LIMIT 50\""
   },
   "devDependencies": {
     "wrangler": "4.153.0"

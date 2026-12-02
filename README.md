@@ -49,6 +49,25 @@ A load replaces the directory tables, so pages can be incomplete while it runs. 
 - **Curated listings** for software, clinical studies, research datasets, and regional datasets.
 - **API:** `/api/directory/works` (search as JSON), `/api/directory/works/{id}`, `/api/directory/institutions`, `/api/directory/summary`, described in `/api/openapi.json`.
 - **Feeds and crawlers:** `/discover/updates.xml` takes any search filter. `/sitemap.xml`, `/robots.txt`, and `/llms.txt`.
+- **Reader feedback:** `/discover/suggest/` has forms to suggest research, report a correction, request a removal, or send feedback. Record and profile pages ask "Was this page useful?" and link to the correction and removal forms.
+
+## Reader inbox
+
+Form submissions are stored in the private `reader_inbox` table in D1. Nothing on the site reads them back. Each form has a hidden honeypot field, rejects cross-site posts, and is limited to six submissions a minute per visitor by the `READER_RATE_LIMITER` binding. Visitor IP addresses are used only by the rate limiter and are not stored.
+
+List new messages:
+
+```sh
+npm run inbox
+```
+
+Mark one handled, and clear the contact address once you've replied:
+
+```sh
+npx wrangler d1 execute the-triangle-desk --remote --command "UPDATE reader_inbox SET status = 'done', contact = NULL WHERE id = 12"
+```
+
+Statuses are `new`, `reviewed`, `done`, and `spam`. The directory load never clears this table.
 
 ## Publication archive
 
