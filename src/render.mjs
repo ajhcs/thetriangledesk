@@ -211,16 +211,17 @@ export function home(ctx, map) {
       <section class="hero">
         <div class="frame hero-inner">
           <div class="hero-copy">
-            <p class="eyebrow">Raleigh · Durham · Chapel Hill · Research Triangle Park</p>
-            <h1>Health research from the <em>Research Triangle</em></h1>
-            <p class="lede">A source-linked directory of ${number(ctx.total)} publications, studies, software projects, and datasets with an author, site, or sponsor in Orange, Durham, or Wake County.</p>
-            ${searchForm('home-search')}
-            <p class="examples">Try <a href="${searchUrl({ q: 'opioid use disorder' })}">opioid use disorder</a>, <a href="${searchUrl({ q: 'PFAS' })}">PFAS</a>, <a href="${searchUrl({ q: 'machine learning', topic: 'medical-imaging' })}">imaging AI</a>, or <a href="/discover/new/">what’s new</a>.</p>
+            <h1>The Triangle, <em>in health research.</em></h1>
+            <p class="lede">A source-linked directory of ${number(ctx.total)} publications, studies, software projects, and datasets from Orange, Durham, and Wake counties.</p>
+            ${searchForm('home-search', { placeholder: 'Search titles, subjects, authors, institutions' })}
+            <p class="examples">Try <a href="${searchUrl({ q: 'opioid use disorder' })}">opioid use disorder</a> <a href="${searchUrl({ q: 'PFAS' })}">PFAS</a> <a href="${searchUrl({ q: 'machine learning', topic: 'medical-imaging' })}">imaging AI</a> <a href="/discover/new/">what’s new</a></p>
           </div>
-          <figure class="hero-figure">
-            ${ctx.triangle}
-            <figcaption>Works connected to each county, and the works that connect them. <a href="/discover/connections/">Explore connections ${arrow}</a></figcaption>
-          </figure>
+          <section class="hero-figure" aria-labelledby="hero-map-title">
+            <h2 id="hero-map-title">Research by county</h2>
+            ${countyMap(map, countyRows, { triangle: true })}
+            <ul class="county-key">${countyRows.map(row => `<li class="county-${row.id}"><a href="${row.path}">${row.name}</a> <span>${number(row.count)}</span></li>`).join('')}</ul>
+            <p class="hero-note"><a href="/discover/connections/">How the counties connect ${arrow}</a></p>
+          </section>
         </div>
       </section>
       <div class="frame">
@@ -236,11 +237,6 @@ export function home(ctx, map) {
           <p class="chart-note">Each column is a month of publication dates. ${ctx.outsideRange ? `${number(ctx.outsideRange)} works with earlier dates or year-only dates are not shown.` : ''}</p>
         </section>
         <div class="home-grid">
-          <section class="home-counties">
-            ${sectionHead('Counties')}
-            ${countyMap(map, countyRows)}
-            <ul class="county-key">${countyRows.map(row => `<li class="county-${row.id}"><a href="${row.path}">${row.name}</a> <span>${number(row.count)}</span></li>`).join('')}</ul>
-          </section>
           <section>
             ${sectionHead('Topics')}
             ${bars(topicRows)}

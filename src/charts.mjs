@@ -70,7 +70,7 @@ export function triangleFigure({ totals, combos, countyPath, pairPath, allPath }
     wake: { x: 468, y: 384 },
   };
   const largest = Math.max(...Object.values(totals));
-  const radius = id => 20 + 44 * Math.sqrt(totals[id] / largest);
+  const radius = id => 18 + 34 * Math.sqrt(totals[id] / largest);
   const all = combos.get('orange+durham+wake') ?? 0;
   const pair = (a, b) => (combos.get([a, b].sort((x, y) => ['orange', 'durham', 'wake'].indexOf(x) - ['orange', 'durham', 'wake'].indexOf(y)).join('+')) ?? 0) + all;
   const pairs = [['orange', 'durham'], ['durham', 'wake'], ['orange', 'wake']].map(([a, b]) => ({ a, b, count: pair(a, b) }));
@@ -78,7 +78,7 @@ export function triangleFigure({ totals, combos, countyPath, pairPath, allPath }
   const edges = pairs.map(({ a, b, count }) => {
     const A = nodes[a];
     const B = nodes[b];
-    const width = 2 + 20 * Math.sqrt(count / most);
+    const width = 1.5 + 8.5 * Math.sqrt(count / most);
     const mx = (A.x + B.x) / 2;
     const my = (A.y + B.y) / 2;
     const outward = { 'orange|durham': [-62, -6], 'durham|wake': [62, -6], 'orange|wake': [0, 40] }[`${a}|${b}`];
@@ -110,7 +110,7 @@ export function triangleFigure({ totals, combos, countyPath, pairPath, allPath }
   const cy = (nodes.durham.y + nodes.orange.y + nodes.wake.y) / 3 + 18;
   const center = `<a href="${escape(allPath)}" class="tri-center" aria-label="${number(all)} works connected to all three counties">
     <title>${number(all)} works connected to all three counties</title>
-    <circle cx="${cx}" cy="${cy}" r="40"/>
+    <circle cx="${cx}" cy="${cy}" r="36"/>
     <text x="${cx}" y="${cy + 1}" text-anchor="middle" class="tri-center-count">${number(all)}</text>
     <text x="${cx}" y="${cy + 19}" text-anchor="middle" class="tri-center-note">all three</text>
   </a>`;
@@ -129,11 +129,11 @@ export function countyGlyph(list, size) {
 }
 
 // Census county outlines, shaded by each county's color and share.
-export function countyMap(map, rows, { highlight } = {}) {
+export function countyMap(map, rows, { highlight, triangle = false } = {}) {
   const largest = Math.max(1, ...rows.map(row => row.count));
   const shapes = rows.map(({ id, name, count, path }) => {
     const label = `${name} County, ${number(count)} works`;
-    const tone = Math.round(18 + 50 * Math.sqrt(count / largest));
+    const tone = Math.round(14 + 24 * Math.sqrt(count / largest));
     const state = highlight ? (highlight === id ? ' is-current' : ' is-muted') : '';
     return `<a href="${path}" class="map-county county-${id}${state}" style="--tone:${tone}%" aria-label="${label}"><title>${label}</title><path d="${map.counties[id]}" fill-rule="evenodd"/></a>`;
   }).join('');
@@ -143,9 +143,14 @@ export function countyMap(map, rows, { highlight } = {}) {
   }).join('');
   const places = map.places.map(([name, x, y, dx, dy, anchor]) =>
     `<circle cx="${x}" cy="${y}" r="${name === 'RTP' ? 2 : 2.7}"/><text x="${x + dx}" y="${y + dy}" text-anchor="${anchor}">${name}</text>`).join('');
-  return `<svg class="county-map" viewBox="${map.viewBox}" role="group" aria-label="Map of Orange, Durham, and Wake counties in North Carolina">
+  // The Research Triangle itself: a hairline joining the three cities.
+  const corners = ['Chapel Hill', 'Durham', 'Raleigh'].map(name => map.places.find(place => place[0] === name)).filter(Boolean);
+  const outline = triangle && corners.length === 3
+    ? `<path class="map-triangle" aria-hidden="true" d="M${corners.map(([, x, y]) => `${x} ${y}`).join('L')}Z"/>` : '';
+  return `<svg class="county-map${triangle ? ' has-triangle' : ''}" viewBox="${map.viewBox}" role="group" aria-label="Map of Orange, Durham, and Wake counties in North Carolina">
     <g class="map-context" aria-hidden="true">${map.context.map(path => `<path d="${path}"/>`).join('')}</g>
     <g class="map-boundaries">${shapes}</g>
+    ${outline}
     <g class="map-labels" aria-hidden="true">${labels}${places}</g>
   </svg>`;
 }
@@ -189,11 +194,11 @@ export function horizonLayers() {
     mid += pine(x, 200, 44 + rand() * 46, rand);
   }
   // Near stand: tall pines gathered at the edges, opening in the middle.
-  let near = `M0 ${height}V226H${width}V${height}Z`;
+  let near = `M0 ${height}V235H${width}V${height}Z`;
   for (let x = -20; x < width + 30; x += 18 + rand() * 26) {
     const edge = Math.min(x, width - x) / (width / 2);
     if (rand() < edge * 0.9) continue;
-    near += pine(x, 230, 80 + rand() * 110 * (1 - edge * 0.7), rand);
+    near += pine(x, 236, 60 + rand() * 90 * (1 - edge * 0.7), rand);
   }
   return { far: layer(ridge), mid: layer(mid), near: layer(near) };
 }
