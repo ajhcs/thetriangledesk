@@ -15,7 +15,8 @@ export async function summary(env, key) {
   const { results } = await env.DB.prepare('SELECT json FROM summaries WHERE key >= ?1 AND key < ?2 ORDER BY key')
     .bind(`${key}#`, `${key}#~`).all();
   const value = results.length ? JSON.parse(results.map(row => row.json).join('')) : null;
-  memo.set(key, { value, until: Date.now() + MEMO_MS });
+  // Only remember found values, so a reload is picked up without waiting.
+  if (value) memo.set(key, { value, until: Date.now() + MEMO_MS });
   return value;
 }
 

@@ -3,7 +3,7 @@
 
 import { counties, formats, kinds, topics } from '../src/catalog.mjs';
 import { searchKeys, searchYears } from '../src/render.mjs';
-import { summary } from './store.mjs';
+import { profileFor, summary } from './store.mjs';
 
 export const PER_PAGE = 25;
 const countyIds = Object.keys(counties);
@@ -94,10 +94,45 @@ function plan(state) {
   if (relevance) order = 'bm25(works_fts, 10.0, 4.0, 1.5, 1.0, 0.6), w.date DESC';
   else if (state.sort === 'oldest') order = 'w.date IS NULL, w.date ASC, w.id';
   else if (state.sort === 'title') order = 'w.title COLLATE NOCASE, w.id';
-  else order = 'w.date IS NULL, w.date DESC, w.id';
+  // NULL dates sort last in descending order, and this matches the date index.
+  else order = 'w.date DESC, w.id';
   const clause = where.length ? `WHERE ${where.join(' AND ')}` : '';
   return { from, clause, args, order, words };
 }
+
+// The most common entry points (a profile's "Search all" link) filter by a
+// single institution, topic, county, or kind. Their counts are precomputed.
+function precomputedKey(state) {
+  if (state.q || state.format || state.year || state.oa || state.label || state.span || state.term || state.venue) return null;
+  const chosen = [state.group, state.topic, ...state.institution, ...state.county].filter(Boolean);
+  if (chosen.length !== 1) return null;
+  if (state.group) return state.group === 'publication' ? 'profile:publications' : null;
+  if (state.topic) return `profile:topic:${state.topic}`;
+  if (state.institution.length) return `profile:institution:${state.institution[0]}`;
+  return `profile:county:${state.county[0]}`;
+}
+
+function facetsFromProfile(prof) {
+  const years = searchYears.map(year => [year, prof.years.get(year) ?? 0]);
+  const dated = years.reduce((sum, [, count]) => sum + count, 0);
+  return {
+    total: prof.count,
+    formats: prof.formats,
+    topics: prof.topics,
+    counties: prof.counties,
+    multi: prof.multiCounty,
+    years: [...years, ['earlier', prof.count - dated]],
+    open: prof.open,
+    verified: prof.verified,
+    institutions: prof.units.slice(0, 40),
+    venues: prof.venues.slice(0, 6),
+    terms: prof.terms,
+  };
+}
+
+// Subject-heading counts read every heading of every match, so they are
+// skipped for very large result sets.
+const TERM_FACET_LIMIT = 15000;
 
 // Runs a search. With `facets`, also counts the result set by every filter.
 export async function runSearch(env, state, { limit = PER_PAGE, facets = true } = {}) {
@@ -110,41 +145,46 @@ export async function runSearch(env, state, { limit = PER_PAGE, facets = true } 
     const [all, page] = await Promise.all([summary(env, 'facets:all'), pageQuery.all()]);
     return finish(all.total, page.results, all, words, limit);
   }
-  const base = `WITH m AS (SELECT w.id AS id FROM ${from} ${clause})`;
-  const statements = [
-    db.prepare(`${base} SELECT count(*) AS total, sum((w.county_mask & 1) > 0) AS orange, sum((w.county_mask & 2) > 0) AS durham,
-      sum((w.county_mask & 4) > 0) AS wake, sum(w.county_count > 1) AS multi, sum(w.oa) AS open, sum(w.verified) AS verified
-      FROM m JOIN works w ON w.id = m.id`).bind(...args),
-    pageQuery,
-  ];
-  if (facets) {
-    statements.push(
-      db.prepare(`${base} SELECT w.format AS key, count(*) AS n FROM m JOIN works w ON w.id = m.id GROUP BY 1 ORDER BY 2 DESC`).bind(...args),
-      db.prepare(`${base} SELECT t.topic AS key, count(*) AS n FROM m JOIN work_topics t ON t.work_id = m.id GROUP BY 1 ORDER BY 2 DESC`).bind(...args),
-      db.prepare(`${base} SELECT CASE WHEN w.year IN (${searchYears.map(year => `'${year}'`).join(',')}) THEN w.year ELSE 'earlier' END AS key, count(*) AS n
-        FROM m JOIN works w ON w.id = m.id GROUP BY 1`).bind(...args),
-      db.prepare(`${base} SELECT i.institution AS key, count(*) AS n FROM m JOIN work_institutions i ON i.work_id = m.id GROUP BY 1 ORDER BY 2 DESC LIMIT 40`).bind(...args),
-      db.prepare(`${base} SELECT w.venue AS key, count(*) AS n FROM m JOIN works w ON w.id = m.id WHERE w.venue IS NOT NULL GROUP BY 1 ORDER BY 2 DESC LIMIT 6`).bind(...args),
-      db.prepare(`${base} SELECT t.term AS key, count(*) AS n FROM m JOIN work_terms t ON t.work_id = m.id GROUP BY 1 ORDER BY 2 DESC LIMIT 40`).bind(...args),
-    );
+  const key = precomputedKey(state);
+  const prof = key ? await profileFor(env, key) : null;
+  if (prof) {
+    const page = await pageQuery.all();
+    return finish(prof.count, page.results, facetsFromProfile(prof), words, limit);
   }
-  const results = await db.batch(statements);
-  const totals = results[0].results[0] ?? {};
-  const rows = list => list.results.map(row => [row.key, row.n]);
+  const and = clause ? `${clause} AND` : 'WHERE';
+  const [totalsResult, page] = await db.batch([
+    db.prepare(`SELECT count(*) AS total, sum((w.county_mask & 1) > 0) AS orange, sum((w.county_mask & 2) > 0) AS durham,
+      sum((w.county_mask & 4) > 0) AS wake, sum(w.county_count > 1) AS multi, sum(w.oa) AS open, sum(w.verified) AS verified
+      FROM ${from} ${clause}`).bind(...args),
+    pageQuery,
+  ]);
+  const totals = totalsResult.results[0] ?? {};
+  const total = totals.total ?? 0;
   const facetData = {
-    total: totals.total ?? 0,
+    total,
     counties: countyIds.map(id => [id, totals[id] ?? 0]),
     multi: totals.multi ?? 0,
     open: totals.open ?? 0,
     verified: totals.verified ?? 0,
-    formats: facets ? rows(results[2]) : [],
-    topics: facets ? rows(results[3]) : [],
-    years: facets ? rows(results[4]) : [],
-    institutions: facets ? rows(results[5]) : [],
-    venues: facets ? rows(results[6]) : [],
-    terms: facets ? rows(results[7]) : [],
+    formats: [], topics: [], years: [], institutions: [], venues: [], terms: [],
   };
-  return finish(facetData.total, results[1].results, facetData, words, limit);
+  if (facets && total) {
+    const statements = [
+      db.prepare(`SELECT w.format AS key, count(*) AS n FROM ${from} ${clause} GROUP BY 1 ORDER BY 2 DESC`).bind(...args),
+      db.prepare(`SELECT t.topic AS key, count(*) AS n FROM ${from} JOIN work_topics t ON t.work_id = w.id ${clause} GROUP BY 1 ORDER BY 2 DESC`).bind(...args),
+      db.prepare(`SELECT CASE WHEN w.year IN (${searchYears.map(year => `'${year}'`).join(',')}) THEN w.year ELSE 'earlier' END AS key, count(*) AS n
+        FROM ${from} ${clause} GROUP BY 1`).bind(...args),
+      db.prepare(`SELECT i.institution AS key, count(*) AS n FROM ${from} JOIN work_institutions i ON i.work_id = w.id ${clause} GROUP BY 1 ORDER BY 2 DESC LIMIT 40`).bind(...args),
+      db.prepare(`SELECT w.venue AS key, count(*) AS n FROM ${from} ${and} w.venue IS NOT NULL GROUP BY 1 ORDER BY 2 DESC LIMIT 6`).bind(...args),
+    ];
+    if (total <= TERM_FACET_LIMIT) {
+      statements.push(db.prepare(`SELECT t.term AS key, count(*) AS n FROM ${from} JOIN work_terms t ON t.work_id = w.id ${clause} GROUP BY 1 ORDER BY 2 DESC LIMIT 40`).bind(...args));
+    }
+    const results = await db.batch(statements);
+    const rows = index => results[index]?.results.map(row => [row.key, row.n]) ?? [];
+    Object.assign(facetData, { formats: rows(0), topics: rows(1), years: rows(2), institutions: rows(3), venues: rows(4), terms: rows(5) });
+  }
+  return finish(total, page.results, facetData, words, limit);
 }
 
 function finish(total, rows, facets, words, limit) {
