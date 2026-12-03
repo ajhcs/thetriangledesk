@@ -1,4 +1,4 @@
-import { commonsPage, commonsPath, countyNames, dataApiPath, geographyLevels, viewNames } from '../src/commons.mjs';
+import { commonsPage, commonsSourcePage, commonsSourcePath, commonsPath, countyNames, dataApiPath, geographyLevels, viewNames, viewUrl } from '../src/commons.mjs';
 import { comparisonMeasures, comparisonSource, overviewPage } from '../src/commons-overview.mjs';
 
 const validId = /^[A-Za-z0-9][A-Za-z0-9_.-]{0,80}$/;
@@ -74,10 +74,10 @@ function matchesCounty(row, county) {
 function filterRows(items, state) {
   const needle = state.q.toLowerCase();
   return items.filter(row =>
-    matchesCounty(row, state.county) && (!state.level || row.level === state.level) &&
+    matchesCounty(row, state.county) && (!state.level || row.level === state.level || row.levels?.includes(state.level)) &&
     (!state.geoid || (row.geoid ?? row.id) === state.geoid) && (!state.period || row.period === state.period) &&
     (!state.type || row.type === state.type) && (!state.identifier || row.identifier === state.identifier) &&
-    (!needle || [row.name, row.geography_name, row.title, row.publisher, row.type, row.license_holder, row.address, row.city, row.category, row.id, row.identifier]
+    (!needle || [row.name, row.geography_name, row.title, row.publisher, row.type, row.license_holder, row.address, row.city, row.category, row.id, row.identifier, row.notice, row.dataset_title]
       .some(value => String(value ?? '').toLowerCase().includes(needle))));
 }
 
@@ -109,11 +109,14 @@ async function collection(env, route, catalog, state, mode) {
   if (route === 'filings') return hospitalFilings(env, catalog, state, mode);
   if (route === 'datasets') return pagination(filterRows(catalog.sources, state), state);
   if (route === 'geographies') return pagination(filterRows(await read(env, 'geographies'), state), state);
+  if (route === 'measures' && !state.dataset) return pagination(filterRows(await read(env, 'measures'), state), state);
   if (route === 'measures' || route === 'observations') {
     if (mode === 'api' && !state.dataset) throw new InvalidFilter('Choose a dataset with the dataset parameter.');
     const { source, choices } = chooseSource(catalog, 'observations', state, 'cdc-places-county');
     const measures = await read(env, `${source.id}/measures`);
-    if (route === 'measures') return { ...pagination(filterRows(measures, state), state), source };
+    if (route === 'measures') return { ...pagination(filterRows(measures.map(row => ({
+      ...row, dataset: source.id, dataset_title: source.title, publisher: source.publisher,
+    })), state), state), source };
     if (mode === 'api' && !state.measure) throw new InvalidFilter('Choose a measure with the measure parameter.');
     const measure = measures.find(item => item.id === state.measure) ??
       (!state.measure ? (measures.find(item => item.id === 'DIABETES') ?? measures[0]) : null);
@@ -139,7 +142,7 @@ async function collection(env, route, catalog, state, mode) {
 const csvFields = {
   datasets: ['id', 'title', 'publisher', 'kind', 'status', 'rows', 'coverage', 'counts', 'source', 'updated', 'notice', 'terms', 'join'],
   geographies: ['id', 'name', 'level', 'counties', 'vintage', 'other_counties', 'land_overlap'],
-  measures: ['id', 'title', 'unit', 'rows', 'levels'],
+  measures: ['id', 'title', 'unit', 'rows', 'levels', 'dataset', 'dataset_title', 'publisher'],
   observations: ['geoid', 'geography_name', 'level', 'county_fips', 'county_fips_list', 'outside_region', 'period', 'start', 'end',
     'type', 'value', 'unit', 'lower', 'upper', 'margin_of_error', 'interval', 'suppressed', 'footnote', 'source_value', 'source_field',
     'population', 'population_adult', 'numerator', 'denominator', 'projection_status', 'comparison'],
@@ -190,10 +193,11 @@ function htmlResponse(request, body, status = 200) {
   });
 }
 
-const endpoints = {
+export const commonsEndpoints = {
   datasets: 'Source catalogue and coverage',
+  'datasets/{id}': 'Source metadata and local dataset links',
   geographies: 'Counties, census tracts and overlapping Census ZIP Code Tabulation Areas',
-  measures: 'Measure identifiers, titles and units for one dataset',
+  measures: 'Search measure identifiers, titles and units across datasets or within one dataset',
   observations: 'Values for one measure from one dataset',
   places: 'Services and sites for a selected source',
   filings: 'Hospital license renewals, quality, energy, bonds and other public filings by reporting entity',
@@ -214,28 +218,47 @@ async function overview(env, catalog, params, ctx) {
   return overviewPage({ ctx, catalog, compare });
 }
 
+export async function listCommonsSources(env) {
+  return (await read(env, 'catalog')).sources;
+}
+
 export async function routeCommons(request, env, url, ctx) {
   const isApi = url.pathname === dataApiPath || url.pathname.startsWith(dataApiPath + '/');
-  const isPage = url.pathname === commonsPath || url.pathname + '/' === commonsPath;
+  const sourceMatch = /^datasets\/([a-z0-9-]{1,120})\/?$/.exec(url.pathname.startsWith(commonsPath) ? url.pathname.slice(commonsPath.length) : '');
+  const isPage = Boolean(sourceMatch) || url.pathname === commonsPath || url.pathname + '/' === commonsPath;
   if (!isApi && !isPage) return null;
   if (request.method !== 'GET' && request.method !== 'HEAD') {
     return apiResponse(request, JSON.stringify({ error: 'Method not allowed' }), 405, { allow: 'GET, HEAD' });
   }
-  if (isPage && url.pathname !== commonsPath) return Response.redirect(new URL(commonsPath + url.search, url.origin), 301);
+  const canonicalPath = sourceMatch ? commonsSourcePath(sourceMatch[1]) : commonsPath;
+  if (isPage && url.pathname !== canonicalPath) return Response.redirect(new URL(canonicalPath + url.search, url.origin), 301);
 
   const mode = isApi ? 'api' : 'html';
   const key = isApi ? url.pathname.slice(dataApiPath.length).replace(/^\/|\/$/g, '') : (url.searchParams.get('view') ?? 'observations');
   try {
     const catalog = await read(env, 'catalog');
+    const sourceId = sourceMatch?.[1] ?? (isApi ? /^datasets\/([a-z0-9-]{1,120})$/.exec(key)?.[1] : null);
+    if (sourceId) {
+      const source = catalog.sources.find(row => row.id === sourceId);
+      if (!source) {
+        const error = 'Dataset not found.';
+        return isApi ? apiResponse(request, JSON.stringify({ error }), 404)
+          : htmlResponse(request, commonsPage({ ctx, key: 'datasets', error, url }), 404);
+      }
+      if (isApi) return apiResponse(request, JSON.stringify({
+        edition: catalog.edition, source, url: new URL(commonsSourcePath(source.id), url.origin).href,
+      }));
+      return htmlResponse(request, commonsSourcePage(source, catalog.edition));
+    }
     if (isApi && !key) return apiResponse(request, JSON.stringify({
       edition: catalog.edition,
       explorer: commonsPath,
-      endpoints: Object.entries(endpoints).map(([name, description]) => ({ path: `${dataApiPath}/${name}`, description })),
+      endpoints: Object.entries(commonsEndpoints).map(([name, description]) => ({ path: `${dataApiPath}/${name}`, description })),
       filters: ['dataset', 'measure', 'level', 'county', 'geoid', 'period', 'type', 'identifier', 'q', 'page', 'limit', 'format', 'scope'],
       limits: { default: 50, maximum: 100, max_page: 5_000 },
       format: 'Set format=csv to download the current page. Observations require dataset and measure. Link headers identify additional pages.',
     }));
-    if (isApi && !Object.hasOwn(endpoints, key)) return apiResponse(request, JSON.stringify({ error: 'Unknown data endpoint.' }), 404);
+    if (isApi && (!Object.hasOwn(commonsEndpoints, key) || key === 'datasets/{id}')) return apiResponse(request, JSON.stringify({ error: 'Unknown data endpoint.' }), 404);
     if (isApi && key === 'county-boundaries') {
       return apiResponse(request, JSON.stringify(await read(env, 'county-boundaries')), 200, { 'content-type': 'application/geo+json; charset=utf-8' });
     }
@@ -253,8 +276,13 @@ export async function routeCommons(request, env, url, ctx) {
     if (format === 'csv') return apiResponse(request, csv(key, result), 200, {
       ...headers, 'content-type': 'text/csv; charset=utf-8', 'content-disposition': `attachment; filename="triangle-desk-${key}.csv"`,
     });
-    const { total, page, limit, results, source, measure } = result;
-    return apiResponse(request, JSON.stringify({ edition: catalog.edition, total, page, limit, next, ...(source ? { source } : {}),
+    const { total, page, limit, source, measure } = result;
+    const results = key === 'datasets' ? result.results.map(row => ({
+      ...row, url: new URL(commonsSourcePath(row.id), url.origin).href,
+    })) : key === 'measures' ? result.results.map(row => ({
+      ...row, url: new URL(viewUrl('observations', { dataset: row.dataset, measure: row.id }), url.origin).href,
+    })) : result.results;
+    return apiResponse(request, JSON.stringify({ edition: catalog.edition, total, page, limit, next, ...(source ? { source: { ...source, url: new URL(commonsSourcePath(source.id), url.origin).href } } : {}),
       ...(measure ? { measure } : {}), results }), 200, headers);
   } catch (error) {
     const invalid = error instanceof InvalidFilter;

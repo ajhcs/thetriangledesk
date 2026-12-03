@@ -1,0 +1,10 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "org.thetriangledesk/directory",
+  "title": "The Triangle Desk",
+  "description": "Read-only access to Triangle health research and regional public data.",
+  "version": "1.0.0",
+  "websiteUrl": "https://thetriangledesk.org/discover/connect/",
+  "repository": { "url": "https://github.com/ajhcs/thetriangledesk", "source": "github" },
+  "remotes": [{ "type": "streamable-http", "url": "https://thetriangledesk.org/mcp" }]
+}

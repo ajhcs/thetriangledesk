@@ -3,17 +3,24 @@
 
 import { counties, formats, kinds, topics } from '../src/catalog.mjs';
 import { searchKeys, searchYears } from '../src/render.mjs';
+import { directoryDateFilters } from '../src/site.mjs';
 import { profileFor, summary } from './store.mjs';
 
 export const PER_PAGE = 25;
 const countyIds = Object.keys(counties);
-const sorts = new Set(['', 'newest', 'oldest', 'title']);
+const sorts = new Set(['', 'newest', 'oldest', 'added', 'title']);
 
 // Reads and validates search parameters. Unknown values are dropped.
 export function readState(url, institutions) {
   const params = url.searchParams;
   const text = (key, max = 200) => (params.get(key) ?? '').trim().slice(0, max);
   const oneOf = (key, allowed) => (allowed.has(text(key)) ? text(key) : '');
+  const iso = key => {
+    const value = text(key);
+    if (!/^\d{4}-\d{2}-\d{2}$/.test(value)) return '';
+    const date = new Date(value + 'T00:00:00.000Z');
+    return Number.isFinite(+date) && date.toISOString().slice(0, 10) === value ? value : '';
+  };
   const state = {
     q: text('q'),
     group: oneOf('group', new Set(Object.keys(kinds))),
@@ -26,6 +33,7 @@ export function readState(url, institutions) {
     term: text('term'),
     venue: text('venue', 300),
     sort: oneOf('sort', sorts),
+    ...Object.fromEntries(Object.keys(directoryDateFilters).map(key => [key, iso(key)])),
     institution: [...new Set(params.getAll('institution'))].filter(id => institutions[id]).slice(0, 4),
     county: countyIds.filter(id => params.getAll('county').includes(id)),
     page: Math.min(400, Math.max(1, Number.parseInt(params.get('page') ?? '1', 10) || 1)),
@@ -61,6 +69,14 @@ function filters(state) {
   if (state.topic) { where.push('w.id IN (SELECT work_id FROM work_topics WHERE topic = ?)'); args.push(state.topic); }
   if (state.year === 'earlier') where.push(`(w.year IS NULL OR w.year NOT IN (${searchYears.map(year => `'${year}'`).join(',')}))`);
   else if (state.year) { where.push('w.year = ?'); args.push(state.year); }
+  for (const [key, column, comparison] of [
+    ['date_from', 'date', '>='], ['date_to', 'date', '<='], ['added_from', 'added', '>='], ['added_to', 'added', '<='],
+  ]) {
+    if (state[key]) {
+      where.push(`w.${column} ${comparison} ?`);
+      args.push(state[key]);
+    }
+  }
   if (state.oa) where.push('w.oa = 1');
   if (state.label === 'verified') where.push('w.verified = 1');
   if (state.label === 'listed') where.push('w.verified = 0');
@@ -93,6 +109,7 @@ function plan(state) {
   const relevance = from !== 'works w' && !state.sort;
   if (relevance) order = 'bm25(works_fts, 10.0, 4.0, 1.5, 1.0, 0.6), w.date DESC';
   else if (state.sort === 'oldest') order = 'w.date IS NULL, w.date ASC, w.id';
+  else if (state.sort === 'added') order = 'w.added DESC, w.date DESC, w.id';
   else if (state.sort === 'title') order = 'w.title COLLATE NOCASE, w.id';
   // NULL dates sort last in descending order, and this matches the date index.
   else order = 'w.date DESC, w.id';
@@ -103,7 +120,7 @@ function plan(state) {
 // The most common entry points (a profile's "Search all" link) filter by a
 // single institution, topic, county, or kind. Their counts are precomputed.
 function precomputedKey(state) {
-  if (state.q || state.format || state.year || state.oa || state.label || state.span || state.term || state.venue) return null;
+  if (state.q || state.format || state.year || state.oa || state.label || state.span || state.term || state.venue || Object.keys(directoryDateFilters).some(key => state[key])) return null;
   const chosen = [state.group, state.topic, ...state.institution, ...state.county].filter(Boolean);
   if (chosen.length !== 1) return null;
   if (state.group) return state.group === 'publication' ? 'profile:publications' : null;
@@ -140,7 +157,7 @@ export async function runSearch(env, state, { limit = PER_PAGE, facets = true } 
   const { from, clause, args, order, words } = plan(state);
   const offset = (state.page - 1) * limit;
   const db = env.DB;
-  const pageQuery = db.prepare(`SELECT w.card FROM ${from} ${clause} ORDER BY ${order} LIMIT ? OFFSET ?`).bind(...args, limit, offset);
+  const pageQuery = db.prepare(`SELECT w.card, w.added FROM ${from} ${clause} ORDER BY ${order} LIMIT ? OFFSET ?`).bind(...args, limit, offset);
   if (!isFiltered(state)) {
     const [all, page] = await Promise.all([summary(env, 'facets:all'), pageQuery.all()]);
     return finish(all.total, page.results, all, words, limit);
@@ -190,7 +207,7 @@ export async function runSearch(env, state, { limit = PER_PAGE, facets = true } 
 function finish(total, rows, facets, words, limit) {
   return {
     total,
-    items: rows.map(row => JSON.parse(row.card)),
+    items: rows.map(row => ({ ...JSON.parse(row.card), added: row.added })),
     facets,
     words,
     pages: Math.min(400, Math.max(1, Math.ceil(total / limit))),

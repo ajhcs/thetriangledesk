@@ -2,14 +2,17 @@
 // are served from dist/ before this runs; everything else renders from D1.
 
 import map from '../src/county-map.json';
+import { connectPath, mcpCardPath, mcpPath, siteUrl, triangleCountyFips } from '../src/site.mjs';
 import { counties, kinds, topics } from '../src/catalog.mjs';
 import { countyMap } from '../src/charts.mjs';
 import {
   connectionsPage, curatedKindPage, curatedRecord, dataPage, escape, facetPath, home, institutionPage, institutionsIndex,
-  methodologyPage, newPage, notFoundPage, profilePage, publicationRecord, publicationsPage, searchPage, worksPath,
+  methodologyPage, prose, newPage, notFoundPage, profilePage, publicationRecord, publicationsPage, searchPage, worksPath,
 } from '../src/render.mjs';
-import { directoryApi, feed, llms, openApi, robots, sitemap } from './api.mjs';
+import { directoryApi, feed, llms, openApi, robots, sitemap, sitemapPath } from './api.mjs';
 import { routeCommons } from './commons.mjs';
+import { mcp, serverCard } from './mcp.mjs';
+import { toolDefinitions } from '../src/assets/directory-tools.js';
 import { readState, runSearch } from './search.mjs';
 import { cardsByGroup, cardsByKey, cardsByRowId, context, profileFor, summary, workBy } from './store.mjs';
 
@@ -50,9 +53,11 @@ async function route(request, env, url) {
   const commons = await routeCommons(request, env, url);
   if (commons) return commons;
 
-  if (path === '/robots.txt') return robots(url);
-  if (path === '/llms.txt') return llms(env, url);
-  if (path === '/sitemap.xml' || path.startsWith('/discover/sitemap/')) return sitemap(env, url);
+  if (path === '/robots.txt') return robots();
+  if (path === '/llms.txt') return llms(env);
+  if (sitemapPath.test(path)) return sitemap(env, url);
+  const oldSitemap = /^\/discover\/sitemap\/(pages|works-[1-9]\d*)\.xml$/.exec(path);
+  if (oldSitemap) return Response.redirect(new URL(`/sitemap-${oldSitemap[1]}.xml`, url), 301);
   if (path === '/api/openapi.json') return openApi(url);
   if (path.startsWith('/api/directory')) return directoryApi(request, env, url);
   if (path === '/discover/updates.xml') return feed(env, url);
@@ -78,6 +83,22 @@ async function route(request, env, url) {
   if (path === '/discover/publications/') return html(publicationsPage(ctx, await profileFor(env, 'profile:publications')));
   if (path === '/discover/institutions/') return html(institutionsIndex(ctx));
   if (path === '/discover/data/') return html(dataPage(ctx));
+  if (path === connectPath) {
+    const endpoint = siteUrl(mcpPath);
+    return html(prose(ctx, connectPath, 'Connect an AI assistant', 'Query Triangle health research and regional public data through the read-only MCP server or JSON APIs.', `
+      <p class="lede">Search the research directory and query public data about Durham, Orange, and Wake counties from an assistant or editor that supports MCP.</p>
+      <h2>Connect via Streamable HTTP</h2>
+      <p>Paste <code>${escape(endpoint)}</code> into your client’s custom MCP server settings. The public server requires no account or API key. Clients can read the <a href="${mcpCardPath}">server card</a> for protocol versions.</p>
+      <h2>Claude Code</h2>
+      <pre class="connect-config"><code>claude mcp add --transport http triangle-desk ${escape(endpoint)}</code></pre>
+      <h2>VS Code</h2>
+      <p>Add this entry to <code>.vscode/mcp.json</code>.</p>
+      <pre class="connect-config"><code>${escape(JSON.stringify({ servers: { 'triangle-desk': { type: 'http', url: endpoint } } }, null, 2))}</code></pre>
+      <p>Browsers that support WebMCP can use the same directory and data tools on any page.</p>
+      <h2>Directory and Data Commons tools</h2>
+      <dl class="facts">${toolDefinitions.map(tool => `<div><dt>${escape(tool.title)}</dt><dd>${escape(tool.description)}</dd></div>`).join('')}</dl>
+      <p>Use the <a href="/discover/data/">directory API and downloads</a> or the <a href="/api/data/v1">Data Commons API</a> to query the same evidence directly.</p>`));
+  }
   if (path === '/discover/methodology/') return html(methodologyPage(ctx));
   if (path === '/discover/connections/') {
     const data = await summary(env, 'connections');
@@ -114,6 +135,8 @@ async function route(request, env, url) {
       kicker: county.place, title: `${county.name} County`,
       intro: `Works with a sourced connection to ${county.name} County. Clinical study counts use local study sites. ${local.length} institutions on record have a site here.`,
       prof: await profileFor(env, `profile:county:${id}`), filter: { county: id }, map: countyMap(map, rows, { highlight: id }),
+      extra: `<section><h2>Public data for ${counties[id].name} County</h2>
+        <p><a href="/discover/data/commons/?view=observations&amp;county=${triangleCountyFips[id]}">Health measures</a> · <a href="/discover/data/commons/?view=places&amp;county=${triangleCountyFips[id]}">Service sites</a> · <a href="/discover/data/commons/?view=geographies&amp;county=${triangleCountyFips[id]}">County and Census geography</a></p></section>`,
     }));
   }
   if (section === 'publication') {
@@ -140,12 +163,14 @@ async function route(request, env, url) {
 export default {
   async fetch(request, env, executionContext) {
     const url = new URL(request.url);
+    if (url.hostname.startsWith('www.')) {
+      return Response.redirect(`${url.protocol}//${url.hostname.slice(4)}${url.pathname}${url.search}`, request.method === 'GET' || request.method === 'HEAD' ? 301 : 308);
+    }
+    if (url.pathname === mcpPath || url.pathname === mcpPath + '/') return mcp(request, env, url);
     if (request.method !== 'GET' && request.method !== 'HEAD') {
       return new Response('Method not allowed', { status: 405, headers: { allow: 'GET, HEAD' } });
     }
-    if (url.hostname.startsWith('www.')) {
-      return Response.redirect(`${url.protocol}//${url.hostname.slice(4)}${url.pathname}${url.search}`, 301);
-    }
+    if (url.pathname === mcpCardPath) return serverCard(url.origin);
     const cache = caches.default;
     const cacheable = request.method === 'GET' && !url.pathname.startsWith('/api/directory') && env.EDGE_CACHE !== 'off';
     if (cacheable) {

@@ -53,11 +53,19 @@ Compare the remote count with `works` in `build/d1/manifest.json`. After they ag
 - **A page for every work** at `/discover/publication/<slug>/` and `/discover/listing/<id>/`, with Triangle authors highlighted, affiliation evidence, identifiers, subject headings, similar research, and more from the same institution and topic.
 - **Profiles** for every institution, topic, and county, each with a scoped feed. An **Institutions** directory and a **Connections** page.
 - **Collections** for clinical studies, software, labs and centers, research datasets, and regional datasets. Collections show 40 records per page. Study details report registry and publisher site evidence separately from lead sponsorship.
-- **Data Commons** at `/discover/data/commons/` with regional measures, service sites, hospital finances, and a [hospital filings explorer](/discover/data/commons/?view=filings). Filings identify the reporting campus, license, Medicare provider, filer, utility footprint, or debt issue. Its bounded JSON and CSV endpoints are under `/api/data/v1/`.
+- **Data Commons** at `/discover/data/commons/` with regional measures, service sites, hospital finances, and a [hospital filings explorer](/discover/data/commons/?view=filings). Filings identify the reporting campus, license, Medicare provider, filer, utility footprint, or debt issue. Search measures across datasets, open stable source pages with coverage and publisher notes, and query bounded JSON or CSV endpoints under `/api/data/v1/`.
 - **Record links** connect research publications to software, datasets, registered studies, and their published versions with source evidence.
 - **API:** `/api/directory/works` (search as JSON), `/api/directory/works/{id}`, `/api/directory/institutions`, `/api/directory/summary`, described in `/api/openapi.json`.
-- **WebMCP** offers read-only directory and Data Commons tools in browsers that support WebMCP. The tools use the same public JSON endpoints.
+- **MCP** at `/mcp` and **WebMCP** use the same read-only directory and Data Commons APIs. See `/discover/connect/` for setup and `/mcp/server-card` for the endpoint and protocol versions.
 - **Feeds and crawlers:** `/discover/updates.xml` takes any search filter. `/sitemap.xml`, `/robots.txt`, and `/llms.txt`.
+
+### Search discovery
+
+The sitemap at `/sitemap.xml` lists root-level shards for directory pages, Data Commons source profiles, and individual works. Indexable pages declare their canonical URL and structured metadata. Parameterized search results and filtered Commons views remain shareable and carry `noindex, follow`.
+
+While the local preview is running, run `node --test scripts/discovery.test.mjs` to check canonical URLs, public lookup workflows and modern and legacy MCP. Set `TRIANGLE_DESK_TEST_ORIGIN` for another preview origin.
+
+After release, verify the apex homepage, a publication, a county page and a Data Commons source with authenticated search-engine webmaster tools. Submit the sitemap index from the verified property and check the reported selected canonical, fetch status, indexing, and search impressions.
 
 ## Publication archive
 
