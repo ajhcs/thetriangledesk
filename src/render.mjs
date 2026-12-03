@@ -60,13 +60,14 @@ const themeIcons = {
   system: glyph('<circle cx="10" cy="10" r="6.2"/><path d="M10 3.8a6.2 6.2 0 0 1 0 12.4Z" fill="currentColor" stroke="none"/>'),
 };
 
+// Five destinations; software, labs and the dataset lists are reached from the
+// home page and the footer.
 const nav = [
-  ['publication', '/discover/publications/', 'Publications'],
-  ['project', '/discover/software/', 'Software'],
-  ['study', '/discover/studies/', 'Studies'],
-  ['dataset', '/discover/datasets/', 'Datasets'],
-  ['data', '/discover/data/commons/', 'Commons'],
-  ['about', '/discover/methodology/', 'About'],
+  [['publication'], '/discover/publications/', 'Publications'],
+  [['study'], '/discover/studies/', 'Studies'],
+  [['data', 'dataset'], '/discover/data/commons/', 'Data'],
+  [['institutions'], '/discover/institutions/', 'Institutions'],
+  [['about'], '/discover/methodology/', 'About'],
 ];
 
 const brand = `<img class="brand-mark" src="/assets/mark.svg" width="30" height="30" alt=""><span class="brand-name">The Triangle Desk</span>`;
@@ -79,8 +80,9 @@ export function page({ title, description, path, body, section, headerSearch = t
     '@context': 'https://schema.org', '@type': 'WebPage', url, name: fullTitle, description,
     isPartOf: webSite, ...(entity ? { mainEntity: entity } : {}),
   }).replaceAll('<', '\\u003c') : '';
-  const navigation = nav.map(([key, url, label]) =>
-    `<a href="${url}"${section === key || path === url ? ' aria-current="page"' : ''}>${label}</a>`).join('');
+  const navigation = nav.map(([keys, url, label]) =>
+    `<a href="${url}"${keys.includes(section) || path === url ? ' aria-current="page"' : ''}>${label}</a>`).join('');
+  const siteSearch = headerSearch ? `<form class="site-search" action="${worksPath}" method="get" role="search"><label class="sr-only" for="site-search-q">Search the catalog</label>${searchIcon}<input id="site-search-q" name="q" type="search" placeholder="Search" maxlength="200" autocomplete="off"></form>` : '';
   return `<!doctype html>
 <html lang="en-US">
 <head>
@@ -110,7 +112,7 @@ ${schema ? `<script type="application/ld+json">${schema}</script>` : ''}
 <header class="masthead">
   <div class="frame masthead-inner">
     <a class="brand" href="/"${path === '/' ? ' aria-current="page"' : ''}>${brand}</a>
-    <nav class="site-nav" aria-label="Primary">${navigation}</nav>
+    <nav class="site-nav" aria-label="Primary">${navigation}</nav>${siteSearch}
   </div>
 </header>
 <main id="main" tabindex="-1">${body}</main>
@@ -122,7 +124,7 @@ ${schema ? `<script type="application/ld+json">${schema}</script>` : ''}
   <div class="footer-body">
     <div class="frame footer-inner">
       <nav class="footer-links" aria-label="Footer">
-        <a href="/discover/new/">What’s new</a><a href="${worksPath}">Search</a><a href="/discover/updates.xml">Atom feed</a><a href="/discover/data/commons/">Data commons</a><a href="/discover/data/">API and downloads</a><a href="${connectPath}">Connect an AI assistant</a><a href="/discover/institutions/">Institutions</a><a href="/discover/labs/">Labs and centers</a><a href="/discover/connections/">Connections</a><a href="${repository}">Source code</a>
+        <a href="/discover/new/">What’s new</a><a href="/discover/software/">Software</a><a href="/discover/labs/">Labs</a><a href="/discover/datasets/">Datasets</a><a href="/discover/connections/">Connections</a><a href="/discover/data/">API and downloads</a><a href="${connectPath}">Connect an AI assistant</a><a href="/discover/updates.xml">Feed</a><a href="${repository}">Source</a>
       </nav>
       <div class="theme-control" role="group" aria-label="Color theme" hidden>
         <button type="button" data-theme-choice="light" aria-pressed="false">${themeIcons.light}Day</button>
@@ -215,11 +217,16 @@ export function home(ctx, map) {
   const formatRows = stats.formats.filter(([, count]) => count > 0).slice(0, 7).map(([id, count]) => ({
     name: formats[id].plural, count, path: searchUrl({ format: id }),
   }));
-  const curated = ['project', 'lab', 'study', 'dataset', 'regional-data'].map(id => ({
-    name: kinds[id].name, path: kinds[id].path, count: ctx.curatedCounts[id] ?? 0,
-  }));
+  const curatedCount = id => ctx.curatedCounts[id] ?? 0;
+  const doors = [
+    ['Publications', kinds.publication.path, ctx.publicationCount],
+    ['Studies', kinds.study.path, curatedCount('study')],
+    ['Datasets', kinds.dataset.path, curatedCount('dataset') + curatedCount('regional-data')],
+    ['Software', kinds.project.path, curatedCount('project')],
+    ['Labs', kinds.lab.path, curatedCount('lab')],
+  ].filter(([, , count]) => count > 0);
   const topicRows = stats.topics.map(([id, count]) => ({ name: topics[id].name, count, path: facetPath('topic', id) }));
-  const familyRows = ctx.families.slice(0, 12).map(id => ({
+  const familyRows = ctx.families.slice(0, topicRows.length).map(id => ({
     name: institutions[id].name, count: ctx.familyCounts.get(id), path: facetPath('institution', id), county: institutions[id].county,
   }));
   const year = catalogDate.slice(0, 4);
@@ -230,30 +237,22 @@ export function home(ctx, map) {
       <section class="hero">
         <div class="frame hero-inner">
           <div class="hero-copy">
-            <h1>The Triangle, <em>in health research.</em></h1>
-            <p class="lede">A source-linked directory of ${number(ctx.total)} publications, studies, software projects, labs, and datasets from Orange, Durham, and Wake counties.</p>
+            <h1>The Triangle, <span>in health research.</span></h1>
+            <p class="lede">A source-linked directory of ${number(ctx.total)} works from Orange, Durham, and Wake counties.</p>
             ${searchForm('home-search', { placeholder: 'Search titles, subjects, authors, institutions' })}
-            <p class="examples">Try <a href="${searchUrl({ q: 'opioid use disorder' })}">opioid use disorder</a> <a href="${searchUrl({ q: 'PFAS' })}">PFAS</a> <a href="${searchUrl({ q: 'machine learning', topic: 'medical-imaging' })}">imaging AI</a> <a href="/discover/new/">what’s new</a></p>
+            <p class="examples"><a href="${searchUrl({ q: 'opioid use disorder' })}">opioid use disorder</a><a href="${searchUrl({ q: 'PFAS' })}">PFAS</a><a href="${searchUrl({ q: 'machine learning', topic: 'medical-imaging' })}">imaging AI</a></p>
+            <ul class="doors">${doors.map(([name, path, count]) => `<li><a href="${path}"><b>${number(count)}</b> ${name}</a></li>`).join('')}</ul>
           </div>
-          <section class="hero-figure" aria-labelledby="hero-map-title">
-            <h2 id="hero-map-title">Research by county</h2>
+          <div class="hero-figure">
             ${countyMap(map, countyRows, { triangle: true })}
             <ul class="county-key">${countyRows.map(row => `<li class="county-${row.id}"><a href="${row.path}">${row.name}</a> <span>${number(row.count)}</span></li>`).join('')}</ul>
-            <p class="hero-note"><a href="/discover/connections/">How the counties connect ${arrow}</a></p>
-          </section>
+          </div>
         </div>
       </section>
       <div class="frame">
-        <dl class="stat-row">
-          ${stat(number(ctx.publicationCount), 'Publications', `${formatDate(ctx.coverage.from)} – ${formatDate(ctx.coverage.to)}`)}
-          ${stat(number(ctx.familyCount), 'Institutions', `${number(ctx.unitCount)} schools, centers, and sites`)}
-          ${stat(percent(stats.open, stats.count), 'Open access', `${number(stats.open)} free to read`)}
-          ${stat(number(ctx.venueCount), 'Journals', `led by ${escape(stats.venues[0][0])}`)}
-        </dl>
         <section class="pulse">
-          ${sectionHead('Publications by month', `<a href="/discover/publications/">All publications ${arrow}</a>`)}
+          ${sectionHead('By month', ctx.outsideRange ? `<span class="head-note">${number(ctx.outsideRange)} earlier or year-only dates not shown</span>` : '')}
           ${monthlyChart(stats.months, { from: ctx.chartRange.from, to: ctx.chartRange.to, label: 'Triangle publications by month', link: y => searchUrl({ year: y }) })}
-          <p class="chart-note">Each column is a month of publication dates. ${ctx.outsideRange ? `${number(ctx.outsideRange)} works with earlier dates or year-only dates are not shown.` : ''}</p>
         </section>
         <div class="home-grid">
           <section>
@@ -261,26 +260,22 @@ export function home(ctx, map) {
             ${bars(topicRows)}
           </section>
           <section>
+            ${sectionHead('Institutions', `<a href="/discover/institutions/">All ${number(ctx.familyCount)} ${arrow}</a>`)}
+            ${bars(familyRows)}
+          </section>
+          <section>
             ${sectionHead('Formats')}
             ${bars(formatRows)}
-            <h3 class="minor-head">Beyond publications</h3>
-            ${bars(curated, { className: 'curated' })}
-            <p class="chart-note"><a href="/discover/data/commons/">Explore the regional Data Commons ${arrow}</a></p>
           </section>
         </div>
-        <section class="home-institutions">
-          ${sectionHead(`Institutions <span class="heading-count">${number(ctx.familyCount)}</span>`, `<a href="/discover/institutions/">All institutions and units ${arrow}</a>`)}
-          ${bars(familyRows, { className: 'columns' })}
-        </section>
         <div class="home-split">
           <section>
-            ${sectionHead('Recently published', `<a href="/discover/new/">What’s new ${arrow}</a>`)}
-            ${workList(ctx.latest.slice(0, 6), ctx)}
+            ${sectionHead('Latest', `<a href="/discover/new/">More ${arrow}</a>`)}
+            ${workList(ctx.latest.slice(0, 5), ctx)}
           </section>
           <section class="home-subjects">
-            ${sectionHead(`Most-studied subjects in ${year}`)}
+            ${sectionHead(`Subjects in ${year}`)}
             ${chips(ctx.yearTerms, name => searchUrl({ term: name, year }))}
-            <p class="chart-note">Medical Subject Headings on ${year} works, leaving out general headings such as age groups and study designs.</p>
           </section>
         </div>
       </div>
@@ -564,7 +559,7 @@ export function publicationRecord(item, ctx, similar, more) {
       ${renderRecordLinks(item.links)}
       ${item.terms.length ? `<section class="subjects"><h2 class="label">Subject headings</h2><ul class="chips">${item.terms.map(term =>
         `<li><a href="${escape(searchUrl({ term }))}">${escape(term)}</a></li>`).join('')}</ul></section>` : ''}
-      ${similar.length ? `<section class="related">${sectionHead('Similar research in the Triangle')}<p class="section-note">Works that share subject headings or title words with this one.</p>${workList(similar, ctx, { compact: true })}</section>` : ''}
+      ${similar.length ? `<section class="related">${sectionHead('Similar research')}${workList(similar, ctx, { compact: true })}</section>` : ''}
       ${more.length ? `<section class="related">${sectionHead(`More ${topic.name.toLowerCase()} from ${escape(institutions[primary].name)}`, `<a href="${escape(searchUrl({ institution: primary, topic: item.topic, sort: 'newest' }))}">See all ${arrow}</a>`)}${workList(more, ctx, { compact: true })}</section>` : ''}
       <p class="record-foot"><a href="${repository}/issues/new?title=${encodeURIComponent(`Correction: ${item.id}`)}">Suggest a correction</a></p>
     </article>`,
@@ -639,7 +634,7 @@ export function profilePage(ctx, { path, section, crumbs, kicker, title, intro, 
     head: `\n<link rel="alternate" type="application/atom+xml" title="${escape(title)} feed" href="${escape(feedUrl)}">`,
     description: `${number(prof.count)} health research works. ${intro.replace(/<[^>]+>/g, '')}`.slice(0, 300),
     body: `<div class="frame profile">
-      <nav class="crumbs" aria-label="Breadcrumb">${crumbs}</nav>
+      ${crumbs ? `<nav class="crumbs" aria-label="Breadcrumb">${crumbs}</nav>` : ''}
       <header class="profile-head">
         <div>
           ${kicker ? `<p class="eyebrow">${kicker}</p>` : ''}
@@ -655,7 +650,7 @@ export function profilePage(ctx, { path, section, crumbs, kicker, title, intro, 
         ${stat(percent(shared, prof.count), 'Cross-county', `${number(shared)} span two or more counties`)}
         ${stat(percent(prof.verified, prof.count), 'Verified', `${number(prof.count - prof.verified)} listed only`)}
       </dl>
-      ${prof.count >= 24 ? `<section class="pulse">${sectionHead('Publications by month')}${monthlyChart(prof.months, { from: ctx.chartRange.from, to: ctx.chartRange.to, label: title, compact: true, link: year => search({ year }) })}</section>` : ''}
+      ${prof.count >= 24 ? `<section class="pulse">${sectionHead('By month')}${monthlyChart(prof.months, { from: ctx.chartRange.from, to: ctx.chartRange.to, label: title, compact: true, link: year => search({ year }) })}</section>` : ''}
       <div class="profile-grid">
         ${showTopics && topicRows.length ? `<section>${sectionHead('Topics')}${bars(topicRows)}</section>` : ''}
         ${showInstitutions && familyRows.length ? `<section>${sectionHead(filter.institution ? 'Works with' : 'Institutions')}${bars(familyRows)}</section>` : ''}
@@ -666,7 +661,7 @@ export function profilePage(ctx, { path, section, crumbs, kicker, title, intro, 
       </div>
       ${extra}
       <section class="related">
-        ${sectionHead('Latest work', `<span class="head-links"><a href="${escape(feedUrl)}">Feed</a><a class="button" href="${escape(search({ sort: 'newest' }))}">Search all ${number(prof.count)} ${arrow}</a></span>`)}
+        ${sectionHead('Latest', `<span class="head-links"><a href="${escape(feedUrl)}">Feed</a><a class="button" href="${escape(search({ sort: 'newest' }))}">Search all ${number(prof.count)} ${arrow}</a></span>`)}
         ${workList(prof.latest, ctx)}
       </section>
     </div>`,
@@ -714,8 +709,8 @@ export function institutionsIndex(ctx) {
     title: 'Institutions', path: '/discover/institutions/', section: 'institutions', searchCount: ctx.total,
     description: `${ctx.familyCount} Triangle institutions and their schools, centers, and sites, with counts of catalogued research.`,
     body: `<div class="frame directory">
-      <header class="page-head"><nav class="crumbs" aria-label="Breadcrumb"><a href="${worksPath}">Directory</a></nav><h1>Institutions</h1>
-      <p class="lede">${number(ctx.familyCount)} organizations and ${number(ctx.unitCount)} of their schools, centers, hospitals, and sites. Counts include records linked to each institution or its units.</p></header>
+      <header class="page-head"><h1>Institutions</h1>
+      <p class="lede">${number(ctx.familyCount)} organizations, ${number(ctx.unitCount)} schools, centers, hospitals, and sites.</p></header>
       <div class="families">${families}</div>
     </div>`,
   });
@@ -741,7 +736,7 @@ export function connectionsPage(ctx, { matrix, families, bridging, topicShares }
     title: 'Connections across the Triangle', path: '/discover/connections/', section: 'connections', searchCount: ctx.total,
     description: 'How research in Orange, Durham, and Wake counties connects: shared works between counties and co-authorship between institutions.',
     body: `<div class="frame connections">
-      <header class="page-head"><nav class="crumbs" aria-label="Breadcrumb"><a href="${worksPath}">Directory</a></nav><h1>How the Triangle works together</h1>
+      <header class="page-head"><h1>How the Triangle works together</h1>
       <p class="lede">Most research here is tied to a single county. These are the works that bridge them, and the institutions that write together most often.</p></header>
       <div class="connections-top">
         <figure class="connections-figure">${ctx.triangle}<figcaption>Circle size follows each county’s total. Line weight follows works shared between two counties; the center counts works tied to all three. Select any part to see those works.</figcaption></figure>
@@ -769,9 +764,9 @@ export function connectionsPage(ctx, { matrix, families, bridging, topicShares }
 export function publicationsPage(ctx, prof) {
   return profilePage(ctx, {
     path: '/discover/publications/', section: 'publication',
-    crumbs: '<a href="/">Directory</a>', kicker: 'Publication archive',
+    crumbs: '', kicker: '',
     title: 'Publications',
-    intro: `Articles, reviews, trial reports, and other publications first indexed by Europe PMC from January 2023 through November 2026 with a Triangle author affiliation. <a href="/discover/methodology/">How works are included</a>.`,
+    intro: `Indexed by Europe PMC, January 2023 – November 2026. <a href="/discover/methodology/">Method</a>`,
     prof, filter: { group: 'publication' },
   });
 }
@@ -786,20 +781,20 @@ export function curatedKindPage(ctx, group, { items, total, page: current, pages
     'regional-data': 'Public health data from agencies and organizations covering Orange, Durham, and Wake counties.',
   };
   const first = (current - 1) * pageSize + 1;
-  const range = items.length ? `Showing ${number(first)}–${number(first + items.length - 1)} of ${number(total)}` : 'No listings yet';
+  const range = !items.length ? 'No listings yet' : pages > 1 ? `${number(first)}–${number(first + items.length - 1)} of ${number(total)}` : plural(total, 'listing');
   const pageUrl = value => value === 1 ? kind.path : `${kind.path}?page=${value}`;
   // Research and regional datasets share one Datasets section, as on The Valley Desk.
   const data = group === 'dataset' || group === 'regional-data';
   const heading = data ? 'Datasets' : kind.name;
   const tally = id => `<a href="${kinds[id].path}"${id === group ? ' aria-current="page"' : ''}><b>${number(ctx.curatedCounts[id] ?? 0)}</b> ${kinds[id].name.toLowerCase()}</a>`;
   const ledger = data ? `<p class="ledger">${tally('dataset')} and ${tally('regional-data')}</p>` : '';
-  const commons = data ? `<p class="page-note">Explore the <a href="/discover/data/commons/">regional data commons</a> · <a href="/discover/data/commons/?view=observations">Health measures</a> · <a href="/discover/data/commons/?view=places">Service sites</a> · <a href="/discover/data/commons/?view=finances">Hospital finance</a></p>` : '';
+  const commons = data ? `<p class="page-note"><a href="/discover/data/commons/">Data commons</a> · <a href="/discover/data/commons/?view=observations">Health measures</a> · <a href="/discover/data/commons/?view=places">Service sites</a> · <a href="/discover/data/commons/?view=finances">Hospital finance</a></p>` : '';
   return page({
     title: current === 1 ? kind.name : `${kind.name} · Page ${number(current)}`, path: kind.path, canonical: pageUrl(current), section: data ? 'dataset' : group, searchCount: ctx.total,
     description: intros[group],
     body: `<div class="frame directory listing">
-      <header class="page-head"><nav class="crumbs" aria-label="Breadcrumb"><a href="${worksPath}">Directory</a></nav><h1>${heading}</h1><p class="lede">${data ? 'Browse datasets made by Triangle researchers and public datasets about the region.' : intros[group]}</p>${commons}</header>
-      <div class="results-bar">${ledger}<p id="result-count">${range} · <a href="${escape(searchUrl({ group }))}">Search ${kind.name.toLowerCase()}</a></p></div>
+      <header class="page-head"><h1>${heading}</h1>${commons}</header>
+      <div class="results-bar">${ledger}<p id="result-count">${range}</p><a class="feed-link" href="${escape(searchUrl({ group }))}">Search ${arrow}</a></div>
       ${workList(items, ctx, { level: 2 })}
       ${pagination(current, pages, pageUrl)}
     </div>`,
@@ -817,8 +812,8 @@ export function newPage(ctx, items) {
     title: 'What’s new', path: '/discover/new/', section: 'new', searchCount: ctx.total,
     description: 'The most recently published research in The Triangle Desk catalog.',
     body: `<div class="frame directory">
-      <header class="page-head"><nav class="crumbs" aria-label="Breadcrumb"><a href="${worksPath}">Directory</a></nav><h1>What’s new</h1>
-      <p class="lede">The ${number(items.length)} most recent works by publication date. Subscribe with the <a href="/discover/updates.xml">Atom feed</a> or <a href="${escape(searchUrl({ sort: 'newest' }))}">search everything by date</a>.</p></header>
+      <header class="page-head"><h1>What’s new</h1>
+      <p class="page-note"><a href="/discover/updates.xml">Feed</a> · <a href="${escape(searchUrl({ sort: 'newest' }))}">Everything by date</a></p></header>
       ${[...groups].map(([key, list]) => `<section class="month-group"><h2 class="month-label">${key === 'undated' ? 'Undated' : formatDate(key)}</h2>${workList(list, ctx)}</section>`).join('')}
     </div>`,
   });
