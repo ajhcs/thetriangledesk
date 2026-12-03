@@ -56,6 +56,7 @@ Compare the remote count with `works` in `build/d1/manifest.json`. After they ag
 - **Data Commons** at `/discover/data/commons/` with regional measures, service sites, hospital finances, and a [hospital filings explorer](/discover/data/commons/?view=filings). Filings identify the reporting campus, license, Medicare provider, filer, utility footprint, or debt issue. Its bounded JSON and CSV endpoints are under `/api/data/v1/`.
 - **Record links** connect research publications to software, datasets, registered studies, and their published versions with source evidence.
 - **API:** `/api/directory/works` (search as JSON), `/api/directory/works/{id}`, `/api/directory/institutions`, `/api/directory/summary`, described in `/api/openapi.json`.
+- **WebMCP** offers read-only directory and Data Commons tools in browsers that support WebMCP. The tools use the same public JSON endpoints.
 - **Feeds and crawlers:** `/discover/updates.xml` takes any search filter. `/sitemap.xml`, `/robots.txt`, and `/llms.txt`.
 
 ## Publication archive
@@ -76,6 +77,18 @@ The [archive manifest](data/publications-manifest.json) includes counts and SHA-
 - `src/catalog.mjs` holds the counties, topics, formats, short institution names, and the catalog edition date.
 - `src/data.mjs` loads and profiles the data and computes similar research at build time.
 - `src/assets/` holds the stylesheet, scripts, brand mark, and fonts.
+
+### Stage new publications for review
+
+Run the intake on Builder Bob with the frozen institution query directory from the audited backfill and a private staging directory outside the checkout.
+
+```sh
+python3 scripts/stage-publications.py --roster /path/to/frozen/roster --output /path/to/private/review
+```
+
+Intake starts with the first day after the published archive's coverage. Each call captures up to seven days through yesterday in Eastern time and saves a receipt per completed day. Receipts include query coverage, source identifiers, and records held for index-date discrepancies. Reruns resume from saved receipts.
+
+The receipts go to the publication review process for affiliation, identifier and version reconciliation, topic assignment, and privacy review. Publishing requires a reviewed archive and a separate release. The publication intake covers Europe PMC. Studies, software, and Data Commons retain their existing snapshot inputs.
 
 ## Credits
 

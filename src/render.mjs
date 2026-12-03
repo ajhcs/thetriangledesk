@@ -62,7 +62,6 @@ const themeIcons = {
 const nav = [
   ['publication', '/discover/publications/', 'Publications'],
   ['project', '/discover/software/', 'Software'],
-  ['lab', '/discover/labs/', 'Labs'],
   ['study', '/discover/studies/', 'Studies'],
   ['dataset', '/discover/datasets/', 'Datasets'],
   ['data', '/discover/data/commons/', 'Commons'],
@@ -87,7 +86,8 @@ export function page({ title, description, path, body, section, headerSearch = t
 <link rel="preload" href="/assets/fonts/source-serif-4-latin-opsz-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="/assets/fonts/public-sans-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
 <script src="/assets/theme.js"></script>
-<link rel="stylesheet" href="/assets/site.css">${head}
+<link rel="stylesheet" href="/assets/site.css">
+<script type="module" src="/assets/webmcp.js"></script>${head}
 </head>
 <body>
 <a class="skip-link" href="#main">Skip to content</a>
@@ -106,7 +106,7 @@ export function page({ title, description, path, body, section, headerSearch = t
   <div class="footer-body">
     <div class="frame footer-inner">
       <nav class="footer-links" aria-label="Footer">
-        <a href="/discover/new/">What’s new</a><a href="${worksPath}">Search</a><a href="/discover/updates.xml">Atom feed</a><a href="/discover/data/commons/">Data commons</a><a href="/discover/data/">API and downloads</a><a href="/discover/institutions/">Institutions</a><a href="/discover/connections/">Connections</a><a href="${repository}">Source code</a>
+        <a href="/discover/new/">What’s new</a><a href="${worksPath}">Search</a><a href="/discover/updates.xml">Atom feed</a><a href="/discover/data/commons/">Data commons</a><a href="/discover/data/">API and downloads</a><a href="/discover/institutions/">Institutions</a><a href="/discover/labs/">Labs and centers</a><a href="/discover/connections/">Connections</a><a href="${repository}">Source code</a>
       </nav>
       <div class="theme-control" role="group" aria-label="Color theme" hidden>
         <button type="button" data-theme-choice="light" aria-pressed="false">${themeIcons.light}Day</button>
