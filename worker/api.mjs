@@ -1,3 +1,6 @@
+import { commonsPath, commonsSourcePath, dataApiPath, viewNames, viewUrl } from '../src/commons.mjs';
+import { connectPath, directoryDateFilters, mcpPath, mcpCardPath, siteOrigin, siteUrl } from '../src/site.mjs';
+import { commonsEndpoints, listCommonsSources } from './commons.mjs';
 // JSON API, feeds, sitemaps, and crawler guidance.
 
 import { catalogDate, counties, formats, kinds, topics } from '../src/catalog.mjs';
@@ -73,7 +76,8 @@ const filterParameters = [
   ['span', 'Set to "multi" for works connected to two or more counties.'],
   ['term', 'Exact subject heading.'],
   ['venue', 'Exact journal or publisher name.'],
-  ['sort', 'Empty for best match (or newest without q), "newest", "oldest", or "title".'],
+  ['sort', 'Empty for best match (or newest without q), "newest", "oldest", "added", or "title".'],
+  ...Object.entries(directoryDateFilters).map(([key, label]) => [key, label + ' (YYYY-MM-DD).']),
   ['page', 'Page number, starting at 1.'],
 ];
 
@@ -92,14 +96,27 @@ export function openApi(url) {
     },
     servers: [{ url: url.origin }],
     paths: {
-      '/api/data/v1/filings': {
-        get: {
-          summary: 'Hospital filings with source fields and reporting scope',
-          parameters: ['dataset', 'scope', 'identifier', 'county', 'type', 'period', 'q', 'page', 'limit', 'format'].map(name =>
-            ({name, in: 'query', schema: {type: ['page','limit'].includes(name) ? 'integer' : 'string'}})),
-          responses: {200: {description: 'A page of filing rows in JSON or CSV.'}, 400: {description: 'Invalid filter or dataset.'}},
-        },
-      },
+      [dataApiPath]: { get: { summary: 'List Data Commons queries and filters', responses: { 200: { description: 'Data Commons API catalog.' } } } },
+      ...Object.fromEntries(Object.entries(commonsEndpoints).map(([route, description]) => {
+        const number = (name, maximum) => ({ name, in: 'query', schema: { type: 'integer', minimum: 1, maximum } });
+        const keys = {
+          datasets: ['q'], geographies: ['q', 'county', 'level', 'geoid'], measures: ['dataset', 'q', 'level'],
+          observations: ['dataset', 'measure', 'county', 'level', 'geoid', 'period', 'type'],
+          places: ['dataset', 'county', 'q'], filings: ['dataset', 'scope', 'identifier', 'county', 'type', 'period', 'q'],
+          finances: ['dataset', 'county', 'identifier', 'q'],
+        };
+        const filters = keys[route];
+        const parameters = filters ? [
+          ...filters.map(name => ({ name, in: 'query', required: route === 'observations' && ['dataset', 'measure'].includes(name), schema: { type: 'string' } })),
+          number('page', 5000), number('limit', 100), { name: 'format', in: 'query', schema: { type: 'string', enum: ['json', 'csv'] } },
+        ] : route === 'datasets/{id}' ? [{ name: 'id', in: 'path', required: true, schema: { type: 'string' } }] : [];
+        return [dataApiPath + '/' + route, { get: {
+          summary: description, parameters, responses: {
+            200: { description: filters ? 'One bounded page in JSON or CSV.' : description },
+            400: { description: 'Invalid query.' }, 404: { description: 'Resource not found.' },
+          },
+        } }];
+      })),
       '/api/directory/works': {
         get: {
           summary: 'Search and filter works',
@@ -151,58 +168,62 @@ export async function feed(env, url) {
 }
 
 const SITEMAP_CHUNK = 25000;
+export const sitemapPath = /^\/sitemap(?:-pages|-works-([1-9]\d*))?\.xml$/;
+
 export async function sitemap(env, url) {
-  const origin = url.origin;
-  const xml = body => text(`<?xml version="1.0" encoding="UTF-8"?>\n${body}\n`, 'application/xml; charset=utf-8');
+  const xml = body => text(`<?xml version="1.0" encoding="UTF-8"?>${body}`, 'application/xml; charset=utf-8');
+  const urls = paths => xml(`<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">${paths.map(path =>
+    `<url><loc>${escape(siteUrl(path))}</loc></url>`).join('')}</urlset>`);
   if (url.pathname === '/sitemap.xml') {
     const { n } = await env.DB.prepare('SELECT max(id) AS n FROM works').first();
     const chunks = Math.ceil((n ?? 0) / SITEMAP_CHUNK);
-    const maps = ['pages', ...Array.from({ length: chunks }, (_, index) => `works-${index + 1}`)];
-    return xml(`<sitemapindex xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">${maps.map(name => `<sitemap><loc>${origin}/discover/sitemap/${name}.xml</loc></sitemap>`).join('')}</sitemapindex>`);
+    const maps = ['/sitemap-pages.xml', ...Array.from({ length: chunks }, (_, index) => `/sitemap-works-${index + 1}.xml`)];
+    return xml(`<sitemapindex xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">${maps.map(path =>
+      `<sitemap><loc>${siteUrl(path)}</loc></sitemap>`).join('')}</sitemapindex>`);
   }
-  const name = url.pathname.split('/').pop().replace(/\.xml$/, '');
-  if (name === 'pages') {
-    const ctx = await context(env);
+  if (url.pathname === '/sitemap-pages.xml') {
+    const [ctx, sources] = await Promise.all([context(env), listCommonsSources(env)]);
     const paths = ['/', '/discover/works/', '/discover/new/', '/discover/publications/', '/discover/institutions/', '/discover/connections/',
-      '/discover/data/', '/discover/data/commons/', '/discover/methodology/', ...Object.values(kinds).map(kind => kind.path),
+      '/discover/data/', commonsPath, connectPath, '/discover/methodology/', ...Object.values(kinds).map(kind => kind.path),
       ...Object.keys(topics).map(id => facetPath('topic', id)), ...Object.keys(counties).map(id => facetPath('county', id)),
-      ...Object.keys(ctx.institutions).map(id => facetPath('institution', id))];
-    return xml(`<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">${[...new Set(paths)].map(path => `<url><loc>${origin}${path}</loc><lastmod>${ctx.edition}</lastmod></url>`).join('')}</urlset>`);
+      ...Object.keys(ctx.institutions).map(id => facetPath('institution', id)),
+      ...Object.keys(viewNames).map(view => viewUrl(view)), ...sources.map(source => commonsSourcePath(source.id))];
+    return urls([...new Set(paths)]);
   }
-  const match = /^works-(\d+)$/.exec(name);
-  if (!match) return null;
-  const start = (Number(match[1]) - 1) * SITEMAP_CHUNK + 1;
-  const { results } = await env.DB.prepare('SELECT path, checked FROM works WHERE id BETWEEN ? AND ? ORDER BY id').bind(start, start + SITEMAP_CHUNK - 1).all();
-  if (!results.length) return null;
-  return xml(`<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">${results.map(row => `<url><loc>${origin}${escape(row.path)}</loc><lastmod>${row.checked}</lastmod></url>`).join('')}</urlset>`);
+  const chunk = Number(sitemapPath.exec(url.pathname)?.[1]);
+  if (!Number.isSafeInteger(chunk) || chunk > Math.floor(Number.MAX_SAFE_INTEGER / SITEMAP_CHUNK)) return null;
+  const start = (chunk - 1) * SITEMAP_CHUNK + 1;
+  const { results } = await env.DB.prepare('SELECT path FROM works WHERE id BETWEEN ? AND ? ORDER BY id').bind(start, start + SITEMAP_CHUNK - 1).all();
+  return results.length ? urls(results.map(row => row.path)) : null;
 }
 
-export function robots(url) {
+export function robots() {
   return text(`# The Triangle Desk welcomes search engines and AI assistants.
 # Public pages may be crawled, indexed, quoted, and cited. Please link the page you cite.
-# Guide for language-model tools: ${url.origin}/llms.txt
+# Guide for language-model tools: ${siteOrigin}/llms.txt
 
 User-agent: *
 Allow: /
 
-Sitemap: ${url.origin}/sitemap.xml
+Sitemap: ${siteOrigin}/sitemap.xml
 `);
 }
 
-export async function llms(env, url) {
+export async function llms(env) {
   const site = await summary(env, 'site');
-  const origin = url.origin;
+  const origin = siteOrigin;
   return text(`# The Triangle Desk
 
 > A source-linked directory of ${site ? site.total.toLocaleString('en-US') : 'many'} health research works connected to Raleigh, Durham, Chapel Hill, and Research Triangle Park (Orange, Durham, and Wake counties, North Carolina). Catalog edition ${catalogDate}.
 
-Each publication page names the Triangle institutions on the source record and links to the publisher, DOI, PubMed, and Europe PMC. Cite the publication itself for findings; cite The Triangle Desk for its Triangle connection.
+Each publication page names the Triangle institutions on the source record and gives the available publisher and bibliographic links. Cite the original publication for findings and the listing for the regional connection. Cite the original publisher for public data, and include the reporting geography, period, and source notice. A missing or suppressed value is unavailable.
 
 ## Search and data
 
 - [Search](${origin}/discover/works/?q=pfas): add \`q\` and filters such as \`institution\`, \`county\`, \`topic\`, \`year\`, \`format\`.
 - [Directory API](${origin}/api/directory/works?q=pfas): the same search as JSON. See the [OpenAPI description](${origin}/api/openapi.json).
 - [One work](${origin}/api/directory/works/doi:10.1001/jama.2024.24543) by archive ID.
+- [Connect an AI assistant](${origin}${connectPath}): public, read-only [MCP endpoint](${origin}${mcpPath}) and [server card](${origin}${mcpCardPath}).
 - [Feeds](${origin}/discover/updates.xml): Atom, with the same filters as search.
 - [Publication archive](${origin}/api/publications.jsonl.gz): every record as gzip-compressed JSON Lines.
 
@@ -210,7 +231,8 @@ Each publication page names the Triangle institutions on the source record and l
 
 - [Institutions](${origin}/discover/institutions/)
 - [Connections across the three counties](${origin}/discover/connections/)
-- [Regional Data Commons](${origin}/discover/data/commons/): measures, service sites and hospital finances.
+- [Regional Data Commons](${origin}${commonsPath}): measures, service sites, hospital finances, hospital filings and geography lookup.
+- [Data Commons source catalog](${origin}${viewUrl('datasets')}): publisher links, stable dataset pages, coverage and source notes. See the [Data Commons API](${origin}${dataApiPath}) for JSON and CSV queries.
 - [Topics](${origin}/discover/topic/clinical-care/), [counties](${origin}/discover/county/durham/)
 - [Methodology](${origin}/discover/methodology/): what is included, and what Verified and Listed mean.
 `);

@@ -365,6 +365,7 @@ export async function buildCommons(dist) {
   const places = projectPlaces(snapshot.data);
   const finances = projectFinances(snapshot.data);
   const output = [];
+  const measuresAcrossSources = [];
   for (const source of snapshot.sources) {
     const measures = observations[source.id];
     const coverage = {};
@@ -388,6 +389,9 @@ export async function buildCommons(dist) {
       }
       measureIndex.sort((a, b) => a.title.localeCompare(b.title, 'en') || a.id.localeCompare(b.id, 'en'));
       await write(`${source.id}/measures`, measureIndex);
+      for (const measure of measureIndex) {
+        measuresAcrossSources.push({ ...measure, dataset: source.id, dataset_title: source.title, publisher: source.publisher });
+      }
     }
     if (source.kind === 'places' || source.kind === 'finances') {
       const items = (places[source.id] ?? finances[source.id] ?? []).toSorted((a, b) => a.name.localeCompare(b.name, 'en') || a.id.localeCompare(b.id, 'en'));
@@ -410,6 +414,7 @@ export async function buildCommons(dist) {
   output.push(...filings);
   await Promise.all([
     write('catalog', { edition: snapshot.edition, sources: output }),
+    write('measures', measuresAcrossSources.sort((a, b) => a.title.localeCompare(b.title, 'en') || a.dataset.localeCompare(b.dataset, 'en'))),
     write('geographies', Object.values(geographies).sort((a, b) => a.level.localeCompare(b.level) || a.id.localeCompare(b.id))),
     write('county-boundaries', snapshot.data['census-acs2024-county-boundaries']),
     write('county-plot', countyPlot(snapshot.data['census-acs2024-county-boundaries'])),

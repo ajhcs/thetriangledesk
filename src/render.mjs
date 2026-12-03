@@ -1,3 +1,4 @@
+import { connectPath, directoryDateFilters, siteName, siteUrl, triangleCounties } from './site.mjs';
 import { catalogDate, counties, formats, institutionKinds, kinds, topics } from './catalog.mjs';
 import { countyGlyph, countyMap, escape, monthlyChart, number, triangleFigure } from './charts.mjs';
 import { studyEvidence, studyStatusLabel } from './study-evidence.mjs';
@@ -62,7 +63,6 @@ const themeIcons = {
 const nav = [
   ['publication', '/discover/publications/', 'Publications'],
   ['project', '/discover/software/', 'Software'],
-  ['lab', '/discover/labs/', 'Labs'],
   ['study', '/discover/studies/', 'Studies'],
   ['dataset', '/discover/datasets/', 'Datasets'],
   ['data', '/discover/data/commons/', 'Commons'],
@@ -71,7 +71,14 @@ const nav = [
 
 const brand = `<img class="brand-mark" src="/assets/mark.svg" width="30" height="30" alt=""><span class="brand-name">The Triangle Desk</span>`;
 
-export function page({ title, description, path, body, section, headerSearch = true, searchCount, head = '' }) {
+export function page({ title, description, path, body, section, headerSearch = true, searchCount, head = '', canonical = path, noindex = false, entity }) {
+  const url = canonical ? siteUrl(canonical) : '';
+  const fullTitle = path === '/' ? title : `${title} · ${siteName}`;
+  const webSite = { '@type': 'WebSite', '@id': siteUrl('/#website'), name: siteName, url: siteUrl('/') };
+  const schema = url && !noindex ? JSON.stringify(path === '/' ? { '@context': 'https://schema.org', ...webSite, description, about: triangleCounties.map(name => ({ '@type': 'AdministrativeArea', name })) } : {
+    '@context': 'https://schema.org', '@type': 'WebPage', url, name: fullTitle, description,
+    isPartOf: webSite, ...(entity ? { mainEntity: entity } : {}),
+  }).replaceAll('<', '\\u003c') : '';
   const navigation = nav.map(([key, url, label]) =>
     `<a href="${url}"${section === key || path === url ? ' aria-current="page"' : ''}>${label}</a>`).join('');
   return `<!doctype html>
@@ -80,14 +87,23 @@ export function page({ title, description, path, body, section, headerSearch = t
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="color-scheme" content="light dark">
-<title>${escape(title)}${path === '/' ? '' : ' · The Triangle Desk'}</title>
+<title>${escape(fullTitle)}</title>
 <meta name="description" content="${escape(description)}">
+${noindex ? '<meta name="robots" content="noindex, follow">' : ''}
+${url ? `<link rel="canonical" href="${escape(url)}">
+<meta property="og:type" content="${entity?.['@type'] === 'ScholarlyArticle' ? 'article' : 'website'}">
+<meta property="og:url" content="${escape(url)}">
+<meta property="og:title" content="${escape(fullTitle)}">
+<meta property="og:description" content="${escape(description)}">
+<meta property="og:site_name" content="${siteName}">` : ''}
+${schema ? `<script type="application/ld+json">${schema}</script>` : ''}
 <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
 <link rel="alternate" type="application/atom+xml" title="The Triangle Desk" href="/discover/updates.xml">
 <link rel="preload" href="/assets/fonts/source-serif-4-latin-opsz-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="/assets/fonts/public-sans-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
 <script src="/assets/theme.js"></script>
-<link rel="stylesheet" href="/assets/site.css">${head}
+<link rel="stylesheet" href="/assets/site.css">
+<script type="module" src="/assets/webmcp.js"></script>${head}
 </head>
 <body>
 <a class="skip-link" href="#main">Skip to content</a>
@@ -106,7 +122,7 @@ export function page({ title, description, path, body, section, headerSearch = t
   <div class="footer-body">
     <div class="frame footer-inner">
       <nav class="footer-links" aria-label="Footer">
-        <a href="/discover/new/">What’s new</a><a href="${worksPath}">Search</a><a href="/discover/updates.xml">Atom feed</a><a href="/discover/data/commons/">Data commons</a><a href="/discover/data/">API and downloads</a><a href="/discover/institutions/">Institutions</a><a href="/discover/connections/">Connections</a><a href="${repository}">Source code</a>
+        <a href="/discover/new/">What’s new</a><a href="${worksPath}">Search</a><a href="/discover/updates.xml">Atom feed</a><a href="/discover/data/commons/">Data commons</a><a href="/discover/data/">API and downloads</a><a href="${connectPath}">Connect an AI assistant</a><a href="/discover/institutions/">Institutions</a><a href="/discover/labs/">Labs and centers</a><a href="/discover/connections/">Connections</a><a href="${repository}">Source code</a>
       </nav>
       <div class="theme-control" role="group" aria-label="Color theme" hidden>
         <button type="button" data-theme-choice="light" aria-pressed="false">${themeIcons.light}Day</button>
@@ -275,8 +291,8 @@ export function home(ctx, map) {
 // Search ----------------------------------------------------------------------
 
 export const searchYears = ['2026', '2025', '2024', '2023'];
-export const searchKeys = { single: ['q', 'group', 'format', 'topic', 'year', 'oa', 'label', 'span', 'term', 'venue', 'sort'], multiple: ['institution', 'county'] };
-const sortOptions = [['', 'Best match'], ['newest', 'Newest'], ['oldest', 'Oldest'], ['title', 'Title A–Z']];
+export const searchKeys = { single: ['q', 'group', 'format', 'topic', 'year', 'oa', 'label', 'span', 'term', 'venue', 'sort', ...Object.keys(directoryDateFilters)], multiple: ['institution', 'county'] };
+const sortOptions = [['', 'Best match'], ['newest', 'Newest source date'], ['oldest', 'Oldest source date'], ['added', 'Recently added'], ['title', 'Title A–Z']];
 
 // Builds a search URL from the current state with some values changed.
 export function stateUrl(state, changes = {}, base = worksPath) {
@@ -352,6 +368,7 @@ function activeFilters(ctx, state) {
     span: () => 'Two or more counties',
     term: value => `Subject: ${value}`,
     venue: value => `Journal: ${value}`,
+    ...Object.fromEntries(Object.entries(directoryDateFilters).map(([key, label]) => [key, value => `${label}: ${value}`])),
   };
   for (const [key, label] of Object.entries(labels)) if (state[key]) chips.push([label(state[key]), remove({ [key]: '' })]);
   for (const id of state.county) chips.push([`${counties[id]?.name ?? id} County`, remove({ county: state.county.filter(value => value !== id) })]);
@@ -401,7 +418,8 @@ export function searchPage(ctx, { state, total, items, page: current, pages, fac
   return page({
     title: state.q ? `${state.q} · Search` : 'Search', path: worksPath, headerSearch: false, section: 'search', searchCount: ctx.total,
     description: `Search ${number(ctx.total)} health research works from the Research Triangle.`,
-    head: `\n<link rel="alternate" type="application/atom+xml" title="Feed for this search" href="${escape(feed)}">${current > 1 || !items.length ? '\n<meta name="robots" content="noindex">' : ''}`,
+    noindex: current > 1 || !items.length || stateUrl(state) !== worksPath,
+    head: `\n<link rel="alternate" type="application/atom+xml" title="Feed for this search" href="${escape(feed)}">`,
     body: `<div class="frame search-page">
       <header class="search-head">
         <h1 class="sr-only">Search the catalog</h1>
@@ -411,6 +429,12 @@ export function searchPage(ctx, { state, total, items, page: current, pages, fac
           ${hidden.map(([key, value]) => `<input type="hidden" name="${key}" value="${escape(value)}">`).join('')}
         </form>
         ${filterRow(ctx, state, facets)}
+        <details class="filter-row date-filters"${Object.keys(directoryDateFilters).some(key => state[key]) ? ' open' : ''}>
+          <summary>Date range</summary>
+          <div class="filter-controls">${Object.entries(directoryDateFilters).map(([key, label]) =>
+            `<label>${label}<input type="date" form="catalog-search" name="${key}" value="${escape(state[key])}"></label>`).join('')}
+            <button class="button filter-submit" type="submit" form="catalog-search">Apply dates</button></div>
+        </details>
       </header>
       <div class="search-layout">
         <section class="search-results" aria-label="Results">
@@ -497,6 +521,12 @@ export function publicationRecord(item, ctx, similar, more) {
   const primary = specificInstitutions(item.institutions, institutions)[0];
   return page({
     title: item.title, path: workPath(item), section: 'publication', searchCount: ctx.total,
+    entity: { '@type': 'ScholarlyArticle', headline: item.title, url: siteUrl(workPath(item)), sameAs: item.url,
+      ...(item.date ? { datePublished: item.date } : {}), ...(item.doi ? { identifier: item.doi } : {}),
+      ...(item.venue ? { isPartOf: { '@type': 'Periodical', name: item.venue } } : {}),
+      author: item.authors.filter(author => author.name).map(author => ({ '@type': 'Person', name: author.name, ...(author.orcid ? { sameAs: 'https://orcid.org/' + author.orcid } : {}) })),
+      citation: item.source,
+    },
     description: `${format.name}${item.venue ? ` in ${item.venue}` : ''}${item.date ? `, ${formatDate(item.date)}` : ''}. ${item.connection}`,
     body: `<article class="frame record">
       <nav class="crumbs" aria-label="Breadcrumb"><a href="/discover/publications/">Publications</a><span aria-hidden="true">/</span><a href="${facetPath('topic', item.topic)}">${topic.name}</a></nav>
@@ -564,6 +594,11 @@ export function curatedRecord(item, ctx) {
   const related = (item.related ?? []).map(id => ctx.curatedById.get(id)).filter(Boolean);
   return page({
     title: item.title, path: workPath(item), section: item.group, searchCount: ctx.total,
+    entity: { '@type': { dataset: 'Dataset', 'regional-data': 'Dataset', project: 'SoftwareSourceCode', study: 'MedicalStudy' }[item.group] ?? 'CreativeWork',
+      name: item.title, url: siteUrl(workPath(item)), sameAs: item.source,
+      ...(item.identifier ? { identifier: item.identifier } : {}), ...(item.publisher ? { publisher: { '@type': 'Organization', name: item.publisher } } : {}),
+      ...(item.date ? { datePublished: item.date } : {}),
+    },
     description: `${kind.singular} in The Triangle Desk research catalog. Source: ${item.publisher}.`,
     body: `<article class="frame record">
       <nav class="crumbs" aria-label="Breadcrumb"><a href="${kind.path}">${kind.name}</a></nav>
@@ -760,7 +795,7 @@ export function curatedKindPage(ctx, group, { items, total, page: current, pages
   const ledger = data ? `<p class="ledger">${tally('dataset')} and ${tally('regional-data')}</p>` : '';
   const commons = data ? `<p class="page-note">Explore the <a href="/discover/data/commons/">regional data commons</a> · <a href="/discover/data/commons/?view=observations">Health measures</a> · <a href="/discover/data/commons/?view=places">Service sites</a> · <a href="/discover/data/commons/?view=finances">Hospital finance</a></p>` : '';
   return page({
-    title: current === 1 ? kind.name : `${kind.name} · Page ${number(current)}`, path: kind.path, section: data ? 'dataset' : group, searchCount: ctx.total,
+    title: current === 1 ? kind.name : `${kind.name} · Page ${number(current)}`, path: kind.path, canonical: pageUrl(current), section: data ? 'dataset' : group, searchCount: ctx.total,
     description: intros[group],
     body: `<div class="frame directory listing">
       <header class="page-head"><nav class="crumbs" aria-label="Breadcrumb"><a href="${worksPath}">Directory</a></nav><h1>${heading}</h1><p class="lede">${data ? 'Browse datasets made by Triangle researchers and public datasets about the region.' : intros[group]}</p>${commons}</header>
@@ -789,9 +824,9 @@ export function newPage(ctx, items) {
   });
 }
 
-export function prose(ctx, path, title, description, content, section = 'about') {
+export function prose(ctx, path, title, description, content, section = 'about', metadata = {}) {
   return page({
-    path, title, description, section, searchCount: ctx.total,
+    path, title, description, section, searchCount: ctx?.total, ...metadata,
     body: `<article class="frame prose"><h1>${escape(title)}</h1>${content}</article>`,
   });
 }
@@ -825,6 +860,7 @@ export function dataPage(ctx) {
     <li><a href="/api/directory/summary"><code>/api/directory/summary</code></a><span>Counts by topic, format, county, and institution</span></li>
     <li><a href="/api/openapi.json"><code>/api/openapi.json</code></a><span>OpenAPI description of these endpoints</span></li>
   </ul>
+  <p><a href="${connectPath}">Connect an AI assistant</a> to use these records and the Data Commons through MCP.</p>
   <h2>Feeds</h2>
   <p>The <a href="/discover/updates.xml">Atom feed</a> lists the newest works. Add any search filter to follow a subject, institution, or county, for example <a href="/discover/updates.xml?institution=nc-state">NC State</a> or <a href="/discover/updates.xml?q=pfas">PFAS</a>.</p>
   <h2>Archive manifest</h2>
@@ -862,5 +898,5 @@ export function methodologyPage(ctx) {
 export function notFoundPage(ctx) {
   return prose(ctx, '/404', 'Page not found', 'The requested page could not be found.', `
   <p class="lede">The link may be old or mistyped.</p>
-  <p><a class="button primary" href="${worksPath}">Search the catalog</a></p>`);
+  <p><a class="button primary" href="${worksPath}">Search the catalog</a></p>`, 'about', { canonical: null, noindex: true });
 }

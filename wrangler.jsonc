@@ -11,6 +11,7 @@
     { "pattern": "thetriangledesk.org", "custom_domain": true },
     { "pattern": "www.thetriangledesk.org", "custom_domain": true }
   ],
+  "ratelimits": [{ "name": "MCP_RATE_LIMITER", "namespace_id": "26020304", "simple": { "limit": 60, "period": 60 } }],
   "observability": { "enabled": true, "head_sampling_rate": 1 },
   "assets": {
     "directory": "./dist",

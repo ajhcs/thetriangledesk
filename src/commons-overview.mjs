@@ -108,6 +108,8 @@ export function overviewPage({ ctx, catalog, compare }) {
   const of = kind => available.filter(source => source.kind === kind);
   const top = (kind, limit) => of(kind).sort((a, b) => (Number(b.rows) || 0) - (Number(a.rows) || 0)).slice(0, limit);
   const filings = of('filings');
+  const priceSources = ['hospital-drg-charges', 'hospital-price-files']
+    .map(id => filings.find(source => source.id === id)).filter(Boolean);
   const navigation = [`<a href="${commonsPath}" aria-current="page">Overview</a>`,
     ...Object.entries(viewNames).map(([view, name]) => `<a href="${escape(viewUrl(view))}">${escape(name)}</a>`)].join('');
   const body = `<div class="frame directory commons overview">
@@ -116,6 +118,11 @@ export function overviewPage({ ctx, catalog, compare }) {
       <p class="lede">Health, hospital and population figures for Durham, Orange, and Wake counties, as each publisher reported them, with its citation and notice.</p>
     </header>
     <nav class="commons-nav" aria-label="Regional data views">${navigation}</nav>
+    <form class="commons-form" method="get" action="${commonsPath}" role="search" aria-label="Data Commons measures">
+      <input type="hidden" name="view" value="measures">
+      <label class="commons-wide">Find a measure<input type="search" name="q" maxlength="120" placeholder="Diabetes, sleep, or health insurance"></label>
+      <button>Find measures</button>
+    </form>
     ${compare ? comparison(compare) : ''}
     ${sourceTally(catalog.sources)}
     <section class="ov-section" aria-labelledby="ov-explore-title">
@@ -129,6 +136,8 @@ export function overviewPage({ ctx, catalog, compare }) {
         ${door('Hospital finances', 'finances', 'What each hospital facility reports to Medicare, and what nonprofit hospital organizations report to the IRS.', 'Reports by file', top('finances', 6),
           { href: viewUrl('filings'), label: `${count(filings.reduce((sum, source) => sum + (Number(source.rows) || 0), 0))} state filings in ${count(filings.length)} files` })}
       </div>
+      ${priceSources.length ? `<p class="ov-foot"><strong>Hospital prices</strong> · ${priceSources.map(source =>
+        `<a href="${escape(viewUrl('filings', { dataset: source.id }))}">${escape(source.title)}</a>`).join(' · ')}</p>` : ''}
       <p class="ov-foot muted">Research software, papers and datasets are in the directory: <a href="/discover/software/">software</a> · <a href="/discover/publications/">publications</a> · <a href="/discover/datasets/">datasets</a>. Edition ${escape(catalog.edition)} · <a href="/api/data/v1">Data API</a></p>
     </section>
   </div>`;

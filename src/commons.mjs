@@ -1,11 +1,13 @@
+import { siteUrl } from './site.mjs';
 import { escape, page } from './render.mjs';
 
 export const commonsPath = '/discover/data/commons/';
 export const dataApiPath = '/api/data/v1';
+export const commonsSourcePath = id => `${commonsPath}datasets/${encodeURIComponent(id)}/`;
 export const countyNames = { '37063': 'Durham County', '37135': 'Orange County', '37183': 'Wake County' };
 export const geographyLevels = { county: 'County', tract: 'Census tract', zcta: 'Census ZIP area (ZCTA)', facility: 'Facility' };
 export const viewNames = {
-  observations: 'Health measures', places: 'Service sites', finances: 'Hospital finance', filings: 'Hospital filings', datasets: 'Sources', geographies: 'Geographies',
+  observations: 'Health measures', measures: 'Find measures', places: 'Service sites', finances: 'Hospital finance', filings: 'Hospital filings', datasets: 'Sources', geographies: 'Geographies',
 };
 
 const style = `<style>
@@ -74,7 +76,7 @@ const escapeUrl = href => {
 const sourceLink = (href, label) => escapeUrl(href) ? `<a href="${escapeUrl(href)}">${escape(label)}</a>` : escape(label);
 const names = values => values?.map(fips => countyNames[fips] ?? fips).join(', ') || '—';
 
-function viewUrl(key, params = {}) {
+export function viewUrl(key, params = {}) {
   const query = new URLSearchParams({ view: key, ...Object.fromEntries(Object.entries(params).filter(([, value]) => value)) });
   return commonsPath + '?' + query.toString();
 }
@@ -129,6 +131,8 @@ function filters(key, state, result) {
       (result.filters.periods.length > 1 ? select('Period', 'period', state.period, result.filters.periods.map(value => [value, value]), { any: 'All periods' }) : '') +
       (result.filters.types.length > 1 ? select('Estimate type', 'type', state.type, result.filters.types.map(value => [value, value]), { any: 'All types' }) : '') +
       input('Geographic identifier', 'geoid', state.geoid, 'FIPS, ZCTA, or facility ID');
+  } else if (key === 'measures') {
+    fields = input('Find a measure', 'q', state.q, 'Diabetes or sleep') + levelSelect(state);
   } else if (key === 'filings') {
     fields = input('Reporting entity', 'q', state.q, 'Hospital, campus, or system') + countySelect(state) +
       select('Reporting scope', 'scope', state.scope, result.filters.scopes.map(v => [v,v]), { any: 'All scopes' }) +
@@ -136,7 +140,7 @@ function filters(key, state, result) {
       select('Period', 'period', state.period, result.filters.periods.map(v => [v,v]), { any: 'All periods' }) +
       input('Reporting identifier', 'identifier', state.identifier, 'License, CCN, or filing entity');
   } else if (key === 'geographies') {
-    fields = levelSelect(state, ['county', 'tract', 'zcta']) + countySelect(state) + input('Geographic identifier', 'geoid', state.geoid, '37063');
+    fields = levelSelect(state, ['county', 'tract', 'zcta']) + countySelect(state) + input('Place name', 'q', state.q, 'Durham County') + input('Geographic identifier', 'geoid', state.geoid, '37063');
   } else if (key === 'datasets') {
     fields = input('Find a source', 'q', state.q, 'Publisher or dataset title');
   } else {
@@ -152,7 +156,7 @@ function metadata(result, edition) {
   const { source, measure } = result;
   if (!source) return '';
   return `<div class="commons-meta">
-    <p>${sourceLink(source.source, source.publisher)} · ${escape(source.title)}${measure ? ` · ${escape(measure.unit)}` : ''}</p>
+    <p>${sourceLink(source.source, source.publisher)} · <a href="${commonsSourcePath(source.id)}">${escape(source.title)}</a>${measure ? ` · ${escape(measure.unit)}` : ''}</p>
     <p>${escape(source.notice)}${source.terms ? ` ${sourceLink(source.terms, 'Source terms')}` : ''}</p>
     ${source.dictionary ? '<p>' + sourceLink(source.dictionary, 'Publisher field definitions') + '</p>' : ''}
     ${result.labels ? '<p>' + sourceLink(result.labels.source, 'Field labels from the ' + result.labels.application_year + ' NC renewal dictionary') + '</p>' : ''}
@@ -182,6 +186,14 @@ function observations(rows, measure) {
       `<span class="commons-num">${shown(row.value)}${measure.unit === '%' && row.value !== null ? '%' : ''}</span>${bounds}`,
       details.length ? escape(details.join(' · ')) : '—'];
   }));
+}
+
+function measures(rows) {
+  return table('Measures from regional sources', ['Measure', 'Dataset and publisher', 'Geographic levels'], rows.map(row => [
+    `<a href="${escape(viewUrl('observations', { dataset: row.dataset, measure: row.id }))}">${escape(row.title)}</a>${row.unit ? `<br><small>${escape(row.unit)}</small>` : ''}`,
+    `<a href="${commonsSourcePath(row.dataset)}">${escape(row.dataset_title)}</a><br><small>${escape(row.publisher)}</small>`,
+    escape(row.levels.map(level => geographyLevels[level] ?? level).join(', ')),
+  ]));
 }
 
 function geographies(rows) {
@@ -295,12 +307,55 @@ function filings(rows, measure, definitions) {
   });
 }
 
+function datasetExplorer(source) {
+  if (source.status !== 'available' || !viewNames[source.kind]) return '';
+  return viewUrl(source.kind, source.kind === 'geographies' ? {} : { dataset: source.id });
+}
+
 function datasets(rows) {
-  return cards(rows, row => {
-    const href = viewNames[row.kind] && row.status === 'available' && row.kind !== 'geographies' ? viewUrl(row.kind, { dataset: row.id }) : null;
-    return `<h2>${href ? `<a href="${escape(href)}">${escape(row.title)}</a>` : escape(row.title)}</h2>
-      <p>${escape(row.publisher)}${row.rows ? ` · ${count(row.rows)} rows` : ''}</p>
-      <p>${escape(row.notice ?? '')}</p><p>${sourceLink(row.source, 'Publisher record')}${row.terms ? ` · ${sourceLink(row.terms, 'Terms')}` : ''}</p>`;
+  return cards(rows, row => `<h2><a href="${commonsSourcePath(row.id)}">${escape(row.title)}</a></h2>
+    <p>${escape(row.publisher)}${row.rows ? ` · ${count(row.rows)} rows` : ''}</p>
+    <p>${escape(row.notice ?? '')}</p>`);
+}
+
+export function commonsSourcePage(source, edition) {
+  const path = commonsSourcePath(source.id);
+  const details = [
+    ['Publisher', sourceLink(source.source, source.publisher)],
+    ['Geographic coverage', escape(source.coverage)],
+    ['Publisher update', escape(source.updated)],
+    ['Local snapshot', source.status === 'available' ? `${count(source.rows ?? 0)} rows · ${escape(edition)}` : 'Available from the publisher'],
+    ['Identifiers', escape(source.join)],
+    ['Terms', source.terms ? sourceLink(source.terms, 'Publisher terms') : ''],
+  ];
+  const explorer = datasetExplorer(source);
+  const boundarySource = source.id === 'census-acs2024-county-boundaries';
+  const distributionPath = explorer ? dataApiPath + '/' + source.kind + (source.kind !== 'geographies' ? '?' + new URLSearchParams({ dataset: source.id }) : '') : '';
+  const entity = {
+    '@type': 'Dataset', name: source.title, identifier: source.id, url: siteUrl(path),
+    description: source.notice || `Regional source dataset from ${source.publisher}.`,
+    publisher: { '@type': 'Organization', name: source.publisher },
+    sameAs: source.source,
+    ...(Object.entries(countyNames).some(([id]) => source.counts?.[id] > 0)
+      ? { spatialCoverage: Object.entries(countyNames).filter(([id]) => source.counts[id] > 0)
+          .map(([, name]) => ({ '@type': 'AdministrativeArea', name: name + ', North Carolina' })) }
+      : {}),
+    ...(source.endpoint ? { distribution: { '@type': 'DataDownload', contentUrl: source.endpoint } } : {}),
+  };
+  return page({ path, title: source.title, description: entity.description, section: 'data', entity, head: style,
+    body: `<article class="frame prose commons">
+      <nav aria-label="Breadcrumb"><a href="${commonsPath}">Data Commons</a> / <a href="${escape(viewUrl('datasets'))}">Sources</a></nav>
+      <h1>${escape(source.title)}</h1>
+      <p>${escape(entity.description)}</p>
+      <dl class="facts">${details.filter(([, value]) => value).map(([label, value]) => `<div><dt>${label}</dt><dd>${value}</dd></div>`).join('')}</dl>
+      <p class="commons-actions">${explorer ? `<a href="${escape(explorer)}">Explore this dataset</a>` : ''}
+        <a href="${dataApiPath}/datasets/${encodeURIComponent(source.id)}">Source metadata (JSON)</a>
+        ${source.dictionary ? sourceLink(source.dictionary, 'Publisher field definitions') : ''}</p>
+      ${source.status === 'source link' ? `<p>${sourceLink(source.source, 'Open the publisher’s data')}</p>` : ''}
+      ${source.kind === 'observations' && explorer ? `<p><a href="${escape(dataApiPath + '/measures?' + new URLSearchParams({dataset: source.id}))}">Measure definitions (JSON)</a></p>` :
+        boundarySource ? `<p><a href="${dataApiPath}/county-boundaries">Download county boundaries (GeoJSON)</a></p>` :
+        distributionPath ? `<p><a href="${escape(distributionPath)}">Read data (JSON)</a> · <a href="${escape(distributionPath + (distributionPath.includes('?') ? '&' : '?') + 'format=csv')}">Download first page (CSV)</a></p>` : ''}
+    </article>`,
   });
 }
 
@@ -314,6 +369,7 @@ function pageLinks(key, result, state) {
 }
 
 const summaries = {
+  measures: 'Search measure names and find the dataset, publisher, observation table, and geographic levels for each match.',
   observations: 'Compare reported values for counties, census tracts, and Census ZIP Code Tabulation Areas.',
   places: 'Find services by publisher, county, site name, or city.',
   filings: 'Explore hospital filings by reporting entity. Each record identifies the campus, license, provider, system, or debt issue it covers.',
@@ -321,9 +377,12 @@ const summaries = {
   datasets: 'Find the original publishers, source notices, and datasets available through this explorer.',
   geographies: 'Look up county and census identifiers and see which counties each Census ZIP area overlaps.',
 };
-const renderRows = { observations, places, finances, filings, datasets, geographies };
+const renderRows = { observations, measures, places, finances, filings, datasets, geographies };
 
-export function commonsPage({ ctx, key, state, catalog, result, error }) {
+export function commonsPage({ ctx, key, state, catalog, result, error, url }) {
+  const view = Object.hasOwn(viewNames, key) ? viewNames[key] : 'Regional data commons';
+  const canonical = error ? null : viewUrl(key);
+  const noindex = Boolean(error) || Array.from(url.searchParams.keys()).some(name => name !== 'view');
   const navigation = `<a href="${commonsPath}">Overview</a>` + Object.entries(viewNames).map(([view, name]) =>
     `<a href="${escape(viewUrl(view))}"${view === key ? ' aria-current="page"' : ''}>${escape(name)}</a>`).join('');
   const linkRow = result ? (() => {
@@ -334,7 +393,7 @@ export function commonsPage({ ctx, key, state, catalog, result, error }) {
   })() : '';
   const body = `<div class="frame directory commons">
     <header class="page-head">
-      <h1>Regional data commons</h1>
+      <h1>${escape(view)}</h1>
       <p class="lede">Public data for Durham, Orange, and Wake counties.</p>
     </header>
     <nav class="commons-nav" aria-label="Regional data views">${navigation}</nav>
@@ -349,6 +408,6 @@ export function commonsPage({ ctx, key, state, catalog, result, error }) {
       ${pageLinks(key, result, state)}
     `}
   </div>`;
-  return page({ title: 'Regional data commons', description: 'Explore Triangle area public health measures, service sites, hospital financial reports and regional boundaries.',
-    path: commonsPath, section: 'data', searchCount: ctx?.total, head: style, body });
+  return page({ title: view, description: `${summaries[key] ?? 'Explore public data.'} Coverage includes Durham, Orange, and Wake counties, North Carolina.`,
+    path: commonsPath, canonical, noindex, section: 'data', searchCount: ctx?.total, head: style, body });
 }
