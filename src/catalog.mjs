@@ -1,4 +1,5 @@
-export const catalogDate = '2026-12-02';
+export const catalogDate = '2026-12-05';
+export const firstCatalogDate = '2026-12-02';
 
 // County order follows the Triangle from west to east: Chapel Hill, Durham, Raleigh.
 export const counties = {

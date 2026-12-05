@@ -9792,5 +9792,328 @@
     "affiliationRole": "registry_lead_sponsor",
     "access": "controlled request",
     "relatedStudyId": "NCT02689531"
+  },
+  {
+    "id": "dataset-doi-10-5281-zenodo-16810203",
+    "kind": "dataset",
+    "title": "Comprehensive analysis of pseudogene expression in human and macaque brains compared with other tissues",
+    "source": "https://doi.org/10.5281/zenodo.16810203",
+    "evidence": "https://api.datacite.org/dois/10.5281/zenodo.16810203?affiliation=true",
+    "fileEvidence": "https://zenodo.org/api/records/16810204",
+    "publisher": "Zenodo",
+    "identifier": "10.5281/zenodo.16810203",
+    "canonicalKey": "doi:10.5281/zenodo.16810203",
+    "aliases": [
+      "10.5281/zenodo.16810204"
+    ],
+    "institutions": [
+      "unc"
+    ],
+    "coverage": [
+      "orange"
+    ],
+    "geographyRole": "institution_location",
+    "affiliationRole": "dataset_creator_affiliation",
+    "affiliations": [
+      {
+        "institution": "unc",
+        "county": "orange",
+        "role": "dataset_creator_affiliation",
+        "evidence": "https://api.datacite.org/dois/10.5281/zenodo.16810203?affiliation=true"
+      }
+    ],
+    "topics": [
+      "research-data"
+    ],
+    "access": "Open files",
+    "date": "2026-11-25",
+    "added": "2026-12-05",
+    "checked": "2026-12-05"
+  },
+  {
+    "id": "dataset-doi-10-5281-zenodo-24016894",
+    "kind": "dataset",
+    "title": "GaitAtlas: Harmonized Dataset-Level Mean Curves of Human Gait Kinematics, Kinetics, and EMG from 120 Public Datasets",
+    "source": "https://doi.org/10.5281/zenodo.24016894",
+    "evidence": "https://api.datacite.org/dois/10.5281/zenodo.24016894?affiliation=true",
+    "fileEvidence": "https://zenodo.org/api/records/24016895",
+    "publisher": "Zenodo",
+    "identifier": "10.5281/zenodo.24016894",
+    "canonicalKey": "doi:10.5281/zenodo.24016894",
+    "aliases": [
+      "10.5281/zenodo.24016895"
+    ],
+    "institutions": [
+      "nc-state"
+    ],
+    "coverage": [
+      "wake"
+    ],
+    "geographyRole": "institution_location",
+    "affiliationRole": "dataset_creator_affiliation",
+    "affiliations": [
+      {
+        "institution": "nc-state",
+        "county": "wake",
+        "role": "dataset_creator_affiliation",
+        "evidence": "https://api.datacite.org/dois/10.5281/zenodo.24016894?affiliation=true"
+      }
+    ],
+    "topics": [
+      "research-data"
+    ],
+    "access": "Open files",
+    "date": "2026-12-02",
+    "added": "2026-12-05",
+    "checked": "2026-12-05"
+  },
+  {
+    "id": "dataset-doi-10-5281-zenodo-24703042",
+    "kind": "dataset",
+    "title": "Stabilization of the Human VH Repertoire for Cell-Targeted Multispecific Therapeutics",
+    "source": "https://doi.org/10.5281/zenodo.24703042",
+    "evidence": "https://api.datacite.org/dois/10.5281/zenodo.24703042?affiliation=true",
+    "fileEvidence": "https://zenodo.org/api/records/24703043",
+    "publisher": "Zenodo",
+    "identifier": "10.5281/zenodo.24703042",
+    "canonicalKey": "doi:10.5281/zenodo.24703042",
+    "aliases": [
+      "10.5281/zenodo.24703043"
+    ],
+    "institutions": [
+      "unc"
+    ],
+    "coverage": [
+      "orange"
+    ],
+    "geographyRole": "institution_location",
+    "affiliationRole": "dataset_creator_affiliation",
+    "affiliations": [
+      {
+        "institution": "unc",
+        "county": "orange",
+        "role": "dataset_creator_affiliation",
+        "evidence": "https://api.datacite.org/dois/10.5281/zenodo.24703042?affiliation=true"
+      }
+    ],
+    "topics": [
+      "research-data"
+    ],
+    "access": "Open files",
+    "date": "2026",
+    "added": "2026-12-05",
+    "checked": "2026-12-05"
+  },
+  {
+    "id": "dataset-doi-10-5281-zenodo-24736182",
+    "kind": "dataset",
+    "title": "Data for: Temporal Institutional Network Analysis of the Global Evolution of Artificial Intelligence Research in Diabetes",
+    "source": "https://doi.org/10.5281/zenodo.24736182",
+    "evidence": "https://api.datacite.org/dois/10.5281/zenodo.24736182?affiliation=true",
+    "fileEvidence": "https://zenodo.org/api/records/24736183",
+    "publisher": "Zenodo",
+    "identifier": "10.5281/zenodo.24736182",
+    "canonicalKey": "doi:10.5281/zenodo.24736182",
+    "aliases": [
+      "10.5281/zenodo.24736183"
+    ],
+    "institutions": [
+      "duke"
+    ],
+    "coverage": [
+      "durham"
+    ],
+    "geographyRole": "institution_location",
+    "affiliationRole": "dataset_creator_affiliation",
+    "affiliations": [
+      {
+        "institution": "duke",
+        "county": "durham",
+        "role": "dataset_creator_affiliation",
+        "evidence": "https://api.datacite.org/dois/10.5281/zenodo.24736182?affiliation=true"
+      }
+    ],
+    "topics": [
+      "research-data"
+    ],
+    "access": "Open files",
+    "date": "2026-12-02",
+    "added": "2026-12-05",
+    "checked": "2026-12-05"
+  },
+  {
+    "id": "dataset-doi-10-5281-zenodo-24793525",
+    "kind": "dataset",
+    "title": "Processed data for Breast TME by PAM50 analyses",
+    "source": "https://doi.org/10.5281/zenodo.24793525",
+    "evidence": "https://api.datacite.org/dois/10.5281/zenodo.24793525?affiliation=true",
+    "fileEvidence": "https://zenodo.org/api/records/24793526",
+    "publisher": "Zenodo",
+    "identifier": "10.5281/zenodo.24793525",
+    "canonicalKey": "doi:10.5281/zenodo.24793525",
+    "aliases": [
+      "10.5281/zenodo.24793526"
+    ],
+    "institutions": [
+      "unc"
+    ],
+    "coverage": [
+      "orange"
+    ],
+    "geographyRole": "institution_location",
+    "affiliationRole": "dataset_creator_affiliation",
+    "affiliations": [
+      {
+        "institution": "unc",
+        "county": "orange",
+        "role": "dataset_creator_affiliation",
+        "evidence": "https://api.datacite.org/dois/10.5281/zenodo.24793525?affiliation=true"
+      }
+    ],
+    "topics": [
+      "research-data"
+    ],
+    "access": "Open files",
+    "added": "2026-12-05",
+    "checked": "2026-12-05"
+  },
+  {
+    "id": "dataset-doi-10-5281-zenodo-24815064",
+    "kind": "dataset",
+    "title": "Beyond Ligand RMSD: A Composite Quality Metric PLIQ for Evaluating AI-Predicted Protein--Ligand Complexes",
+    "source": "https://doi.org/10.5281/zenodo.24815064",
+    "evidence": "https://api.datacite.org/dois/10.5281/zenodo.24815064?affiliation=true",
+    "fileEvidence": "https://zenodo.org/api/records/24815065",
+    "publisher": "Zenodo",
+    "identifier": "10.5281/zenodo.24815064",
+    "canonicalKey": "doi:10.5281/zenodo.24815064",
+    "aliases": [
+      "10.5281/zenodo.24815065"
+    ],
+    "institutions": [
+      "nc-state"
+    ],
+    "coverage": [
+      "wake"
+    ],
+    "geographyRole": "institution_location",
+    "affiliationRole": "dataset_creator_affiliation",
+    "affiliations": [
+      {
+        "institution": "nc-state",
+        "county": "wake",
+        "role": "dataset_creator_affiliation",
+        "evidence": "https://api.datacite.org/dois/10.5281/zenodo.24815064?affiliation=true"
+      }
+    ],
+    "topics": [
+      "research-data"
+    ],
+    "access": "Open files",
+    "date": "2026-12-04",
+    "added": "2026-12-05",
+    "checked": "2026-12-05"
+  },
+  {
+    "id": "dataset-doi-10-5061-dryad-5hqbzkhnp",
+    "kind": "dataset",
+    "title": "Temperature influences assembly pathway selection in charge-complementarity peptide co-assemblies",
+    "source": "https://doi.org/10.5061/dryad.5hqbzkhnp",
+    "evidence": "https://api.datacite.org/dois/10.5061/dryad.5hqbzkhnp?affiliation=true",
+    "fileEvidence": "https://datadryad.org/api/v2/versions/478440/files",
+    "publisher": "Dryad",
+    "identifier": "10.5061/dryad.5hqbzkhnp",
+    "canonicalKey": "doi:10.5061/dryad.5hqbzkhnp",
+    "aliases": [],
+    "institutions": [
+      "nc-state"
+    ],
+    "coverage": [
+      "wake"
+    ],
+    "geographyRole": "institution_location",
+    "affiliationRole": "dataset_creator_affiliation",
+    "affiliations": [
+      {
+        "institution": "nc-state",
+        "county": "wake",
+        "role": "dataset_creator_affiliation",
+        "evidence": "https://api.datacite.org/dois/10.5061/dryad.5hqbzkhnp?affiliation=true"
+      }
+    ],
+    "topics": [
+      "biomedical-sciences"
+    ],
+    "access": "Open files",
+    "date": "2026-12-03",
+    "added": "2026-12-05",
+    "checked": "2026-12-05"
+  },
+  {
+    "id": "dataset-doi-10-7924-r4r525",
+    "kind": "dataset",
+    "title": "Data from: Artery-on-chip demonstrates mechanical and functional features of healthy and diseased living smooth muscle tissue.",
+    "source": "https://doi.org/10.7924/r4r525",
+    "evidence": "https://api.datacite.org/dois/10.7924/r4r525?affiliation=true",
+    "publisher": "Duke Research Data Repository",
+    "identifier": "10.7924/r4r525",
+    "canonicalKey": "doi:10.7924/r4r525",
+    "aliases": [],
+    "institutions": [
+      "duke"
+    ],
+    "coverage": [
+      "durham"
+    ],
+    "geographyRole": "institution_location",
+    "affiliationRole": "dataset_creator_affiliation",
+    "affiliations": [
+      {
+        "institution": "duke",
+        "county": "durham",
+        "role": "dataset_creator_affiliation",
+        "evidence": "https://api.datacite.org/dois/10.7924/r4r525?affiliation=true"
+      }
+    ],
+    "topics": [
+      "research-data"
+    ],
+    "access": "CC0 in DOI metadata; linked by the publication",
+    "date": "2026",
+    "added": "2026-12-05",
+    "checked": "2026-12-05"
+  },
+  {
+    "id": "dataset-doi-10-7924-r4r598",
+    "kind": "dataset",
+    "title": "Data from: Human giant GTPase GVIN1 forms an antimicrobial coatomer around the intracellular bacterial pathogen Burkholderia thailandensis",
+    "source": "https://doi.org/10.7924/r4r598",
+    "evidence": "https://api.datacite.org/dois/10.7924/r4r598?affiliation=true",
+    "publisher": "Duke Research Data Repository",
+    "identifier": "10.7924/r4r598",
+    "canonicalKey": "doi:10.7924/r4r598",
+    "aliases": [],
+    "institutions": [
+      "duke"
+    ],
+    "coverage": [
+      "durham"
+    ],
+    "geographyRole": "institution_location",
+    "affiliationRole": "dataset_creator_affiliation",
+    "affiliations": [
+      {
+        "institution": "duke",
+        "county": "durham",
+        "role": "dataset_creator_affiliation",
+        "evidence": "https://api.datacite.org/dois/10.7924/r4r598?affiliation=true"
+      }
+    ],
+    "topics": [
+      "research-data"
+    ],
+    "access": "CC0 in DOI metadata; linked by the publication",
+    "added": "2026-12-05",
+    "checked": "2026-12-05"
   }
 ]

@@ -69,7 +69,7 @@ After release, verify the apex homepage, a publication, a county page and a Data
 
 ## Publication archive
 
-The [publication archive](data/publications.jsonl.gz) contains 67,118 bibliographic records for 67,037 distinct works. It covers Europe PMC first-index dates from January 2023 through November 30, 2026. Each annual cohort was independently audited. Publication dates and source links are retained per record.
+The [publication archive](data/publications.jsonl.gz) contains bibliographic records for Europe PMC first-index dates from January 2023 through December 4, 2026. The annual cohorts through November 30 were independently audited. The December update used record-level review of source identity, affiliation, privacy, and topic. Publication dates and source links are retained per record.
 
 ```sh
 gzip -dc data/publications.jsonl.gz > publications.jsonl
@@ -83,6 +83,7 @@ The [archive manifest](data/publications-manifest.json) includes counts and SHA-
 - `src/records.json` preserves the original listings and their URLs. `data/clinical-studies.jsonl.gz` supplies the full registry and publisher snapshot. The software, lab, and dataset listing files in `data/` supply the expanded collections.
 - `data/record-links.json` supplies reviewed typed relationships. `data/commons/` supplies redistributable regional projections and references to other source files.
 - `src/catalog.mjs` holds the counties, topics, formats, short institution names, and the catalog edition date.
+- Record the directory `added` date on new listings and studies so it stays stable across later editions.
 - `src/data.mjs` loads and profiles the data and computes similar research at build time.
 - `src/assets/` holds the stylesheet, scripts, brand mark, and fonts.
 

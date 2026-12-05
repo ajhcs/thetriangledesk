@@ -9,7 +9,7 @@
 import { cp, copyFile, mkdir, readFile, rm, writeFile } from 'node:fs/promises';
 import { join } from 'node:path';
 import { fileURLToPath } from 'node:url';
-import { catalogDate, counties, kinds, topics } from '../src/catalog.mjs';
+import { catalogDate, counties, firstCatalogDate, kinds, topics } from '../src/catalog.mjs';
 import { horizonLayers, monthRange, number } from '../src/charts.mjs';
 import {
   adaptListings, byNewest, countyCombinations, countyIds, familyPairs, loadInstitutions, loadPublications, monthKey, profile, similarity,
@@ -240,7 +240,8 @@ function* workRows() {
       rowId.get(item), item.id, item.slug, workPath(item), item.group, item.format, item.topic, item.title, item.date ?? null, item.date?.slice(0, 4) ?? null,
       item.venue ?? item.publisher ?? null, item.openAccess ? 1 : 0, item.verified ? 1 : 0, item.retracted ? 1 : 0,
       item.counties.reduce((mask, county) => mask | (1 << countyIds.indexOf(county)), 0), item.counties.length,
-      item.added ?? catalogDate, item.checked ?? catalogDate, JSON.stringify(card(item)), JSON.stringify(item), relatedJson,
+      item.added ?? firstCatalogDate, item.checked ?? item.added ?? firstCatalogDate,
+      JSON.stringify(card(item)), JSON.stringify(item), relatedJson,
     ];
   }
 }

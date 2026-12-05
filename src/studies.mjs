@@ -104,6 +104,8 @@ function adaptStudy(raw, seed, institutions) {
     evidence,
     publisher: 'ClinicalTrials.gov',
     date: date(raw.first_posted, 'first posted date', identifier),
+    ...(raw.added && { added: date(raw.added, 'directory added date', identifier) }),
+    ...(raw.checked && { checked: date(raw.checked, 'directory checked date', identifier) }),
     identifier,
     institutions: [...new Set([...namedSites.map(location => location.institution), sponsor?.institution].filter(Boolean))].sort(),
     counties: countyIds.filter(county => siteCounties.has(county)),
