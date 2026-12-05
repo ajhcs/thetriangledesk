@@ -1,18 +1,28 @@
 {
   "file": "publications.jsonl.gz",
   "format": "gzip-compressed JSON Lines",
-  "records": 67118,
-  "distinct_works": 67037,
+  "records": 67347,
+  "distinct_works": 67266,
   "explicit_version_pairs": 81,
   "cohort_records": {
     "2025": 17548,
     "2024": 16834,
     "2023": 16575,
-    "2026": 16161
+    "2026": 16390
   },
   "first_index_coverage_from": "2023-01-01",
-  "first_index_coverage_through": "2026-11-30",
+  "first_index_coverage_through": "2026-12-04",
   "independent_audit_sample_per_cohort": 400,
-  "sha256_compressed": "e40d0c125db4423d44e089e598b491e1793b9f84e88893c3f5c36be13aebd27e",
-  "sha256_uncompressed": "d2e100f4950b1788e208c5407aa83dd6036df0c2d0e2d2f39f1daacf611fb681"
+  "sha256_compressed": "c0752a47dcacee88d5ba37f911cb668d716909233b69f17e5d85ef62fd9596b7",
+  "sha256_uncompressed": "616b44dc7db4ad31c3ebc9bea5373cf885b933d1302e948a83192c107ee5fb44",
+  "independent_audit_coverage_through": "2026-11-30",
+  "incremental_reviews": [
+    {
+      "first_index_from": "2026-12-01",
+      "first_index_through": "2026-12-04",
+      "candidates": 254,
+      "retained": 229,
+      "reviewed_on": "2026-12-05"
+    }
+  ]
 }

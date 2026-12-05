@@ -3635,5 +3635,98 @@
     "publisher": "GitHub",
     "id": "software-zhoulabncsu-imputehr",
     "kind": "project"
+  },
+  {
+    "id": "software-pirl-unc-tsamerge",
+    "kind": "project",
+    "identifier": "pirl-unc/tsamerge",
+    "title": "tsamerge",
+    "source": "https://github.com/pirl-unc/tsamerge",
+    "evidence": "https://pirl.unc.edu/tsamerge/",
+    "publisher": "GitHub",
+    "coverage": [
+      "orange"
+    ],
+    "institutions": [
+      "unc"
+    ],
+    "topics": [
+      "disease-research"
+    ],
+    "added": "2026-12-05",
+    "checked": "2026-12-05"
+  },
+  {
+    "id": "software-pirl-unc-vmwhere",
+    "kind": "project",
+    "identifier": "pirl-unc/vmwhere",
+    "title": "vmwhere",
+    "source": "https://github.com/pirl-unc/vmwhere",
+    "evidence": "https://zenodo.org/api/records/24791600",
+    "publisher": "GitHub",
+    "coverage": [
+      "orange"
+    ],
+    "institutions": [
+      "unc",
+      "unc-lineberger"
+    ],
+    "topics": [
+      "biomedical-sciences"
+    ],
+    "added": "2026-12-05",
+    "checked": "2026-12-05",
+    "date": "2026-12-03",
+    "aliases": [
+      "10.5281/zenodo.24791600",
+      "10.5281/zenodo.21999504"
+    ]
+  },
+  {
+    "id": "software-doi-10-5281-zenodo-18686133",
+    "kind": "project",
+    "identifier": "10.5281/zenodo.18686133",
+    "title": "Physics-Informed MR Contrast Optimization and Contrast-Agnostic Deep Brain Segmentation Across Ages",
+    "source": "https://doi.org/10.5281/zenodo.18686133",
+    "evidence": "https://api.datacite.org/dois/10.5281/zenodo.24535154?affiliation=true",
+    "publisher": "Zenodo",
+    "coverage": [
+      "durham",
+      "orange"
+    ],
+    "institutions": [
+      "duke",
+      "unc"
+    ],
+    "topics": [
+      "medical-imaging"
+    ],
+    "added": "2026-12-05",
+    "checked": "2026-12-05",
+    "fileEvidence": "https://zenodo.org/api/records/24535154",
+    "date": "2026-11-25",
+    "aliases": [
+      "10.5281/zenodo.24535154"
+    ]
+  },
+  {
+    "id": "software-mengyidong-pacbio-ampliconseq-processing",
+    "kind": "project",
+    "identifier": "mengyidong/PacBio_ampliconseq_processing",
+    "title": "PacBio amplicon sequencing data processing",
+    "source": "https://github.com/mengyidong/PacBio_ampliconseq_processing",
+    "evidence": "https://doi.org/10.1186/s12866-026-05609-0",
+    "publisher": "GitHub",
+    "coverage": [
+      "durham"
+    ],
+    "institutions": [
+      "duke"
+    ],
+    "topics": [
+      "biomedical-sciences"
+    ],
+    "added": "2026-12-05",
+    "checked": "2026-12-05"
   }
 ]
